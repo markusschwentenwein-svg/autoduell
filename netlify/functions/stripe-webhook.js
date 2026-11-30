@@ -17,14 +17,17 @@ const FROM = process.env.MAIL_FROM || 'Autoduell <noreply@autoduell.com>';
 const TO   = process.env.MAIL_TO   || 'markus.schwentenwein@autoduell.com';
 const SITE = process.env.SITE_URL  || 'https://autoduell.com';
 
-/* Paketzuordnung: Betrag in Cent → Kürzel für die Freischaltung */
-const NACH_BETRAG = {
-   490: { id:'pb', name:'Basis-Inserat' },
-   990: { id:'pp', name:'Plus-Inserat' },
-  2990: { id:'hb', name:'Business' },
-  7990: { id:'hp', name:'Pro' },
- 17980: { id:'so', name:'Social Boost' },
+/* Paketzuordnung für die Freischaltung.
+   Zuerst über den Stripe-Zahlungslink (Konto OneStoreForYou, angelegt 30.11.2026),
+   sonst über die Metadaten der Checkout-Sitzung (Netlify Function create-checkout). */
+const NACH_LINK = {
+  plink_1UhQAUE8VXNdBhT9WtSjozRY: { id:'pb', name:'Basis-Inserat' },   // 19,90 € einmalig
+  plink_1UhQAVE8VXNdBhT9Zb11s0I8: { id:'pp', name:'Plus-Inserat' },    // 34,90 € einmalig
+  plink_1UhQAVE8VXNdBhT9o46Debdy: { id:'hs', name:'Start' },           // 19,90 €/Monat
+  plink_1UhQAWE8VXNdBhT9fsiQMjTP: { id:'hb', name:'Business' },        // 39,90 €/Monat
+  plink_1UhQAXE8VXNdBhT9Vof2vmwA: { id:'hp', name:'Pro' },             // 79,90 €/Monat
 };
+const NAMEN = { pb:'Basis-Inserat', pp:'Plus-Inserat', hs:'Start', hb:'Business', hp:'Pro' };
 
 const esc = t => String(t == null ? '' : t)
   .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -81,7 +84,7 @@ exports.handler = async (event) => {
         const mail    = s.customer_details?.email || s.customer_email;
         const name    = s.customer_details?.name || '';
         const betrag  = s.amount_total;
-        const paket   = NACH_BETRAG[betrag] || { id:'', name: s.metadata?.paketname || 'Paket' };
+        const paket   = NACH_LINK[s.payment_link] || (s.metadata?.paket ? { id:s.metadata.paket, name: NAMEN[s.metadata.paket] || s.metadata.paketname || 'Paket' } : { id:'', name:'Paket' });
         const summe   = (betrag/100).toLocaleString('de-AT',{minimumFractionDigits:2}) + ' ' + (s.currency||'eur').toUpperCase();
         const link    = `${SITE}/?freigeschaltet=1&paket=${paket.id}#inserieren`;
 

@@ -4,14 +4,15 @@
 
 const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 
-// Deine Pakete mit den Produkt-IDs aus dem Stripe-Dashboard.
+// Pakete mit den Produkt-IDs aus dem Stripe-Konto OneStoreForYou (Live, 30.11.2026),
+// Preise wie auf der Website.
 // betrag = Bruttopreis in Cent (die Preise auf der Website sind inkl. 20 % USt.).
 const PAKETE = {
-  pb: { produkt: 'prod_Ux57j4Qdp0cNZG', betrag:   490, name: 'Basis-Inserat', abo: true  },
-  pp: { produkt: 'prod_Ux5893rdUiEoue', betrag:   990, name: 'Plus-Inserat',  abo: true  },
-  hb: { produkt: 'prod_Ux58zUwWKfHysE', betrag:  2990, name: 'Business',      abo: true  },
-  hp: { produkt: 'prod_Ux587fbF5KexUr', betrag:  7990, name: 'Pro',           abo: true  },
-  so: { produkt: 'prod_Ux59JclM6RK3K4', betrag: 17980, name: 'Social Boost',  abo: true  },
+  pb: { produkt: 'prod_VirqrDImwtbFjC', betrag: 1990, name: 'Basis-Inserat', abo: false },
+  pp: { produkt: 'prod_Virqo9pOAjiaGX', betrag: 3490, name: 'Plus-Inserat',  abo: false },
+  hs: { produkt: 'prod_VirtWhKBCEWKub', betrag: 1990, name: 'Start',         abo: true  },
+  hb: { produkt: 'prod_VirqoiN8dxUR9H', betrag: 3990, name: 'Business',      abo: true  },
+  hp: { produkt: 'prod_VirrS2NG72PkcQ', betrag: 7990, name: 'Pro',           abo: true  },
 };
 
 exports.handler = async (event) => {
@@ -52,7 +53,8 @@ exports.handler = async (event) => {
       cancel_url: `${origin}/?abbruch=1#preise`,
 
       // Österreichische Rechnungsanforderungen
-      automatic_tax: { enabled: true },
+      // Stripe Tax ist im Konto noch nicht eingerichtet (Firmensitz + Registrierung AT fehlen).
+      // Danach wieder einschalten: automatic_tax: { enabled: true },
       billing_address_collection: 'required',
       tax_id_collection: { enabled: true },     // UID-Eingabe für Firmenkunden
 
