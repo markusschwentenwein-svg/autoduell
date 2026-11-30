@@ -1650,19 +1650,18 @@ const STRIPE_CONFIG = {
   /* Variante A — Stripe-Zahlungslinks (kein Server nötig).
      Im Stripe-Dashboard je Produkt einen Zahlungslink erzeugen
      und die URL hier einsetzen, dann modus auf 'links' stellen. */
+  /* Stripe-Konto OneStoreForYou (acct_…NdBhT9), Zahlungslinks angelegt am 30.11.2026 */
   links: {
-    pb: 'https://buy.stripe.com/bJe00kbgc6PC84I9ux0Jq0c',  // Basis-Inserat   19,90 € einmalig
-    pp: 'https://buy.stripe.com/28E4gA9847TGgBe6il0Jq0d',  // Plus-Inserat    34,90 € einmalig
-    hs: 'https://buy.stripe.com/dRm8wQckg6PCckYdKN0Jq0e',  // Start           19,90 €/Monat
-    hb: 'https://buy.stripe.com/3cI28s8400re70E4ad0Jq0f',  // Business        39,90 €/Monat
-    hp: 'https://buy.stripe.com/7sY9AU840b5Sdp2ayB0Jq0g',  // Pro             79,90 €/Monat
+    pb: 'https://buy.stripe.com/14A6oH7EX5ELbIm10b6Ri00',  // Basis-Inserat   19,90 € einmalig
+    pp: 'https://buy.stripe.com/14AcN5f7pffl6o2eR16Ri01',  // Plus-Inserat    34,90 € einmalig
+    hs: 'https://buy.stripe.com/5kQ5kD3oH3wDbIm8sD6Ri02',  // Start           19,90 €/Monat
+    hb: 'https://buy.stripe.com/4gM00jgbt1ovh2G24f6Ri03',  // Business        39,90 €/Monat
+    hp: 'https://buy.stripe.com/6oU3cvf7p5ELdQu38j6Ri04',  // Pro             79,90 €/Monat
   },
 
   /* Variante B — Netlify Function (automatische Freischaltung möglich).
-     Die Produkt-IDs stehen in netlify/functions/create-checkout.js:
-       pb prod_Ux57j4Qdp0cNZG · pp prod_Ux5893rdUiEoue
-       hb prod_Ux58zUwWKfHysE · hp prod_Ux587fbF5KexUr
-       so prod_Ux59JclM6RK3K4
+     Die Produkt-IDs stehen in netlify/functions/create-checkout.js
+     (Achtung: Preise dort sind veraltet, vor dem Umstellen abgleichen).
      Nach dem Deployen der Function hier modus auf 'functions' stellen. */
   endpunkt: '/.netlify/functions/create-checkout',
 
@@ -1671,7 +1670,7 @@ const STRIPE_CONFIG = {
      Stripe-Dashboard → Einstellungen → Billing → Kundenportal →
      aktivieren und den Anmeldelink hier einsetzen
      (Format: https://billing.stripe.com/p/login/...). */
-  portal: 'https://billing.stripe.com/p/login/28EfZi9843Dq2Ko2250Jq00',
+  portal: 'https://billing.stripe.com/p/login/14A6oH7EX5ELbIm10b6Ri00',
 };
 
 const CARS = [
