@@ -26,6 +26,10 @@ const NACH_LINK = {
   plink_1UhQAVE8VXNdBhT9o46Debdy: { id:'hs', name:'Start' },           // 19,90 €/Monat
   plink_1UhQAWE8VXNdBhT9fsiQMjTP: { id:'hb', name:'Business' },        // 39,90 €/Monat
   plink_1UhQAXE8VXNdBhT9Vof2vmwA: { id:'hp', name:'Pro' },             // 79,90 €/Monat
+  // 30 Tage gratis testen, danach monatlich (Händler-Willkommensserie in KlickTipp)
+  plink_1UhRvZE8VXNdBhT994Z8gTNC: { id:'hs', name:'Start (30 Tage gratis)' },
+  plink_1UhRvaE8VXNdBhT9XUjQWxOp: { id:'hb', name:'Business (30 Tage gratis)' },
+  plink_1UhRvaE8VXNdBhT9Yv3vGd8u: { id:'hp', name:'Pro (30 Tage gratis)' },
 };
 const NAMEN = { pb:'Basis-Inserat', pp:'Plus-Inserat', hs:'Start', hb:'Business', hp:'Pro' };
 
@@ -93,7 +97,8 @@ exports.handler = async (event) => {
 
         // SEPA-Lastschrift u. Ä.: Kauf abgeschlossen, Geld aber noch nicht da.
         // Freischaltung erst mit checkout.session.async_payment_succeeded.
-        if(ereignis.type === 'checkout.session.completed' && s.payment_status !== 'paid'){
+        // (Testmonat: payment_status ist 'no_payment_required' – das gilt als erledigt.)
+        if(ereignis.type === 'checkout.session.completed' && s.payment_status === 'unpaid'){
           await sende(TO, `Buchung, Zahlung ausstehend: ${paket.name} — ${summe}`, rahmen(
             'Neue Buchung – Zahlung noch ausstehend',
             `<p>Der Kunde hat eine verzögerte Zahlungsart gewählt (z. B. SEPA-Lastschrift).
