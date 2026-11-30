@@ -1,0 +1,121 @@
+/* seiten.css — Gestaltung der Ratgeberseiten von autoduell.com
+   Bewusst schlanker als die Hauptseite: diese Seiten werden gelesen,
+   nicht bedient. Gleiche Farben und Schriften, weniger Bauteile. */
+
+:root{
+  --bg:#EEF0F3; --card:#FFFFFF; --soft:#FAFBFC; --ink:#10141A; --steel:#5A6472;
+  --line:#D6DAE0; --accent:#FF4D00; --accent-soft:#FFE9DF; --accentink:#7A2600;
+  --display:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --radius:14px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0E1116; --card:#171B22; --soft:#12161C; --ink:#E9ECF1; --steel:#95A0AE;
+    --line:#2A313B; --accent:#FF6323; --accent-soft:#3A1E10; --accentink:#FFC49A;
+    color-scheme:dark;
+  }
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:400 16px/1.68 var(--body);text-rendering:optimizeLegibility}
+
+/* ── Kopfleiste ── */
+.kopf{background:#10141A;color:#fff}
+.kopf .innen{max-width:1080px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.marke{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:#fff}
+.marke .zeichen{background:#fff;color:#10141A;border-radius:7px;padding:4px 10px;
+  font:900 15px/1 var(--display);letter-spacing:-.4px}
+.marke .wort{font:800 16px/1 var(--display);letter-spacing:-.3px}
+.marke .wort em{color:var(--accent);font-style:normal}
+.kopf nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.kopf nav a{color:#C8CFD9;text-decoration:none;font:500 14px var(--body)}
+.kopf nav a:hover{color:#fff}
+
+/* ── Inhalt ── */
+main{max-width:760px;margin:0 auto;padding:40px 20px 72px}
+.pfad{font:500 13px var(--body);color:var(--steel);margin-bottom:18px}
+.pfad a{color:var(--steel)}
+h1{font:800 clamp(28px,5.4vw,40px)/1.14 var(--display);letter-spacing:-.8px;
+  margin:0 0 14px;text-wrap:balance}
+.vorspann{font-size:18px;line-height:1.6;color:var(--steel);margin:0 0 30px}
+h2{font:800 clamp(21px,3.4vw,26px)/1.25 var(--display);letter-spacing:-.4px;
+  margin:42px 0 12px;text-wrap:balance}
+h3{font:700 17px/1.35 var(--display);letter-spacing:-.2px;margin:28px 0 8px}
+p{margin:0 0 16px}
+a{color:var(--accent)}
+strong{font-weight:600}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+
+/* ── Formelkasten ── */
+.formel{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:0 var(--radius) var(--radius) 0;padding:18px 20px;margin:0 0 22px}
+.formel .zeile{font:600 17px/1.5 var(--display);letter-spacing:-.2px}
+.formel .anm{font-size:13.5px;color:var(--steel);margin:8px 0 0}
+
+/* ── Tabellen ── */
+.rahmen{overflow-x:auto;margin:0 0 22px;border:1px solid var(--line);
+  border-radius:var(--radius);background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:440px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{font:700 11.5px var(--body);letter-spacing:.08em;text-transform:uppercase;
+  color:var(--steel);background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
+caption{caption-side:bottom;padding:10px 14px;font-size:12.5px;color:var(--steel);text-align:left}
+
+/* ── Rechenbeispiel ── */
+.beispiel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;margin:0 0 20px}
+.beispiel h3{margin-top:0}
+.beispiel dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:0;
+  font-size:14.5px}
+.beispiel dt{color:var(--steel)}
+.beispiel dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.beispiel .summe{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;
+  display:flex;justify-content:space-between;font:700 16px var(--display)}
+
+/* ── Hinweis und Handlungsaufruf ── */
+.hinweis{background:var(--accent-soft);color:var(--accentink);border-radius:var(--radius);
+  padding:14px 18px;font-size:14px;line-height:1.6;margin:0 0 22px}
+.aufruf{background:#10141A;color:#fff;border-radius:var(--radius);padding:24px;margin:34px 0}
+.aufruf h2{color:#fff;margin:0 0 8px;font-size:21px}
+.aufruf p{color:#C8CFD9;font-size:15px;margin:0 0 16px}
+.knopf{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+  border-radius:10px;padding:13px 24px;font:700 15px var(--body)}
+.knopf:hover{background:#E64500}
+
+/* ── Fragen ── */
+details{border:1px solid var(--line);border-radius:10px;background:var(--card);
+  padding:14px 18px;margin-bottom:10px}
+details summary{cursor:pointer;font:600 15.5px var(--body);list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";float:right;color:var(--accent);font-weight:700}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;font-size:15px;color:var(--steel)}
+
+/* ── Weitere Seiten ── */
+.weiter{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 10px}
+.weiter a{display:block;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:15px 17px;text-decoration:none;color:var(--ink)}
+.weiter a:hover{border-color:var(--accent)}
+.weiter a strong{display:block;font:700 15px var(--display);margin-bottom:3px}
+.weiter a span{font-size:13.5px;color:var(--steel)}
+
+/* ── Fuß ── */
+.fuss{border-top:1px solid var(--line);background:var(--soft)}
+.fuss .innen{max-width:760px;margin:0 auto;padding:26px 20px 40px;
+  font-size:13.5px;color:var(--steel)}
+.fuss a{color:var(--steel)}
+.fuss .zeile{margin-bottom:8px}
+
+@media(max-width:560px){
+  main{padding:28px 18px 56px}
+  .beispiel,.aufruf{padding:18px}
+}

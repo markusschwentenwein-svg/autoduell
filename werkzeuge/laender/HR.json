@@ -1,0 +1,144 @@
+{
+ "code": "HR",
+ "stand": "2026-11-04",
+ "laender": {
+  "n": "Kroatien",
+  "f": "🇭🇷",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.25,
+  "zul": 100,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.79,
+  "Diesel": 2.01,
+  "Elektro": 0.17
+ },
+ "ins_base": {
+  "hp": 230,
+  "fk": 0.8
+ },
+ "zentrum": "Zagreb",
+ "maut": 25,
+ "kennzeichen": 40,
+ "landworte": [
+  "kroatien",
+  "croatia",
+  "hrvatska",
+  "zagreb",
+  "agram",
+  "croatie",
+  "croazia",
+  "kroatië",
+  "chorwacja"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 370,
+  "DE": 560,
+  "CH": 880,
+  "IT": 640,
+  "NL": 1360,
+  "PL": 1000,
+  "RS": 390,
+  "BA": 400,
+  "ME": 650,
+  "MK": 830,
+  "XK": 760,
+  "CZ": 690,
+  "HU": 345,
+  "SK": 400,
+  "SI": 140
+ },
+ "steuerfunktion": "taxHR",
+ "versicherer": [
+  {
+   "n": "Croatia osiguranje",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.crosig.hr",
+   "provision": false
+  },
+  {
+   "n": "Allianz Hrvatska",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianz.hr",
+   "provision": false
+  },
+  {
+   "n": "Generali osiguranje",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.generali.hr",
+   "provision": false
+  },
+  {
+   "n": "Wiener osiguranje",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.wiener.hr",
+   "provision": false
+  },
+  {
+   "n": "Triglav osiguranje",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.triglav.hr",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Sonderabgabe auf Kfz (PPMV) bei der Erstzulassung": {
+   "en": "Special motor vehicle tax (PPMV) at first registration",
+   "fr": "Taxe spéciale sur les véhicules (PPMV) à la première immatriculation",
+   "it": "Imposta speciale sui veicoli (PPMV) alla prima immatricolazione",
+   "nl": "Bijzondere motorrijtuigenbelasting (PPMV) bij eerste registratie",
+   "pl": "Specjalny podatek od pojazdów (PPMV) przy pierwszej rejestracji",
+   "sr": "Posebni porez na motorna vozila (PPMV) pri prvoj registraciji",
+   "mk": "Посебен данок на моторни возила (PPMV) при прва регистрација",
+   "sq": "Taksa e veçantë e automjeteve (PPMV) në regjistrimin e parë"
+  },
+  "Elektroauto — keine PPMV": {
+   "en": "Electric car — no PPMV",
+   "fr": "Voiture électrique — pas de PPMV",
+   "it": "Auto elettrica — nessuna PPMV",
+   "nl": "Elektrische auto — geen PPMV",
+   "pl": "Auto elektryczne — bez PPMV",
+   "sr": "Električni automobil — bez PPMV",
+   "mk": "Електричен автомобил — без PPMV",
+   "sq": "Veturë elektrike — pa PPMV"
+  },
+  "Straßenbenutzungsgebühr (godišnja naknada) pro Jahr": {
+   "en": "Road use charge (godišnja naknada) per year",
+   "fr": "Redevance d’utilisation des routes (godišnja naknada) par an",
+   "it": "Tassa per l’uso delle strade (godišnja naknada) all’anno",
+   "nl": "Heffing voor weggebruik (godišnja naknada) per jaar",
+   "pl": "Opłata za korzystanie z dróg (godišnja naknada) rocznie",
+   "sr": "Naknada za korišćenje puteva (godišnja naknada) godišnje",
+   "mk": "Надомест за користење патишта (godišnja naknada) годишно",
+   "sq": "Tarifa për përdorimin e rrugëve (godišnja naknada) në vit"
+  },
+  "Kfz-Steuer (porez na cestovna motorna vozila) pro Jahr": {
+   "en": "Vehicle tax (porez na cestovna motorna vozila) per year",
+   "fr": "Taxe sur les véhicules (porez na cestovna motorna vozila) par an",
+   "it": "Tassa automobilistica (porez na cestovna motorna vozila) all’anno",
+   "nl": "Motorrijtuigenbelasting (porez na cestovna motorna vozila) per jaar",
+   "pl": "Podatek od pojazdu (porez na cestovna motorna vozila) rocznie",
+   "sr": "Porez na drumska motorna vozila (porez na cestovna motorna vozila) godišnje",
+   "mk": "Данок на возило (porez na cestovna motorna vozila) годишно",
+   "sq": "Taksa e automjetit (porez na cestovna motorna vozila) në vit"
+  }
+ },
+ "quellen": [
+  "https://www.zakon.hr/c/podzakonski-propis/55522/nn-156-2022-%2830.12.2022.%29%2C-uredba-o-nacinu-izracuna-i-visinama-sastavnica-za-izracun-posebnog-poreza-na-motorna-vozila (Uredba NN 156/2022, Tabellen 4–6: Preisgruppen und WLTP-CO2-Stufen)",
+  "https://www.fiskai.hr/propisi/uredba-o-nacinu-izracuna-i-visinama-sastavnica-za-izracun-posebnog-poreza-na-motorna-vozila/ (gleicher Verordnungstext, gleiche Zahlen)",
+  "https://www.autokatalog.hr/vodic/ppmv-porez-na-motorna-vozila-vodic (Rechenbeispiele mit 398,17 € + 3 %, 3,32 € + 5,97 €/g, 1.165,98 € + 146 €/g)",
+  "https://www.zakon.hr/z/561/zakon-o-posebnom-porezu-na-motorna-vozila (Gesetz: Preisbasis mit PDV ohne PPMV, Art. 5 Abs. 2 Elektro befreit, Art. 12 Abs. 4 Plug-in-Abschlag)",
+  "https://www.zakon.hr/c/podzakonski-propis/671560/nn-155-2025-%2823.12.2025.%29%2C-pravilnik-o-izmjenama-i-dopuni-pravilnika-o-visini-godisnje-naknade-za-uporabu-javnih-cesta-sto (Pravilnik NN 155/2025: ON 40 €, K nach Hubraum, Elektro 0,96)",
+  "https://www.croatiaweek.com/croatia-vehicle-registration-fees-increase-2026/ (Erhöhung der Grundgebühr auf 40 € ab 2026)",
+  "https://porezna-uprava.gov.hr/hr/vlasnik-osobnog-automobila/4444 (Kfz-Steuer nach kW und Alter, Pkw bis 10 Jahre)",
+  "https://www.cvh.hr/gradani/propisi-i-upute/zakoni/zakon-o-lokalnim-porezima/ (Zakon o lokalnim porezima Art. 11–12: Tarif nach kW, Befreiungen ohne Elektro)",
+  "https://porezna-uprava.gov.hr/hr/porez-na-cestovna-motorna-vozila/3943 (Spanne 27–199 €, Zakon o lokalnim porezima)",
+  "https://porezna-uprava.gov.hr/hr/3-porez-na-dodanu-vrijednost/7638 (PDV 25 %, 13 %, 5 %)",
+  "https://www.fuel-prices.eu/weekly/ (Kraftstoffpreise, EU Weekly Oil Bulletin 26.10.2026: 1,791 / 2,005 €/l)"
+ ],
+ "offen": "Plug-in-Hybride ohne Reichweiten-Abschlag gerechnet (PPMV zu hoch). Kfz-Steuer nach kW gilt auch für Elektroautos (Art. 12 kennt keine Befreiung); Spalte „bis 2 Jahre“. Hybride bei der Straßenbenutzungsgebühr nach Hubraum angenommen. Änderungen der Uredba NN 156/2022 nach 2022 nicht ausgeschlossen (Änderungsverlauf auf narodne-novine.nn.hr nicht lesbar).",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

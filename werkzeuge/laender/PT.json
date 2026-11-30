@@ -1,0 +1,171 @@
+{
+ "code": "PT",
+ "stand": "2026-11-06",
+ "laender": {
+  "n": "Portugal",
+  "f": "🇵🇹",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.23,
+  "zul": 55,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.01,
+  "Diesel": 2.21,
+  "Elektro": 0.24
+ },
+ "ins_base": {
+  "hp": 260,
+  "fk": 0.85
+ },
+ "zentrum": "Lissabon",
+ "maut": 30,
+ "kennzeichen": 60,
+ "landworte": [
+  "portugal",
+  "portogallo",
+  "portugalia",
+  "portugalija",
+  "португалија",
+  "portugali",
+  "lissabon",
+  "lisboa",
+  "lisbon",
+  "lisbonne",
+  "lisbona",
+  "porto"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 3000,
+  "DE": 2600,
+  "CH": 2150,
+  "IT": 2150,
+  "NL": 2250,
+  "PL": 3550,
+  "RS": 3350,
+  "BA": 3200,
+  "ME": 3450,
+  "MK": 3780,
+  "XK": 3650,
+  "CZ": 2850,
+  "HU": 3230,
+  "SK": 3050,
+  "SI": 2700,
+  "HR": 2840,
+  "FR": 1740,
+  "BE": 2030,
+  "LU": 2080,
+  "ES": 625
+ },
+ "steuerfunktion": "taxPT",
+ "versicherer": [
+  {
+   "n": "Fidelidade",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.fidelidade.pt",
+   "provision": false
+  },
+  {
+   "n": "Ageas Seguros",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.ageas.pt",
+   "provision": false
+  },
+  {
+   "n": "Tranquilidade",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.tranquilidade.pt",
+   "provision": false
+  },
+  {
+   "n": "Allianz Portugal",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianz.pt",
+   "provision": false
+  },
+  {
+   "n": "ComparaJá",
+   "art": "Vergleichsportal",
+   "url": "https://www.comparaja.pt",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Fahrzeugsteuer bei der Zulassung (ISV)": {
+   "en": "Vehicle tax at registration (ISV)",
+   "fr": "Taxe sur les véhicules à l’immatriculation (ISV)",
+   "it": "Imposta sui veicoli all’immatricolazione (ISV)",
+   "nl": "Voertuigbelasting bij registratie (ISV)",
+   "pl": "Podatek od pojazdu przy rejestracji (ISV)",
+   "sr": "Porez na vozilo pri registraciji (ISV)",
+   "mk": "Данок на возило при регистрација (ISV)",
+   "sq": "Taksa e automjetit në regjistrim (ISV)"
+  },
+  "Fahrzeugsteuer ISV, Plug-in-Hybrid ermäßigt": {
+   "en": "Vehicle tax ISV, reduced for plug-in hybrid",
+   "fr": "Taxe sur les véhicules ISV, réduite pour hybride rechargeable",
+   "it": "Imposta sui veicoli ISV, ridotta per ibrido plug-in",
+   "nl": "Voertuigbelasting ISV, verlaagd voor plug-in hybride",
+   "pl": "Podatek od pojazdu ISV, obniżony dla hybrydy plug-in",
+   "sr": "Porez na vozilo ISV, umanjen za plug-in hibrid",
+   "mk": "Данок на возило ISV, намален за приклучен хибрид",
+   "sq": "Taksa e automjetit ISV, e ulur për hibrid plug-in"
+  },
+  "Dieselzuschlag zur ISV (entfällt bei sehr geringer Partikelemission laut COC)": {
+   "en": "Diesel surcharge on ISV (waived if the COC shows very low particulate emissions)",
+   "fr": "Supplément diesel sur l’ISV (supprimé si le COC indique des émissions de particules très faibles)",
+   "it": "Supplemento diesel sull’ISV (non dovuto se il COC indica emissioni di particolato molto basse)",
+   "nl": "Dieseltoeslag op de ISV (vervalt bij zeer lage fijnstofuitstoot volgens het COC)",
+   "pl": "Dopłata za diesel do ISV (nie obowiązuje przy bardzo niskiej emisji cząstek wg COC)",
+   "sr": "Dodatak za dizel na ISV (otpada pri vrlo niskoj emisiji čestica prema COC)",
+   "mk": "Додаток за дизел на ISV (не се плаќа при многу ниска емисија на честички според COC)",
+   "sq": "Shtesa për naftë në ISV (nuk aplikohet me emetim shumë të ulët grimcash sipas COC)"
+  },
+  "Umsatzsteuer auf die ISV": {
+   "en": "VAT on the ISV",
+   "fr": "TVA sur l’ISV",
+   "it": "IVA sull’ISV",
+   "nl": "Btw op de ISV",
+   "pl": "VAT od ISV",
+   "sr": "PDV na ISV",
+   "mk": "ДДВ на ISV",
+   "sq": "TVSH mbi ISV"
+  },
+  "Verkehrssteuer (IUC) pro Jahr": {
+   "en": "Circulation tax (IUC) per year",
+   "fr": "Taxe de circulation (IUC) par an",
+   "it": "Tassa di circolazione (IUC) all’anno",
+   "nl": "Verkeersbelasting (IUC) per jaar",
+   "pl": "Podatek drogowy (IUC) rocznie",
+   "sr": "Porez na promet vozila (IUC) godišnje",
+   "mk": "Данок на сообраќај (IUC) годишно",
+   "sq": "Taksa e qarkullimit (IUC) në vit"
+  },
+  "Elektroauto — keine ISV und keine IUC": {
+   "en": "Electric car — no ISV and no IUC",
+   "fr": "Voiture électrique — ni ISV ni IUC",
+   "it": "Auto elettrica — niente ISV e niente IUC",
+   "nl": "Elektrische auto — geen ISV en geen IUC",
+   "pl": "Auto elektryczne — bez ISV i bez IUC",
+   "sr": "Električni automobil — bez ISV i bez IUC",
+   "mk": "Електричен автомобил — без ISV и без IUC",
+   "sq": "Veturë elektrike — pa ISV dhe pa IUC"
+  }
+ },
+ "quellen": [
+  "https://info-aduaneiro.portaldasfinancas.gov.pt/pt/legislacao_aduaneira/codigos_aduaneiros/Documents/CISV.pdf (AT, Código do ISV konsolidiert 1/2026 inkl. Lei 73-A/2025: art. 7 Tabela A, Mindestbetrag 100 €, Dieselzuschlag 500 €, art. 8 Plug-in 25 %, art. 2 Elektro)",
+  "https://informador.pt/legislacao/lexit/codigos/direito-fiscal/codigo-do-isv/capitulo-i-principios-e-regras-gerais-3/artigo-7-o-taxas-normais-automoveis/ (art. 7 Fassung Lei 82/2023, gleiche Tabellen)",
+  "https://ecoimport.pt/isv-2026-calculo-passo-a-passo-tabela/ (11.6.2026: ISV 2026 wie 2025, gleiche Werte, Plug-in 25 %)",
+  "https://conselhosdoconsultor.com/iuc-e-isv-qual-o-aumento-para-2026/ (20.1.2026: OE 2026 ändert ISV- und IUC-Tabellen nicht)",
+  "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/ebook/Documents/CIUC-08-2026.epub (AT, Código do IUC 8/2026: art. 10 Kategorie B, Koeffizient 1,15, Dieselzuschlag, art. 5 Elektro befreit)",
+  "https://informador.pt/legislacao/lexit/codigos/direito-fiscal/codigo-do-iuc/capitulo-i-principios-e-regras-gerais-2/artigo-10-o-taxas-categoria-b/ (IUC art. 10, gleiche Beträge)",
+  "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva18.aspx (IVA 23 % Festland)",
+  "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva16.aspx (CIVA art. 16 n.º 5 a: ISV in der IVA-Bemessungsgrundlage)",
+  "https://invoicexpress.com/blog/taxas-iva-portugal/ (13.2.2026: IVA 23 % Festland)",
+  "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en (EU Weekly Oil Bulletin 2.11.2026: Euro-Super 95 2,006 €/l, Diesel 2,205 €/l)"
+ ],
+ "offen": "Dieselzuschlag ISV 500 € als Obergrenze gerechnet (entfällt bei Partikeln unter 0,001 g/km laut COC); IUC-Dieselzuschlag ohne Koeffizient (Auslegung); Vollhybrid ohne Stecker voll besteuert nur aus dem Gesetzestext abgeleitet; Plug-in mit Reichweite ≥ 50 km angenommen; Diesel-Zuschlagstabelle IUC und Kraftstoffpreise nur aus je einer (amtlichen) Quelle; Zulassungsgebühr (zul 55 €) nur Sekundärquelle; IUC ab 2027 anteilig im Zulassungsjahr (DL 161/2026) nicht modelliert.",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

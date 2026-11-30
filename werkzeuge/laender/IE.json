@@ -1,0 +1,146 @@
+{
+ "code": "IE",
+ "stand": "2026-11-12",
+ "laender": {
+  "n": "Irland",
+  "f": "🇮🇪",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.23,
+  "zul": 50,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.78,
+  "Diesel": 1.74,
+  "Elektro": 0.35
+ },
+ "ins_base": {
+  "hp": 600,
+  "fk": 1.0
+ },
+ "zentrum": "Dublin",
+ "maut": 10,
+ "kennzeichen": 40,
+ "landworte": [
+  "irland",
+  "ireland",
+  "éire",
+  "eire",
+  "irlande",
+  "irlanda",
+  "ierland",
+  "irlandia",
+  "irska",
+  "ирска",
+  "dublin",
+  "dublino",
+  "baile átha cliath",
+  "cork",
+  "galway",
+  "limerick"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1990,
+  "DE": 1640,
+  "CH": 1480,
+  "IT": 1760,
+  "NL": 1010,
+  "PL": 2080,
+  "RS": 2530,
+  "BA": 2540,
+  "ME": 2830,
+  "MK": 2920,
+  "XK": 2840,
+  "CZ": 1720,
+  "HU": 2220,
+  "SK": 2040,
+  "SI": 1990,
+  "HR": 2120,
+  "FR": 930,
+  "BE": 840,
+  "LU": 1060,
+  "ES": 2420,
+  "PT": 2870,
+  "SE": 2440,
+  "DK": 1790,
+  "NO": 2390,
+  "FI": 2890,
+  "RO": 3090,
+  "BG": 2990,
+  "GR": 3640,
+  "CY": 4640
+ },
+ "steuerfunktion": "taxIE",
+ "versicherer": [
+  {
+   "n": "AXA Ireland",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.axa.ie",
+   "provision": false
+  },
+  {
+   "n": "Allianz Ireland",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianz.ie",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer VRT (nach CO₂, auf den Marktpreis)": {
+   "en": "Vehicle registration tax VRT (CO₂-based, on market price)",
+   "fr": "Taxe d’immatriculation VRT (selon le CO₂, sur le prix du marché)",
+   "it": "Tassa di immatricolazione VRT (in base alla CO₂, sul prezzo di mercato)",
+   "nl": "Registratiebelasting VRT (op basis van CO₂, over de marktprijs)",
+   "pl": "Podatek rejestracyjny VRT (według CO₂, od ceny rynkowej)",
+   "sr": "Porez na registraciju VRT (prema CO₂, na tržišnu cenu)",
+   "mk": "Данок на регистрација VRT (според CO₂, на пазарната цена)",
+   "sq": "Taksa e regjistrimit VRT (sipas CO₂, mbi çmimin e tregut)"
+  },
+  "VRT-Entlastung für Elektroautos": {
+   "en": "VRT relief for electric cars",
+   "fr": "Allègement de VRT pour voitures électriques",
+   "it": "Riduzione VRT per auto elettriche",
+   "nl": "VRT-korting voor elektrische auto’s",
+   "pl": "Ulga VRT dla aut elektrycznych",
+   "sr": "Olakšica VRT za električne automobile",
+   "mk": "Олеснување на VRT за електрични автомобили",
+   "sq": "Lehtësim i VRT për veturat elektrike"
+  },
+  "NOx-Abgabe — hängt vom NOx-Wert ab, nicht eingerechnet": {
+   "en": "NOx levy — depends on the NOx value, not included",
+   "fr": "Taxe NOx — dépend de la valeur NOx, non incluse",
+   "it": "Imposta NOx — dipende dal valore di NOx, non inclusa",
+   "nl": "NOx-heffing — afhankelijk van de NOx-waarde, niet meegerekend",
+   "pl": "Opłata NOx — zależy od wartości NOx, nieuwzględniona",
+   "sr": "Taksa na NOx — zavisi od vrednosti NOx, nije uračunata",
+   "mk": "Давачка за NOx — зависи од вредноста на NOx, не е вклучена",
+   "sq": "Taksa NOx — varet nga vlera e NOx, nuk është përfshirë"
+  },
+  "Kfz-Steuer (motor tax, nach CO₂) pro Jahr": {
+   "en": "Motor tax (CO₂-based) per year",
+   "fr": "Taxe sur les véhicules (motor tax, selon le CO₂) par an",
+   "it": "Tassa automobilistica (motor tax, in base alla CO₂) all’anno",
+   "nl": "Motorrijtuigenbelasting (motor tax, op basis van CO₂) per jaar",
+   "pl": "Podatek od pojazdu (motor tax, według CO₂) rocznie",
+   "sr": "Porez na vozilo (motor tax, prema CO₂) godišnje",
+   "mk": "Данок на возило (motor tax, според CO₂) годишно",
+   "sq": "Taksa e automjetit (motor tax, sipas CO₂) në vit"
+  }
+ },
+ "quellen": [
+  "https://www.revenue.ie/en/vrt/guide-to-vrt/calculating-vrt/applying-tax.aspx (Revenue, VRT-Sätze Kategorie A nach WLTP-CO₂ mit Mindestbeträgen, veröffentlicht 21.7.2026)",
+  "https://www.odo.ie/guides/vrt-ireland (VRT-Stufen, Stand August 2026)",
+  "https://russianireland.com/en/vrt-in-ireland-how-vehicle-registration-tax-works-in-2026/ (VRT = OMSP × CO₂-Satz + NOx; NOx 5/15/25 €, Deckel 600/4.850 €; EV-Entlastung bis 5.000 €; MwSt 23 %; 5.6.2026)",
+  "https://www.odo.ie/calculators/nox-calculator-ireland (NOx-Stufen und Deckel, Juli 2026)",
+  "https://www.odo.ie/calculators/vrt-calculator-ireland (EV-Entlastung linear von 40.000 bis 50.000 € OMSP, Beispiel 45.000 € → 2.500 €)",
+  "https://www.charteredaccountants.ie/News/knowledge-centre-news-item/excise-and-miscellaneous-measures (Budget 2027, 6.10.2026: EV-Entlastung bis 31.12.2028 verlängert; ab 1.1.2027 Stufen 3–20 je +1 Prozentpunkt)",
+  "https://www.odo.ie/guides/motor-tax-ireland (Motor-Tax-Tabelle ab 2021, Stand August 2026)",
+  "https://www.irishtaxhub.ie/calculators/motor-tax (Motor tax 121–130 g/km 200 €, Elektro 120 €; 1.10.2026)",
+  "https://www.motorcheck.ie/blog/what-are-the-car-tax-rates-in-ireland/ (Elektro 120 €, 1–50 g 140 €, MwSt 23 %; April 2026)",
+  "https://www.donedeal.ie/car-buying/advice/motor-tax (Elektro 120 €)"
+ ],
+ "offen": "Ab 1.1.2027 steigen die VRT-Sätze über 80 g/km um je 1 Prozentpunkt (Budget 2027) — dann nachziehen. NOx-Abgabe nicht eingerechnet (Seite kennt den NOx-Wert nicht); Grenze der ersten NOx-Stufe 40 mg (odo, russianireland) gegen 60 mg (nobukojapan). OMSP = eingegebener Bruttopreis angenommen (ob OMSP MwSt/VRT enthält, nicht gelesen). EV-Entlastung linear angenommen (odo: „tapering linearly“). Motor-Tax-Tabelle vollständig nur aus odo.ie, Stufe 121–130 g und Elektro zweifach belegt; gov.ie/motortax.ie nicht lesbar. MwSt 23 % nur aus Sekundärquellen. Kraftstoffpreise nicht belegt: fuel-prices.eu und Oil Bulletin heute nicht abrufbar.",
+ "richtwerte": "zul (Registrierungsgebühr), ins_base, maut, kennzeichen, Kraftstoff- und Strompreise sowie Entfernungen (über Fähre Dublin–Holyhead und London) sind Schätzwerte."
+}

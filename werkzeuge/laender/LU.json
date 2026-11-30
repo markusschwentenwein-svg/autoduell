@@ -1,0 +1,117 @@
+{
+ "code": "LU",
+ "stand": "2026-11-05",
+ "laender": {
+  "n": "Luxemburg",
+  "f": "🇱🇺",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.17,
+  "zul": 100,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.75,
+  "Diesel": 2.05,
+  "Elektro": 0.22
+ },
+ "ins_base": {
+  "hp": 450,
+  "fk": 1.0
+ },
+ "zentrum": "Luxemburg",
+ "maut": 0,
+ "kennzeichen": 80,
+ "landworte": [
+  "luxemburg",
+  "luxembourg",
+  "lussemburgo",
+  "luksemburg",
+  "lëtzebuerg",
+  "letzebuerg",
+  "luksemburg",
+  "luksemburgu"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 950,
+  "DE": 550,
+  "CH": 400,
+  "IT": 680,
+  "NL": 390,
+  "PL": 1250,
+  "RS": 1480,
+  "BA": 1490,
+  "ME": 1780,
+  "MK": 1880,
+  "XK": 1800,
+  "CZ": 730,
+  "HU": 1180,
+  "SK": 1010,
+  "SI": 950,
+  "HR": 1080,
+  "FR": 380,
+  "BE": 215
+ },
+ "steuerfunktion": "taxLU",
+ "versicherer": [
+  {
+   "n": "Foyer",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.foyer.lu",
+   "provision": false
+  },
+  {
+   "n": "La Luxembourgeoise",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.lalux.lu",
+   "provision": false
+  },
+  {
+   "n": "AXA Luxembourg",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.axa.lu",
+   "provision": false
+  },
+  {
+   "n": "Baloise Luxembourg",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.baloise.lu",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Keine Zulassungssteuer in Luxemburg": {
+   "en": "No registration tax in Luxembourg",
+   "fr": "Pas de taxe d’immatriculation au Luxembourg",
+   "it": "Nessuna tassa di immatricolazione in Lussemburgo",
+   "nl": "Geen registratiebelasting in Luxemburg",
+   "pl": "Brak podatku rejestracyjnego w Luksemburgu",
+   "sr": "Nema poreza na registraciju u Luksemburgu",
+   "mk": "Нема данок на регистрација во Луксембург",
+   "sq": "Pa taksë regjistrimi në Luksemburg"
+  },
+  "Kfz-Steuer (taxe sur les véhicules) pro Jahr": {
+   "en": "Vehicle tax (taxe sur les véhicules) per year",
+   "fr": "Taxe sur les véhicules par an",
+   "it": "Tassa automobilistica (taxe sur les véhicules) all’anno",
+   "nl": "Motorrijtuigenbelasting (taxe sur les véhicules) per jaar",
+   "pl": "Podatek od pojazdu (taxe sur les véhicules) rocznie",
+   "sr": "Porez na vozilo (taxe sur les véhicules) godišnje",
+   "mk": "Данок на возило (taxe sur les véhicules) годишно",
+   "sq": "Taksa e automjetit (taxe sur les véhicules) në vit"
+  }
+ },
+ "quellen": [
+  "https://www.acl.lu/en/mobility/services-tips/car-tax-calculator/ (ACL 2026: CO2 WLTP ab 2021 × 0,9 Diesel / 0,6 andere × Faktor 0,5 + 0,1 je 10 g über 90 g/km, Minimum 30 €, Hybride nach Kraftstoff)",
+  "https://trigger.lu/en/health-car-home/car-tax-sticker-in-luxembourg-how-much-does-the-car-tax-cost (Stand 9.10.2026: je angefangene 10 g, Beispiele 100/130/160 g/km, Abrundung auf ganze Euro, Elektro und Wasserstoff 30 €)",
+  "https://immatriculation.eu/en/taxes (Stand 2026: keine Zulassungssteuer und kein Malus, Beispiel 180 g/km Benzin = 151 €, Verwaltungsgebühr 50 €, MwSt 17 %)",
+  "https://luxtoday.lu/en/knowledge/car-purchase-tax-in-luxembourg (Stand 22.4.2025: Kennzeichen-Stempelgebühr 50 €, Elektro 30 €)",
+  "https://www.mathez-compliance.com/taux-tva-europe/ (MwSt Luxemburg 17 %, keine Änderung 2026)",
+  "https://stripe.com/fr-be/resources/more/luxembourg-vat-rate (MwSt-Regelsatz 17 %)",
+  "https://www.fuel-prices.eu/Luxembourg/ (Kraftstoffpreise 26.10.2026 laut Seitentitel: Benzin 1,746 €/l, Diesel 2,054 €/l; Seite selbst nicht abrufbar)",
+  "https://strategicenergymap.org/fuel-prices/lu/ (Diesel 2,05 €/l)"
+ ],
+ "offen": "Amtliche Seiten (guichet.public.lu, douanes.public.lu, legilux) waren nicht lesbar — Formel aus drei übereinstimmenden Sekundärquellen, Gesetzestext (Art. 36 Loi du 22 décembre 2006) nicht gelesen. Stufen „je angefangene 10 g“ nach trigger.lu und den nachgerechneten Beispielen (130 g = 70 €, 180 g = 151 €). Familienermäßigung (bis 125 €) nicht modelliert. zul = 50 € Verwaltungsgebühr + 50 € Kennzeichenstempel, nur Sekundärquellen.",
+ "richtwerte": "ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

@@ -1,0 +1,166 @@
+{
+ "code": "DK",
+ "stand": "2026-11-14",
+ "laender": {
+  "n": "Dänemark",
+  "f": "🇩🇰",
+  "eu": true,
+  "waehr": "DKK",
+  "ust": 0.25,
+  "zul": 160,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.5,
+  "Diesel": 2.53,
+  "Elektro": 0.35
+ },
+ "ins_base": {
+  "hp": 450,
+  "fk": 0.95
+ },
+ "zentrum": "Kopenhagen",
+ "maut": 40,
+ "kennzeichen": 60,
+ "landworte": [
+  "dänemark",
+  "daenemark",
+  "denmark",
+  "danmark",
+  "danemark",
+  "danimarca",
+  "denemarken",
+  "dania",
+  "danska",
+  "данска",
+  "danimarka",
+  "kopenhagen",
+  "københavn",
+  "kobenhavn",
+  "copenhagen",
+  "aarhus"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1100,
+  "DE": 1000,
+  "CH": 1250,
+  "IT": 1500,
+  "NL": 780,
+  "PL": 1000,
+  "RS": 1750,
+  "BA": 1850,
+  "ME": 2150,
+  "MK": 2150,
+  "XK": 2100,
+  "CZ": 770,
+  "HU": 1350,
+  "SK": 1150,
+  "SI": 1350,
+  "HR": 1450,
+  "FR": 1200,
+  "BE": 950,
+  "LU": 1050,
+  "ES": 2450,
+  "PT": 3050,
+  "SE": 655
+ },
+ "steuerfunktion": "taxDK",
+ "versicherer": [
+  {
+   "n": "Tryg",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.tryg.dk",
+   "provision": false
+  },
+  {
+   "n": "Topdanmark",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.topdanmark.dk",
+   "provision": false
+  },
+  {
+   "n": "Alm. Brand",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.almbrand.dk",
+   "provision": false
+  },
+  {
+   "n": "Codan",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.codan.dk",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungsabgabe (registreringsafgift)": {
+   "en": "Registration duty (registreringsafgift)",
+   "fr": "Taxe d’immatriculation (registreringsafgift)",
+   "it": "Tassa di immatricolazione (registreringsafgift)",
+   "nl": "Registratiebelasting (registreringsafgift)",
+   "pl": "Podatek rejestracyjny (registreringsafgift)",
+   "sr": "Porez na registraciju (registreringsafgift)",
+   "mk": "Данок на регистрација (registreringsafgift)",
+   "sq": "Taksa e regjistrimit (registreringsafgift)"
+  },
+  "Zulassungsabgabe (registreringsafgift), Elektroauto ermäßigt": {
+   "en": "Registration duty (registreringsafgift), reduced for electric cars",
+   "fr": "Taxe d’immatriculation (registreringsafgift), réduite pour voiture électrique",
+   "it": "Tassa di immatricolazione (registreringsafgift), ridotta per auto elettrica",
+   "nl": "Registratiebelasting (registreringsafgift), verlaagd voor elektrische auto",
+   "pl": "Podatek rejestracyjny (registreringsafgift), obniżony dla auta elektrycznego",
+   "sr": "Porez na registraciju (registreringsafgift), umanjen za električni automobil",
+   "mk": "Данок на регистрација (registreringsafgift), намален за електричен автомобил",
+   "sq": "Taksa e regjistrimit (registreringsafgift), e ulur për veturë elektrike"
+  },
+  "Zulassungsabgabe (registreringsafgift), Plug-in-Hybrid ermäßigt": {
+   "en": "Registration duty (registreringsafgift), reduced for plug-in hybrids",
+   "fr": "Taxe d’immatriculation (registreringsafgift), réduite pour hybride rechargeable",
+   "it": "Tassa di immatricolazione (registreringsafgift), ridotta per ibrida plug-in",
+   "nl": "Registratiebelasting (registreringsafgift), verlaagd voor plug-in hybride",
+   "pl": "Podatek rejestracyjny (registreringsafgift), obniżony dla hybrydy plug-in",
+   "sr": "Porez na registraciju (registreringsafgift), umanjen za plug-in hibrid",
+   "mk": "Данок на регистрација (registreringsafgift), намален за плаг-ин хибрид",
+   "sq": "Taksa e regjistrimit (registreringsafgift), e ulur për hibrid plug-in"
+  },
+  "Eigentümersteuer (grøn ejerafgift) pro Jahr": {
+   "en": "Ownership tax (grøn ejerafgift) per year",
+   "fr": "Taxe de possession (grøn ejerafgift) par an",
+   "it": "Tassa di possesso (grøn ejerafgift) all’anno",
+   "nl": "Eigenaarsbelasting (grøn ejerafgift) per jaar",
+   "pl": "Podatek od posiadania (grøn ejerafgift) rocznie",
+   "sr": "Porez na vlasništvo (grøn ejerafgift) godišnje",
+   "mk": "Данок на сопственост (grøn ejerafgift) годишно",
+   "sq": "Taksa e pronësisë (grøn ejerafgift) në vit"
+  },
+  "Ausgleichsabgabe Diesel (udligningsafgift) pro Jahr": {
+   "en": "Diesel equalisation duty (udligningsafgift) per year",
+   "fr": "Taxe de compensation diesel (udligningsafgift) par an",
+   "it": "Tassa di compensazione diesel (udligningsafgift) all’anno",
+   "nl": "Dieselcompensatieheffing (udligningsafgift) per jaar",
+   "pl": "Opłata wyrównawcza dla diesla (udligningsafgift) rocznie",
+   "sr": "Taksa za izjednačavanje za dizel (udligningsafgift) godišnje",
+   "mk": "Надомест за изедначување за дизел (udligningsafgift) годишно",
+   "sq": "Taksa barazuese për naftë (udligningsafgift) në vit"
+  }
+ },
+ "quellen": [
+  "https://tax.dk/jv/ia/I_A_1_4_2.htm (Den Juridiske Vejledning 2026-2, I.A.1.4.2: Skala 2026 25/85/150 % mit Stufen 76.400/237.400 kr, CO2-Zuschlag 294/587/1.115 kr je g/km bis 107/137 g, Grundfreibetrag 25.500 kr)",
+  "https://tax.dk/jv/ia/I_A_1_4_5.htm (I.A.1.4.5: Elektro 40 % bis 2026, Sonderfreibetrag 161.300 kr; Plug-in < 50 g/km 68 %, 43.000 kr)",
+  "https://tax.dk/jv/ia/I_A_1_5_1.htm (I.A.1.5.1: steuerpflichtiger Wert = üblicher Preis inkl. Moms, ohne Registreringsafgift)",
+  "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/saa-meget-falder-afgiften-paa-benzinbiler-i-2026 (FDM 30.10.2025: Stufen 76.400/237.400 kr, Elektro-Freibetrag 161.300 kr, Grenze rund 419.000 kr)",
+  "https://fdm.dk/nyheder/bilist/2025-10-saa-meget-falder-afgiften-paa-dyre-elbiler-2026 (FDM: gleiche Werte)",
+  "https://trykintsugi.com/de/sales-tax-guides/europe/denmark (Moms 25 % im Jahr 2026)",
+  "https://www.fuel-prices.eu/Denmark/ (EU Weekly Oil Bulletin 2.11.2026: Euro-Super 95 2,498 €/l, Diesel 2,529 €/l)",
+  "https://tax.dk/jv/ia/I_A_3_3_1.htm (Den Juridiske Vejledning 2026-2, I.A.3.3.1: Tabelle § 3 c Stk. 1 A mit Grundbeträgen und 2026-Sätzen je Halbjahr, Abgabe 460 … 16.000 kr, Ausgleichsabgabe Diesel 120 … 4.580 kr; „forhøjes i 2026 med 17,2 pct.“, WLTP)",
+  "https://tax.dk/jv/ia/I_A_3_4.htm (I.A.3.4: „Afgiftsperioden er 6 måneder.“)",
+  "https://tax.dk/jv/ia/I_A_3_3.htm (I.A.3.3: Partikelzuschlag 1.000 kr/Jahr nur über 5 mg/km bzw. ohne Messung)",
+  "https://technical-regulation-information-system.ec.europa.eu/mt/notification/26442/text/D/DA (Lovforslag L 23 2024/25, TRIS 26442: Grundbeträge § 3 c Stk. 1 A „pr. 6 måneder“, Ausgleichsabgabe −30 % für 2025/2026)",
+  "https://ft.dk/ripdf/samling/20241/lovforslag/l178/20241_l178_som_fremsat.pdf (L 178 2024/25 → Lov 563/2025: „Fra og med kalenderåret 2026 forhøjes … med 17,2 pct.“)",
+  "https://danskelove.dk/br%C3%A6ndstofforbrugsafgiftsloven/3c (§ 3 c Stk. 3 und 4, inoffizieller Gesetzestext ohne Tabelle)",
+  "https://fdm.dk/nyheder/bilist/2025-09-2026-bliver-endnu-dyrere-afgift-stiger-med-op-til-10-procent (FDM: Elektro/Plug-in 2026 460 kr je Halbjahr, 920 kr im Jahr)",
+  "https://mobilsiden.dk/nyheder/opkoblede-biler/co2-ejerafgift-paa-elbiler-stiger-10-i-2026/ (Elektro 420 → 460 kr je Halbjahr)"
+ ],
+ "offen": "CO2-ejerafgift 2026 eingebaut (tax.dk I.A.3.3.1, alle Zeilen aus Grundbeträgen L 23 × 1,172 bzw. −30 % nachgerechnet); Wortlaut-Spalte 2026 steht amtlich nur auf tax.dk, retsinformation.dk/skat.dk nicht lesbar. Plug-in nach gewichtetem WLTP-Wert angenommen (nicht ausdrücklich belegt). Kein Gewichtszuschlag für Elektro 2026 gefunden (nur durch Fehlen belegt). Partikelzuschlag bei Euro 6 nicht angesetzt (Grenze 5 mg/km, Euro-6-Grenzwert 4,5 mg/km nicht aus Quelle). Ab 2027 Ausgleichsabgabe nur −21 % (höher). CO2-Zuschlag der Registreringsafgift und Plug-in-Regel (68 %, 43.000 kr) nur aus einer (amtlichen) Quelle; Reihenfolge Elektro/Plug-in nicht ausdrücklich belegt (stimmig mit FDM-Grenze rund 419.000 kr). Eingegebener Preis gilt als Preis ohne Registreringsafgift.",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

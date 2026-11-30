@@ -1,0 +1,137 @@
+{
+ "code": "CY",
+ "stand": "2026-11-11",
+ "laender": {
+  "n": "Zypern",
+  "f": "🇨🇾",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.19,
+  "zul": 150,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.72,
+  "Diesel": 2.0,
+  "Elektro": 0.3
+ },
+ "ins_base": {
+  "hp": 350,
+  "fk": 0.9
+ },
+ "zentrum": "Nikosia",
+ "maut": 0,
+ "kennzeichen": 60,
+ "landworte": [
+  "zypern",
+  "cyprus",
+  "κύπρος",
+  "κυπρος",
+  "kypros",
+  "chypre",
+  "cipro",
+  "cypr",
+  "kipar",
+  "кипар",
+  "qipro",
+  "nikosia",
+  "nicosia",
+  "λευκωσία",
+  "lefkosia",
+  "limassol",
+  "λεμεσός",
+  "larnaka",
+  "larnaca"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 2780,
+  "DE": 3150,
+  "CH": 3350,
+  "IT": 3100,
+  "NL": 3700,
+  "PL": 3150,
+  "RS": 2165,
+  "BA": 2300,
+  "ME": 1950,
+  "MK": 1735,
+  "XK": 1820,
+  "CZ": 3100,
+  "HU": 2545,
+  "SK": 2745,
+  "SI": 2695,
+  "HR": 2555,
+  "FR": 3950,
+  "BE": 3800,
+  "LU": 3650,
+  "ES": 4800,
+  "PT": 5400,
+  "SE": 4200,
+  "DK": 3900,
+  "NO": 4500,
+  "FI": 4300,
+  "RO": 2150,
+  "BG": 1800,
+  "GR": 1000
+ },
+ "steuerfunktion": "taxCY",
+ "versicherer": [
+  {
+   "n": "CNP Asfalistiki",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.cnpasfalistiki.com",
+   "provision": false
+  },
+  {
+   "n": "Atlantic Insurance",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.atlantic.com.cy",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer — in Zypern abgeschafft": {
+   "en": "Registration tax — abolished in Cyprus",
+   "fr": "Taxe d’immatriculation — supprimée à Chypre",
+   "it": "Tassa di immatricolazione — abolita a Cipro",
+   "nl": "Registratiebelasting — afgeschaft in Cyprus",
+   "pl": "Podatek rejestracyjny — zniesiony na Cyprze",
+   "sr": "Porez na registraciju — ukinut na Kipru",
+   "mk": "Данок на регистрација — укинат во Кипар",
+   "sq": "Taksa e regjistrimit — e shfuqizuar në Qipro"
+  },
+  "Kfz-Steuer (nach CO₂) pro Jahr": {
+   "en": "Vehicle tax (CO₂-based) per year",
+   "fr": "Taxe sur les véhicules (selon le CO₂) par an",
+   "it": "Tassa automobilistica (in base alla CO₂) all’anno",
+   "nl": "Motorrijtuigenbelasting (op basis van CO₂) per jaar",
+   "pl": "Podatek od pojazdu (według CO₂) rocznie",
+   "sr": "Porez na vozilo (prema CO₂) godišnje",
+   "mk": "Данок на возило (според CO₂) годишно",
+   "sq": "Taksa e automjetit (sipas CO₂) në vit"
+  },
+  "Kfz-Steuer — Elektroauto befreit": {
+   "en": "Vehicle tax — electric cars exempt",
+   "fr": "Taxe sur les véhicules — voitures électriques exonérées",
+   "it": "Tassa automobilistica — auto elettriche esenti",
+   "nl": "Motorrijtuigenbelasting — elektrische auto’s vrijgesteld",
+   "pl": "Podatek od pojazdu — auta elektryczne zwolnione",
+   "sr": "Porez na vozilo — električni automobili oslobođeni",
+   "mk": "Данок на возило — електричните автомобили ослободени",
+   "sq": "Taksa e automjetit — veturat elektrike të përjashtuara"
+  }
+ },
+ "quellen": [
+  "https://www.cylaw.org/nomoi/arith/2019_1_039.pdf (Gesetz 39(I)/2019: Verbrauchsteuer bei Zulassung für Pkw 870321–870390 abgeschafft)",
+  "https://www.cylaw.org/nomoi/arith/2019_1_047.pdf (Gesetz 47(I)/2019: Kfz-Steuer nach CO₂ gestaffelt 0,50/3/5/10 € je g, Deckel 1.500 €)",
+  "https://www.mcw.gov.cy/mcw/rtd/rtd.nsf/rtd63_gr/rtd63_gr?OpenDocument (RTD, Gesetz 86/1972 konsolidiert Mai 2025, Anhang I Teil I: Eintragungsgebühr 150 €, WLTP ÷ 1,30, Elektro 0 €, Euro-6-Zuschlag 0 €)",
+  "https://www.cylaw.org/nomoi/arith/2026_1_022.pdf (Änderung 2026 betrifft nur die Zahlungsfrist; 94(I)/2025, 146(I)/2025, 77(I)/2026 ohne Änderung der Sätze)",
+  "https://index.cy/articles/road-tax-cyprus-guide/ (Kfz-Steuer-Tabelle, Elektro 0 €, Deckel 1.500 €, Stand 9/2026)",
+  "https://www.hba.com.cy/articles/cyprus-road-tax-2019-the-new-circulation-tax-rates-for-new-registrations/ (Kfz-Steuer-Tabelle ab 2019)",
+  "https://www.mof.gov.cy/mof/customs/customs.nsf/All/E7F318AF04596B09C22586D50031D0F5 (Zollbehörde: MwSt 19 %, keine Verbrauchsteuer auf Pkw)",
+  "https://www.zenolegal.com/resources/cyprus-driving-licence-car-import-2026 (MwSt 19 %, Gebühr rund 150 €)",
+  "https://www.fuel-prices.eu/Cyprus/02-11-2026/ (Kraftstoffpreise, EU Weekly Oil Bulletin 2.11.2026: 1,716 / 2,002 €/l; gleich in der Excel-Datei der EU-Kommission)"
+ ],
+ "offen": "Sonderabgabe 12/22/32 € (Anhang I Nr. 10(β), Hubraum/CO₂) nicht modelliert — ob sie für Pkw ab 2019 gilt, ist offen. WLTP ÷ 1,30 nur im Gesetzestext belegt (keine Zweitquelle). Kennzeichenkosten nicht belegt. Linksverkehr; keine Straßenverbindung — Entfernungen als Landweg Athen + Fähre Piräus geschätzt, Fährkosten nicht modelliert.",
+ "richtwerte": "zul (GR nur Zulassungsbescheinigung und Kennzeichen), ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

@@ -1,0 +1,144 @@
+{
+ "code": "LT",
+ "stand": "2026-11-14",
+ "laender": {
+  "n": "Litauen",
+  "f": "🇱🇹",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.21,
+  "zul": 22,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.84,
+  "Diesel": 2.22,
+  "Elektro": 0.25
+ },
+ "ins_base": {
+  "hp": 220,
+  "fk": 0.85
+ },
+ "zentrum": "Vilnius",
+ "maut": 0,
+ "kennzeichen": 7,
+ "landworte": [
+  "litauen",
+  "lithuania",
+  "lietuva",
+  "lituanie",
+  "lituania",
+  "litouwen",
+  "litwa",
+  "litvanija",
+  "литванија",
+  "литванија",
+  "lituani",
+  "vilnius",
+  "wilno",
+  "kaunas",
+  "kowno",
+  "klaipėda",
+  "klaipeda"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1150,
+  "DE": 1040,
+  "CH": 1740,
+  "IT": 1970,
+  "NL": 1290,
+  "PL": 470,
+  "RS": 1550,
+  "BA": 1720,
+  "ME": 1870,
+  "MK": 1720,
+  "XK": 1670,
+  "CZ": 1040,
+  "HU": 1140,
+  "SK": 1040,
+  "SI": 1470,
+  "HR": 1470,
+  "FR": 1840,
+  "BE": 1440,
+  "LU": 1540,
+  "ES": 2990,
+  "PT": 3590,
+  "SE": 780,
+  "DK": 940,
+  "NO": 1300,
+  "FI": 700,
+  "RO": 1620,
+  "BG": 1970,
+  "GR": 2620,
+  "CY": 3620,
+  "IE": 2280,
+  "GB": 1810,
+  "EE": 610,
+  "LV": 300
+ },
+ "steuerfunktion": "taxLT",
+ "versicherer": [
+  {
+   "n": "Lietuvos draudimas",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.ld.lt",
+   "provision": false
+  },
+  {
+   "n": "ERGO",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.ergo.lt",
+   "provision": false
+  },
+  {
+   "n": "BTA",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.bta.lt",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Registrierungssteuer (registracijos mokestis) nach CO₂": {
+   "en": "Registration tax (registracijos mokestis) based on CO₂",
+   "fr": "Taxe d’immatriculation (registracijos mokestis) selon le CO₂",
+   "it": "Tassa di immatricolazione (registracijos mokestis) in base alla CO₂",
+   "nl": "Registratiebelasting (registracijos mokestis) op basis van CO₂",
+   "pl": "Podatek rejestracyjny (registracijos mokestis) według CO₂",
+   "sr": "Porez na registraciju (registracijos mokestis) prema CO₂",
+   "mk": "Данок на регистрација (registracijos mokestis) според CO₂",
+   "sq": "Taksa e regjistrimit (registracijos mokestis) sipas CO₂"
+  },
+  "Registrierungssteuer — Elektroauto befreit": {
+   "en": "Registration tax — electric cars exempt",
+   "fr": "Taxe d’immatriculation — voitures électriques exonérées",
+   "it": "Tassa di immatricolazione — auto elettriche esenti",
+   "nl": "Registratiebelasting — elektrische auto’s vrijgesteld",
+   "pl": "Podatek rejestracyjny — auta elektryczne zwolnione",
+   "sr": "Porez na registraciju — električni automobili oslobođeni",
+   "mk": "Данок на регистрација — електричните автомобили ослободени",
+   "sq": "Taksa e regjistrimit — veturat elektrike të përjashtuara"
+  },
+  "Jährliche Kfz-Steuer — für private Pkw in Litauen nicht erhoben": {
+   "en": "Annual vehicle tax — not levied on private cars in Lithuania",
+   "fr": "Taxe annuelle sur les véhicules — non perçue sur les voitures particulières en Lituanie",
+   "it": "Tassa automobilistica annuale — non applicata alle auto private in Lituania",
+   "nl": "Jaarlijkse motorrijtuigenbelasting — niet geheven op particuliere auto’s in Litouwen",
+   "pl": "Roczny podatek od pojazdów — nie pobiera się od prywatnych aut na Litwie",
+   "sr": "Godišnji porez na vozila — ne naplaćuje se za privatne automobile u Litvaniji",
+   "mk": "Годишен данок на возила — не се наплатува за приватни автомобили во Литванија",
+   "sq": "Taksa vjetore e automjetit — nuk aplikohet për veturat private në Lituani"
+  }
+ },
+ "quellen": [
+  "https://www.regitra.lt/paslaugos/transporto-priemones/automobiliu-registracijos-mokestis/ (Regitra: Registrierungssteuer seit 1.7.2020, über 130 g/km, Spalten nach Kraftstoff; amtlich) · https://www.regitra.lt/wp-content/uploads/2026/01/indeksavimas-2026-1.png (Tabelle 2026 nach Indexierung; amtlich)",
+  "https://www.wheelstreet.lt/en/straipsniai/tarsos-mokestis-skaiciuokle-2026 (Tabelle 2026 übereinstimmend; nicht jährlich)",
+  "https://reidasofficial.lt/naujienos/registruoji-automobili-sis-co%e2%82%82-rodiklis-2026-m-kainuos-brangiau/ (Indexierung 2026, Beispiel 141 g/km = 43,26 €)",
+  "https://reidasofficial.lt/naujienos/metinis-automobilio-tarsos-mokestis/ (5.6.2026: keine jährliche Umweltsteuer) · https://reidasofficial.lt/naujienos/metinis-tarsos-mokestis-automobiliams-9-proc-pvm-remontui/ (7.9.2026) · https://reidasofficial.lt/?p=334432 (Luxussteuer im Seimas abgelehnt, 25.8.2026)",
+  "https://finmin.lrv.lt/lt/veiklos-sritys/mokesciai/pagrindiniai-mokesciai/pridetines-vertes-mokestis (PVM 21 %; amtlich) · https://finmin.lrv.lt/en/news/amendments-to-tax-laws-adopted-by-the-seimas (Reform 2026 nur ermäßigte Sätze; amtlich)",
+  "https://www.regitra.lt/paslaugos/transporto-priemones/kainos/ (Zulassung Neuwagen 14,48 €; amtlich) · https://www.regitra.lt/paslaugos/numerio-zenklai/kainos/ (Kennzeichen 7,20 €; amtlich)",
+  "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en (EU Weekly Oil Bulletin 9.11.2026: 1,843 / 2,225 €/l) · https://www.fuel-prices.eu/Lithuania/"
+ ],
+ "offen": "Gesetzestext (Nr. XIII-2690, e-tar.lt) nicht lesbar — Tabelle aus Regitra (amtlich, Bild) und zwei Sekundärquellen übereinstimmend. Dass es keine jährliche Pkw-Steuer gibt, nur aus Sekundärquellen (2026) belegt. Geänderte Indexierung ab 2026 (Entwurf TAP-25-455) nicht verfolgt — Tabelle 2027 im Januar prüfen. Regitra-Gebühren nur eine Quelle. Strompreis nicht recherchiert.",
+ "richtwerte": "ins_base, maut, Elektro-Strompreis und Entfernungen (Vilnius, aus Riga und Warschau abgeleitet) sind Schätzwerte; zul und kennzeichen nach Regitra gerundet."
+}

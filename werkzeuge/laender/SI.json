@@ -1,0 +1,64 @@
+{
+ "code": "SI",
+ "stand": "2026-11-03",
+ "laender": {"n": "Slowenien", "f": "🇸🇮", "eu": true, "waehr": "EUR", "ust": 0.22, "zul": 80, "stufe": "voll"},
+ "energy": {"Benzin": 1.73, "Diesel": 1.91, "Elektro": 0.22},
+ "ins_base": {"hp": 240, "fk": 0.85},
+ "zentrum": "Ljubljana",
+ "maut": 16,
+ "kennzeichen": 60,
+ "landworte": ["slowenien", "slovenia", "slovenija", "ljubljana", "laibach", "slovénie", "słowenia"],
+ "landsprache": "en",
+ "entfernung": {"AT": 380, "DE": 400, "CH": 610, "IT": 470, "NL": 1150, "PL": 1000, "RS": 530, "BA": 560, "ME": 820, "MK": 950, "XK": 880, "CZ": 640, "HU": 460, "SK": 410},
+ "steuerfunktion": "taxSI",
+ "versicherer": [
+  {"n": "Zavarovalnica Triglav", "art": "Kfz-Versicherung", "url": "https://www.triglav.si", "provision": false},
+  {"n": "Generali zavarovalnica", "art": "Kfz-Versicherung", "url": "https://www.generali.si", "provision": false},
+  {"n": "Zavarovalnica Sava", "art": "Kfz-Versicherung", "url": "https://www.zav-sava.si", "provision": false},
+  {"n": "GRAWE zavarovalnica", "art": "Kfz-Versicherung", "url": "https://www.grawe.si", "provision": false}
+ ],
+ "uebersetzungen": {
+  "Kfz-Steuer DMV bei der Erstzulassung": {
+   "en": "Motor vehicle tax DMV at first registration",
+   "fr": "Taxe sur les véhicules DMV à la première immatriculation",
+   "it": "Imposta sui veicoli DMV alla prima immatricolazione",
+   "nl": "Motorrijtuigenbelasting DMV bij eerste registratie",
+   "pl": "Podatek od pojazdów DMV przy pierwszej rejestracji",
+   "sr": "Porez na motorna vozila DMV pri prvoj registraciji",
+   "mk": "Данок на моторни возила DMV при прва регистрација",
+   "sq": "Taksa e automjeteve DMV në regjistrimin e parë"
+  },
+  "Elektroauto — keine DMV": {
+   "en": "Electric car — no DMV",
+   "fr": "Voiture électrique — pas de DMV",
+   "it": "Auto elettrica — nessuna DMV",
+   "nl": "Elektrische auto — geen DMV",
+   "pl": "Auto elektryczne — bez DMV",
+   "sr": "Električni automobil — bez DMV",
+   "mk": "Електричен автомобил — без DMV",
+   "sq": "Veturë elektrike — pa DMV"
+  },
+  "Jahresabgabe für die Straßenbenutzung (letna dajatev)": {
+   "en": "Annual road use charge (letna dajatev)",
+   "fr": "Redevance annuelle d’utilisation des routes (letna dajatev)",
+   "it": "Tassa annuale per l’uso delle strade (letna dajatev)",
+   "nl": "Jaarlijkse heffing voor weggebruik (letna dajatev)",
+   "pl": "Roczna opłata za korzystanie z dróg (letna dajatev)",
+   "sr": "Godišnja taksa za korišćenje puteva (letna dajatev)",
+   "mk": "Годишна такса за користење патишта (letna dajatev)",
+   "sq": "Tarifa vjetore për përdorimin e rrugëve (letna dajatev)"
+  }
+ },
+ "quellen": [
+  "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2020-01-3626/zakon-o-davku-na-motorna-vozila-zdmv-1 (ZDMV-1, Art. 9–16: CO2- und Euro-Tabellen, Elektro 0 €)",
+  "https://narociavto.si/izracun-dmv/ (gleiche Tabellen und Rechenbeispiel)",
+  "https://hac.si/cestna-taksa-za-avto/ (Jahresabgabe nach Hubraum 62–565 €)",
+  "https://www.zurnal24.si/avto/razkrivamo-koliko-bodo-morali-drzavi-placevati-lastniki-e-avtov-421034 (gleiche Hubraumstufen)",
+  "https://hac.si/cestna-taksa-za-elektricna-vozila-cenik-izracun/ (Elektro: 0,118904 bzw. 0,169863 € je Tag nach zulässiger Gesamtmasse)",
+  "https://www.amzs.si/novice/aktualne-informacije/2025-01-13-nova-dajatev-za-lastnike-elektricnih-vozil (Elektro-Abgabe seit 1.1.2025, Uradni list 52/2024)",
+  "https://taxsummaries.pwc.com/Slovenia/Corporate/Other-taxes (DDV-Regelsatz 22 %)",
+  "https://www.fuel-prices.eu/news/slovenia-fuel-prices-weekly-recap-2026-10-26/ (Kraftstoffpreise, EU Weekly Oil Bulletin 26.10.2026)"
+ ],
+ "offen": "DMV mit Euro 6d gerechnet (30 € Benzin / 45 € Diesel); Fahrzeuge über Euro 6d zahlen 10 / 15 €. Spätere Änderungen von ZDMV-1 auf pisrs.si nicht prüfbar (Seite nicht lesbar). Elektro-Jahresabgabe nach zulässiger Gesamtmasse — angenähert über das Leergewicht. Hybride nach Hubraumtabelle angenommen (keine Quelle nennt sie ausdrücklich).",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

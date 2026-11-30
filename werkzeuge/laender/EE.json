@@ -1,0 +1,149 @@
+{
+ "code": "EE",
+ "stand": "2026-11-13",
+ "laender": {
+  "n": "Estland",
+  "f": "🇪🇪",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.24,
+  "zul": 40,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.86,
+  "Diesel": 2.11,
+  "Elektro": 0.22
+ },
+ "ins_base": {
+  "hp": 250,
+  "fk": 0.85
+ },
+ "zentrum": "Tallinn",
+ "maut": 0,
+ "kennzeichen": 40,
+ "landworte": [
+  "estland",
+  "estonia",
+  "eesti",
+  "estonie",
+  "estonsko",
+  "estonija",
+  "естонија",
+  "estoni",
+  "tallinn",
+  "tallin",
+  "tartu",
+  "pärnu"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1700,
+  "DE": 1550,
+  "CH": 2250,
+  "IT": 2500,
+  "NL": 1800,
+  "PL": 1000,
+  "RS": 2250,
+  "BA": 2450,
+  "ME": 2700,
+  "MK": 2700,
+  "XK": 2600,
+  "BE": 1950,
+  "BG": 2800,
+  "CY": 4200,
+  "CZ": 1550,
+  "DK": 1060,
+  "ES": 3500,
+  "FI": 90,
+  "FR": 2350,
+  "GB": 2320,
+  "GR": 3200,
+  "HR": 2150,
+  "HU": 1650,
+  "IE": 2790,
+  "LU": 2050,
+  "NO": 920,
+  "PT": 4100,
+  "RO": 2400,
+  "SE": 400,
+  "SI": 2050,
+  "SK": 1550
+ },
+ "steuerfunktion": "taxEE",
+ "versicherer": [
+  {
+   "n": "If Kindlustus",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.if.ee",
+   "provision": false
+  },
+  {
+   "n": "ERGO Insurance",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.ergo.ee",
+   "provision": false
+  },
+  {
+   "n": "Swedbank P&C Insurance",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.swedbank.ee",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Registrierungsgebühr (registreerimistasu) nach CO₂ und Masse": {
+   "en": "Registration fee (registreerimistasu) based on CO₂ and weight",
+   "fr": "Taxe d’immatriculation (registreerimistasu) selon le CO₂ et la masse",
+   "it": "Tassa di immatricolazione (registreerimistasu) in base a CO₂ e massa",
+   "nl": "Registratieheffing (registreerimistasu) op basis van CO₂ en massa",
+   "pl": "Opłata rejestracyjna (registreerimistasu) według CO₂ i masy",
+   "sr": "Taksa za registraciju (registreerimistasu) prema CO₂ i masi",
+   "mk": "Такса за регистрација (registreerimistasu) според CO₂ и маса",
+   "sq": "Tarifa e regjistrimit (registreerimistasu) sipas CO₂ dhe masës"
+  },
+  "Registrierungsgebühr (registreerimistasu), Elektroauto nach Masse": {
+   "en": "Registration fee (registreerimistasu), electric car based on weight",
+   "fr": "Taxe d’immatriculation (registreerimistasu), voiture électrique selon la masse",
+   "it": "Tassa di immatricolazione (registreerimistasu), auto elettrica in base alla massa",
+   "nl": "Registratieheffing (registreerimistasu), elektrische auto op basis van massa",
+   "pl": "Opłata rejestracyjna (registreerimistasu), auto elektryczne według masy",
+   "sr": "Taksa za registraciju (registreerimistasu), električni automobil prema masi",
+   "mk": "Такса за регистрација (registreerimistasu), електричен автомобил според маса",
+   "sq": "Tarifa e regjistrimit (registreerimistasu), veturë elektrike sipas masës"
+  },
+  "Kfz-Steuer (mootorsõidukimaks) nach CO₂ und Masse, pro Jahr": {
+   "en": "Vehicle tax (mootorsõidukimaks) based on CO₂ and weight, per year",
+   "fr": "Taxe sur les véhicules (mootorsõidukimaks) selon le CO₂ et la masse, par an",
+   "it": "Tassa automobilistica (mootorsõidukimaks) in base a CO₂ e massa, all’anno",
+   "nl": "Motorrijtuigenbelasting (mootorsõidukimaks) op basis van CO₂ en massa, per jaar",
+   "pl": "Podatek od pojazdu (mootorsõidukimaks) według CO₂ i masy, rocznie",
+   "sr": "Porez na vozilo (mootorsõidukimaks) prema CO₂ i masi, godišnje",
+   "mk": "Данок на возило (mootorsõidukimaks) според CO₂ и маса, годишно",
+   "sq": "Taksa e automjetit (mootorsõidukimaks) sipas CO₂ dhe masës, në vit"
+  },
+  "Kfz-Steuer (mootorsõidukimaks), Elektroauto nach Masse, pro Jahr": {
+   "en": "Vehicle tax (mootorsõidukimaks), electric car based on weight, per year",
+   "fr": "Taxe sur les véhicules (mootorsõidukimaks), voiture électrique selon la masse, par an",
+   "it": "Tassa automobilistica (mootorsõidukimaks), auto elettrica in base alla massa, all’anno",
+   "nl": "Motorrijtuigenbelasting (mootorsõidukimaks), elektrische auto op basis van massa, per jaar",
+   "pl": "Podatek od pojazdu (mootorsõidukimaks), auto elektryczne według masy, rocznie",
+   "sr": "Porez na vozilo (mootorsõidukimaks), električni automobil prema masi, godišnje",
+   "mk": "Данок на возило (mootorsõidukimaks), електричен автомобил според маса, годишно",
+   "sq": "Taksa e automjetit (mootorsõidukimaks), veturë elektrike sipas masës, në vit"
+  }
+ },
+ "quellen": [
+  "https://www.riigiteataja.ee/api/v1/akt/114112025022/blob-html (Liiklusseadus, Fassung ab 1.1.2026, Kap. 12³ § 190²²: Registrierungsgebühr; Fassung ab 1.10.2026 id 111072026045 wortgleich; amtlich)",
+  "https://www.riigiteataja.ee/api/v1/akt/114112025027/blob-html (Mootorsõidukimaksu seadus, Fassung 2026, § 12 Jahressteuer, § 14 Altersfaktor; amtlich)",
+  "https://www.fin.ee/sites/default/files/documents/2026-05/Automaksu%20anal%C3%BC%C3%BCs.pdf (Rahandusministeerium, Automaksu analüüs 2026: Beispiel 150 g/2.000 kg → 1.065 € / 149 €; amtlich)",
+  "https://www.transpordiamet.ee/sites/default/files/documents/2026-02/Mootors%C3%B5idukimaksu%20avaliku%20kalkulaatori%20registreerimistasu%20ja%20omanikuvahetustasu%20arvutamise%20API%20V2%20t%C3%A4iendatud%20juhend.pdf (Transpordiamet, Rechner-Leitfaden 30.1.2026: Komponenten, täismass als Pflichtfeld; amtlich)",
+  "https://emta.ee/eraklient/maksud-ja-tasumine/muud-maksud/mootorsoidukimaks/eriheite-osa-arvutamine (EMTA, CO₂-Stufen 118/151/201 zu 3/3,5/4 €, Stand 12.2.2026; amtlich)",
+  "https://emta.ee/eraklient/maksud-ja-tasumine/muud-maksud/mootorsoidukimaks/maksumaarad-ja-maksu-arvutamine (EMTA, Grundbetrag 50 €; amtlich)",
+  "https://emta.ee/ariklient/maksud-ja-tasumine/kaibemaks (EMTA, käibemaks 24 % seit 1.7.2025; amtlich)",
+  "https://taxnews.ey.com/news/2025-1409-estonia-abolishes-temporary-defense-tax-increases-several-tax-rates (EY: 24 % dauerhaft)",
+  "https://www.fuel-prices.eu/Estonia/ (EU Weekly Oil Bulletin 2.11.2026: 1,863 / 2,113 €/l)"
+ ],
+ "offen": "Gesetz und Rechner rechnen mit der zulässigen Gesamtmasse (täismass); die Seite kennt nur das Eigengewicht — genähert als Eigengewicht + 450 kg (keine amtliche Umrechnung). Unter 2.000 kg Gesamtmasse ohne Wirkung. Plug-in nur bei „Hybrid (Benzin)“ bis 50 g/km angenommen (Masseschwelle 2.200 statt 2.000 kg). Anteilige Steuer im Zulassungsjahr (nach Tagen) nicht modelliert. M1 mit mehr als 7 Sitzen (N1-Satz, ab 2026) nicht modelliert. Riigilõiv für Zulassung und Kennzeichen nicht belegt (zul, kennzeichen Schätzwerte). Ab 1.1.2028 steigen die Sätze der Registrierungsgebühr (Grundbetrag 225 €) — dann nachziehen.",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen (Tallinn, nach Süden über die Via Baltica) sind Schätzwerte."
+}

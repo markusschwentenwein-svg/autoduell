@@ -1,0 +1,170 @@
+{
+ "code": "MT",
+ "stand": "2026-11-14",
+ "laender": {
+  "n": "Malta",
+  "f": "🇲🇹",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.18,
+  "zul": 15,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.34,
+  "Diesel": 1.21,
+  "Elektro": 0.13
+ },
+ "ins_base": {
+  "hp": 350,
+  "fk": 0.9
+ },
+ "zentrum": "Valletta",
+ "maut": 0,
+ "kennzeichen": 70,
+ "landworte": [
+  "malta",
+  "malte",
+  "maltë",
+  "малта",
+  "valletta",
+  "la valletta",
+  "la valette",
+  "birkirkara",
+  "sliema",
+  "gozo",
+  "għawdex",
+  "ghawdex",
+  "mosta"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 2400,
+  "DE": 2040,
+  "CH": 1830,
+  "IT": 1550,
+  "NL": 2630,
+  "PL": 3050,
+  "RS": 2670,
+  "BA": 2650,
+  "ME": 2450,
+  "MK": 2240,
+  "XK": 2320,
+  "CZ": 2420,
+  "HU": 2520,
+  "SK": 2450,
+  "SI": 2020,
+  "HR": 2190,
+  "FR": 2400,
+  "BE": 2470,
+  "LU": 2230,
+  "ES": 3130,
+  "PT": 3700,
+  "SE": 3700,
+  "DK": 3050,
+  "NO": 3650,
+  "FI": 4150,
+  "RO": 2650,
+  "BG": 2300,
+  "GR": 1500,
+  "CY": 2500,
+  "IE": 3310,
+  "GB": 2840,
+  "EE": 4050,
+  "LV": 3740,
+  "LT": 3540
+ },
+ "steuerfunktion": "taxMT",
+ "versicherer": [
+  {
+   "n": "GasanMamo",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.gasanmamo.com",
+   "provision": false
+  },
+  {
+   "n": "MAPFRE Middlesea",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.mapfre.com.mt",
+   "provision": false
+  },
+  {
+   "n": "Atlas Insurance",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.atlas.com.mt",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer (registration tax), CO₂-Anteil": {
+   "en": "Registration tax, CO₂ component",
+   "fr": "Taxe d’immatriculation (registration tax), part CO₂",
+   "it": "Tassa di immatricolazione (registration tax), quota CO₂",
+   "nl": "Registratiebelasting (registration tax), CO₂-deel",
+   "pl": "Podatek rejestracyjny (registration tax), część za CO₂",
+   "sr": "Porez na registraciju (registration tax), deo za CO₂",
+   "mk": "Данок на регистрација (registration tax), дел за CO₂",
+   "sq": "Taksa e regjistrimit (registration tax), pjesa e CO₂"
+  },
+  "Zulassungssteuer, Längenanteil (Länge nach Karosserieform angenommen)": {
+   "en": "Registration tax, length component (length assumed from body type)",
+   "fr": "Taxe d’immatriculation, part longueur (longueur estimée selon la carrosserie)",
+   "it": "Tassa di immatricolazione, quota lunghezza (lunghezza stimata in base alla carrozzeria)",
+   "nl": "Registratiebelasting, lengtedeel (lengte geschat op basis van carrosserievorm)",
+   "pl": "Podatek rejestracyjny, część za długość (długość przyjęta według typu nadwozia)",
+   "sr": "Porez na registraciju, deo za dužinu (dužina procenjena prema tipu karoserije)",
+   "mk": "Данок на регистрација, дел за должина (должината проценета според типот на каросерија)",
+   "sq": "Taksa e regjistrimit, pjesa e gjatësisë (gjatësia e supozuar sipas karrocerisë)"
+  },
+  "Jährliche Zulassungsgebühr (circulation licence) nach CO₂": {
+   "en": "Annual circulation licence fee based on CO₂",
+   "fr": "Redevance annuelle de circulation (circulation licence) selon le CO₂",
+   "it": "Tassa annuale di circolazione (circulation licence) in base alla CO₂",
+   "nl": "Jaarlijkse rijvergunningsheffing (circulation licence) op basis van CO₂",
+   "pl": "Roczna opłata za licencję drogową (circulation licence) według CO₂",
+   "sr": "Godišnja naknada za saobraćajnu dozvolu (circulation licence) prema CO₂",
+   "mk": "Годишна такса за сообраќајна дозвола (circulation licence) според CO₂",
+   "sq": "Tarifa vjetore e qarkullimit (circulation licence) sipas CO₂"
+  },
+  "Hybrid: gekürzter CO₂-Wert eingerechnet": {
+   "en": "Hybrid: reduced CO₂ value applied",
+   "fr": "Hybride : valeur de CO₂ réduite appliquée",
+   "it": "Ibrido: applicato valore di CO₂ ridotto",
+   "nl": "Hybride: verlaagde CO₂-waarde toegepast",
+   "pl": "Hybryda: zastosowano obniżoną wartość CO₂",
+   "sr": "Hibrid: primenjena umanjena vrednost CO₂",
+   "mk": "Хибрид: применета намалена вредност на CO₂",
+   "sq": "Hibrid: u zbatua vlera e reduktuar e CO₂"
+  },
+  "Zulassungssteuer — Elektroauto und Plug-in-Hybrid befreit": {
+   "en": "Registration tax — electric cars and plug-in hybrids exempt",
+   "fr": "Taxe d’immatriculation — voitures électriques et hybrides rechargeables exonérées",
+   "it": "Tassa di immatricolazione — auto elettriche e ibride plug-in esenti",
+   "nl": "Registratiebelasting — elektrische auto’s en plug-inhybrides vrijgesteld",
+   "pl": "Podatek rejestracyjny — auta elektryczne i hybrydy plug-in zwolnione",
+   "sr": "Porez na registraciju — električni automobili i plug-in hibridi oslobođeni",
+   "mk": "Данок на регистрација — електричните автомобили и приклучните хибриди ослободени",
+   "sq": "Taksa e regjistrimit — veturat elektrike dhe hibridet plug-in të përjashtuara"
+  },
+  "Jährliche Zulassungsgebühr — Elektroauto und Plug-in-Hybrid befreit": {
+   "en": "Annual circulation licence fee — electric cars and plug-in hybrids exempt",
+   "fr": "Redevance annuelle de circulation — voitures électriques et hybrides rechargeables exonérées",
+   "it": "Tassa annuale di circolazione — auto elettriche e ibride plug-in esenti",
+   "nl": "Jaarlijkse rijvergunningsheffing — elektrische auto’s en plug-inhybrides vrijgesteld",
+   "pl": "Roczna opłata za licencję drogową — auta elektryczne i hybrydy plug-in zwolnione",
+   "sr": "Godišnja naknada za saobraćajnu dozvolu — električni automobili i plug-in hibridi oslobođeni",
+   "mk": "Годишна такса за сообраќајна дозвола — електричните автомобили и приклучните хибриди ослободени",
+   "sq": "Tarifa vjetore e qarkullimit — veturat elektrike dhe hibridet plug-in të përjashtuara"
+  }
+ },
+ "quellen": [
+  "https://legislation.mt/eli/cap/368/eng (Cap. 368 konsolidiert bis Act III of 2026: Second Schedule Category AA und J, Formel (1), (2), (5); Fourth Schedule Item 1B und 11; Art. 9(1); amtlich) · https://legislation.mt/getpdf/69d8ed326fe5fd3994d17430 (Act III of 2026, keine Änderung für M1; amtlich)",
+  "https://www.transport.gov.mt/SOPV-02.pdf-f6127 (Transport Malta SOPV 02 v33: Abschn. 2.3, 12–14, 19; RV ohne VAT, Hybrid −30 %, Elektro 0 %; amtlich)",
+  "https://maltacalculator.com/blog/malta-vehicle-registration-tax-guide-2026 (Formel CO₂ + Länge, keine VAT auf die Steuer, Elektro befreit)",
+  "https://mtca.gov.mt/business-tax/vat1/vat-compliance/vat-rates (VAT 18 %; amtlich)",
+  "https://www.transport.gov.mt (Registration fee 15 €, Kennzeichen 70 €, Stand 12.2.2026; amtlich) · https://www.transport.gov.mt/land/sustainable-transport/grant-schemes-on-new-electric-vehicles-and-pedelecs-2026-7655 (Kaufprämie BEV 2026, nicht eingerechnet; amtlich)",
+  "https://www.fuel-prices.eu/Malta/09-11-2026/ (nach EU Weekly Oil Bulletin 9.11.2026: 1,340 / 1,210 €/l) · Eurostat nrg_pc_204 H1 2026 (Strom 0,1268 €/kWh, über euenergyprices.eu)"
+ ],
+ "offen": "Fahrzeuglänge fehlt in den Daten der Seite — nach Karosserieform angenommen (Kleinwagen 4,00 m … Pickup 5,30 m); der Längenanteil ist größer als der CO₂-Anteil, Abweichung um eine Längenstufe ≈ ±7 % dieses Anteils. RV = Bruttopreis ÷ 1,18 angenommen (Gesetz: Rechnungswert inkl. Versicherung und Fracht, VAT nicht ausdrücklich genannt; amtlich ist der Importeurs-CIF-Wert, nicht der Ladenpreis). Jahresgebühr nur Jahre 0–4 (steigt ab Jahr 5), anteiliges Zulassungsjahr nicht belegt; Tabelle 1B nur aus dem Gesetzestext. Mildhybrid −30 % nur über SOPV 02 belegt. Plug-in-Reichweite ≥ 50 km für „Hybrid (Benzin)“ bis 50 g/km angenommen. Kraftstoffpreise über fuel-prices.eu, Bulletin selbst nicht gelesen. Kaufprämie Elektro (8.000/6.000 €) nicht eingerechnet. Linksverkehr.",
+ "richtwerte": "ins_base, maut und Entfernungen (Valletta, Fähre nach Sizilien bzw. über Griechenland) sind Schätzwerte; Fahrzeuglänge nach Karosserieform."
+}

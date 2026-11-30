@@ -1,0 +1,150 @@
+{
+ "code": "RO",
+ "stand": "2026-11-10",
+ "laender": {
+  "n": "Rumänien",
+  "f": "🇷🇴",
+  "eu": true,
+  "waehr": "RON",
+  "ust": 0.21,
+  "zul": 60,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.88,
+  "Diesel": 2.07,
+  "Elektro": 0.2
+ },
+ "ins_base": {
+  "hp": 150,
+  "fk": 0.8
+ },
+ "zentrum": "Bukarest",
+ "maut": 28,
+ "kennzeichen": 25,
+ "landworte": [
+  "rumänien",
+  "rumaenien",
+  "romania",
+  "românia",
+  "roumanie",
+  "roemenië",
+  "rumunia",
+  "rumunija",
+  "румунија",
+  "rumani",
+  "bukarest",
+  "bucharest",
+  "bucurești",
+  "bucuresti"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1070,
+  "DE": 1650,
+  "CH": 1800,
+  "IT": 1900,
+  "NL": 2200,
+  "PL": 1150,
+  "RS": 640,
+  "BA": 900,
+  "ME": 950,
+  "MK": 750,
+  "XK": 850,
+  "CZ": 1300,
+  "HU": 830,
+  "SK": 1100,
+  "SI": 1250,
+  "HR": 1140,
+  "FR": 2400,
+  "BE": 2250,
+  "LU": 2150,
+  "ES": 3200,
+  "PT": 3800,
+  "SE": 2400,
+  "DK": 2000,
+  "NO": 2600,
+  "FI": 2500
+ },
+ "steuerfunktion": "taxRO",
+ "versicherer": [
+  {
+   "n": "Allianz-Țiriac Asigurări",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianztiriac.ro",
+   "provision": false
+  },
+  {
+   "n": "Groupama Asigurări",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.groupama.ro",
+   "provision": false
+  },
+  {
+   "n": "Omniasig",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.omniasig.ro",
+   "provision": false
+  },
+  {
+   "n": "Generali România",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.generali.ro",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer — in Rumänien abgeschafft": {
+   "en": "Registration tax — abolished in Romania",
+   "fr": "Taxe d’immatriculation — supprimée en Roumanie",
+   "it": "Tassa di immatricolazione — abolita in Romania",
+   "nl": "Registratiebelasting — afgeschaft in Roemenië",
+   "pl": "Podatek rejestracyjny — zniesiony w Rumunii",
+   "sr": "Porez na registraciju — ukinut u Rumuniji",
+   "mk": "Данок на регистрација — укинат во Романија",
+   "sq": "Taksa e regjistrimit — e shfuqizuar në Rumani"
+  },
+  "Kfz-Steuer (impozit auto) pro Jahr": {
+   "en": "Vehicle tax (impozit auto) per year",
+   "fr": "Taxe sur les véhicules (impozit auto) par an",
+   "it": "Tassa automobilistica (impozit auto) all’anno",
+   "nl": "Motorrijtuigenbelasting (impozit auto) per jaar",
+   "pl": "Podatek od pojazdu (impozit auto) rocznie",
+   "sr": "Porez na vozilo (impozit auto) godišnje",
+   "mk": "Данок на возило (impozit auto) годишно",
+   "sq": "Taksa e automjetit (impozit auto) në vit"
+  },
+  "Kfz-Steuer (impozit auto) pro Jahr, Plug-in-Hybrid ermäßigt": {
+   "en": "Vehicle tax (impozit auto) per year, reduced for plug-in hybrids",
+   "fr": "Taxe sur les véhicules (impozit auto) par an, réduite pour hybride rechargeable",
+   "it": "Tassa automobilistica (impozit auto) all’anno, ridotta per ibrido plug-in",
+   "nl": "Motorrijtuigenbelasting (impozit auto) per jaar, verlaagd voor plug-in hybride",
+   "pl": "Podatek od pojazdu (impozit auto) rocznie, obniżony dla hybrydy plug-in",
+   "sr": "Porez na vozilo (impozit auto) godišnje, umanjen za plug-in hibrid",
+   "mk": "Данок на возило (impozit auto) годишно, намален за приклучен хибрид",
+   "sq": "Taksa e automjetit (impozit auto) në vit, e ulur për hibrid plug-in"
+  },
+  "Kfz-Steuer (impozit auto) pro Jahr, Elektroauto pauschal": {
+   "en": "Vehicle tax (impozit auto) per year, flat rate for electric cars",
+   "fr": "Taxe sur les véhicules (impozit auto) par an, forfait voiture électrique",
+   "it": "Tassa automobilistica (impozit auto) all’anno, forfettaria per auto elettrica",
+   "nl": "Motorrijtuigenbelasting (impozit auto) per jaar, vast bedrag voor elektrische auto",
+   "pl": "Podatek od pojazdu (impozit auto) rocznie, ryczałt dla auta elektrycznego",
+   "sr": "Porez na vozilo (impozit auto) godišnje, paušal za električni automobil",
+   "mk": "Данок на возило (impozit auto) годишно, паушал за електричен автомобил",
+   "sq": "Taksa e automjetit (impozit auto) në vit, shumë fikse për veturë elektrike"
+  }
+ },
+ "quellen": [
+  "https://monitorfiscal.ro/impozit-auto/ (Tabelle 2026 Lei je 200 cm³ nach Euro-Norm und Hybrid > 50 g/km, Elektro 40 Lei, Plug-in ≤ 50 g/km bis 30 % Ermäßigung, Bukarest 30 %)",
+  "https://www.carmatik.ro/ghid-auto-carmatik/calculator-impozit-auto/ (gleiche Tabelle, Stand 18.10.2026; Elektro 40 Lei, Art. 470 Abs. 3¹)",
+  "https://facetotibanii.ro/impozit-auto/ (Euro-6-Spalte gleich; Hybride nach Hubraum des Verbrennungsmotors)",
+  "https://playtech.ro/2025/tabel-cu-noile-impozite-auto-in-2026-cat-platesti-in-functie-de-capacitatea-cilindrica-si-norma-euro/ (Beispielwerte passen zu 16,5 / 25,1 / 16,2 / 24,6 Lei)",
+  "https://2celsius.org/wp-content/uploads/2026/05/Solutii-la-importurile-de-masini-mana-a-doua-Tudor-Macicasan-Raul-Cazan-.pdf (timbru de mediu 2017 abgeschafft, Zulassungsgebühren, OUG 78/2025, Elektro 40 Lei)",
+  "https://ecarstrade.com/blog/car-taxes-romania (keine Umweltabgabe bei Zulassung, MwSt 21 %)",
+  "https://globaltaxnews.ey.com/news/2025-1622 (MwSt 21 % ab 1.8.2025, Legea 141/2025)",
+  "https://www.fuel-prices.eu/heatmap/ (Kraftstoffpreise, EU Weekly Oil Bulletin 2.11.2026: 1,881 / 2,071 €/l; gleich auf eurooilwatch.com/prices)"
+ ],
+ "offen": "Nur Sekundärquellen (Codul fiscal Art. 470/489 auf legislatie.just.ro nicht lesbar). Ohne örtlichen Zuschlag gerechnet — Gemeinden dürfen erhöhen (50 % oder 100 %, Quellen widersprüchlich), für Bukarest widersprüchlich. Plug-in ≤ 50 g/km: 30 % Ermäßigung (Bukarest) auf die Hybridspalte angewendet — Bezugsspalte nicht belegt. Mildhybride nach Euro-6-Spalte angenommen.",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

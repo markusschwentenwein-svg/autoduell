@@ -1,0 +1,161 @@
+{
+ "code": "GR",
+ "stand": "2026-11-11",
+ "laender": {
+  "n": "Griechenland",
+  "f": "🇬🇷",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.24,
+  "zul": 75,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.13,
+  "Diesel": 2.14,
+  "Elektro": 0.25
+ },
+ "ins_base": {
+  "hp": 250,
+  "fk": 0.85
+ },
+ "zentrum": "Athen",
+ "maut": 40,
+ "kennzeichen": 60,
+ "landworte": [
+  "griechenland",
+  "greece",
+  "ελλάδα",
+  "ελλαδα",
+  "ellada",
+  "hellas",
+  "grèce",
+  "grece",
+  "grecia",
+  "griekenland",
+  "grecja",
+  "grčka",
+  "grcka",
+  "грција",
+  "greqia",
+  "athen",
+  "athens",
+  "αθήνα",
+  "athina",
+  "thessaloniki"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1780,
+  "DE": 2150,
+  "CH": 2350,
+  "IT": 2100,
+  "NL": 2700,
+  "PL": 2150,
+  "RS": 1165,
+  "BA": 1300,
+  "ME": 950,
+  "MK": 735,
+  "XK": 820,
+  "CZ": 2100,
+  "HU": 1545,
+  "SK": 1745,
+  "SI": 1695,
+  "HR": 1555,
+  "FR": 2950,
+  "BE": 2800,
+  "LU": 2650,
+  "ES": 3800,
+  "PT": 4400,
+  "SE": 3200,
+  "DK": 2900,
+  "NO": 3500,
+  "FI": 3300,
+  "RO": 1150,
+  "BG": 800
+ },
+ "steuerfunktion": "taxGR",
+ "versicherer": [
+  {
+   "n": "Interamerican",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.interamerican.gr",
+   "provision": false
+  },
+  {
+   "n": "Εθνική Ασφαλιστική",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.ethniki-asfalistiki.gr",
+   "provision": false
+  },
+  {
+   "n": "Generali Hellas",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.generali.gr",
+   "provision": false
+  },
+  {
+   "n": "ERGO Hellas",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.ergohellas.gr",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer (τέλος ταξινόμησης)": {
+   "en": "Registration tax (τέλος ταξινόμησης)",
+   "fr": "Taxe d’immatriculation (τέλος ταξινόμησης)",
+   "it": "Tassa di immatricolazione (τέλος ταξινόμησης)",
+   "nl": "Registratiebelasting (τέλος ταξινόμησης)",
+   "pl": "Podatek rejestracyjny (τέλος ταξινόμησης)",
+   "sr": "Porez na registraciju (τέλος ταξινόμησης)",
+   "mk": "Данок на регистрација (τέλος ταξινόμησης)",
+   "sq": "Taksa e regjistrimit (τέλος ταξινόμησης)"
+  },
+  "Zulassungssteuer (τέλος ταξινόμησης), Hybrid ermäßigt": {
+   "en": "Registration tax (τέλος ταξινόμησης), reduced for hybrids",
+   "fr": "Taxe d’immatriculation (τέλος ταξινόμησης), réduite pour hybride",
+   "it": "Tassa di immatricolazione (τέλος ταξινόμησης), ridotta per ibrido",
+   "nl": "Registratiebelasting (τέλος ταξινόμησης), verlaagd voor hybride",
+   "pl": "Podatek rejestracyjny (τέλος ταξινόμησης), obniżony dla hybrydy",
+   "sr": "Porez na registraciju (τέλος ταξινόμησης), umanjen za hibrid",
+   "mk": "Данок на регистрација (τέλος ταξινόμησης), намален за хибрид",
+   "sq": "Taksa e regjistrimit (τέλος ταξινόμησης), e ulur për hibrid"
+  },
+  "Zulassungssteuer — Elektroauto befreit": {
+   "en": "Registration tax — electric cars exempt",
+   "fr": "Taxe d’immatriculation — voitures électriques exonérées",
+   "it": "Tassa di immatricolazione — auto elettriche esenti",
+   "nl": "Registratiebelasting — elektrische auto’s vrijgesteld",
+   "pl": "Podatek rejestracyjny — auta elektryczne zwolnione",
+   "sr": "Porez na registraciju — električni automobili oslobođeni",
+   "mk": "Данок на регистрација — електричните автомобили ослободени",
+   "sq": "Taksa e regjistrimit — veturat elektrike të përjashtuara"
+  },
+  "Kfz-Steuer (τέλη κυκλοφορίας) pro Jahr": {
+   "en": "Vehicle tax (τέλη κυκλοφορίας) per year",
+   "fr": "Taxe sur les véhicules (τέλη κυκλοφορίας) par an",
+   "it": "Tassa automobilistica (τέλη κυκλοφορίας) all’anno",
+   "nl": "Motorrijtuigenbelasting (τέλη κυκλοφορίας) per jaar",
+   "pl": "Podatek od pojazdu (τέλη κυκλοφορίας) rocznie",
+   "sr": "Porez na vozilo (τέλη κυκλοφορίας) godišnje",
+   "mk": "Данок на возило (τέλη κυκλοφορίας) годишно",
+   "sq": "Taksa e automjetit (τέλη κυκλοφορίας) në vit"
+  }
+ },
+ "quellen": [
+  "https://www.taxheaven.gr/law/5222/2025/arthro/136 (Zulassungssteuer Art. 136 Ν. 5222/2025: Stufen 4/26/53/62/71/30 %, CO₂-Faktor WLTP, Hybrid 50/75 %, Elektro befreit)",
+  "https://www.taxheaven.gr/law/4758/2020/arthro/39 (WLTP-Stufen des CO₂-Faktors)",
+  "https://aade.gr/sites/default/files/2020-08/%CE%952125.pdf (AADE Ε.2125/2020: gestaffelte Rechnung, Faktor auf jeden Stufensatz, Beispiel 5.728,50 €)",
+  "https://aade.gr/sites/default/files/2026-08/FAQS_aytokinita_oximata_eidi_foron_polyteleias_0.pdf (AADE-FAQ 31.3.2026: Sätze, Hybrid 50/75 %, Luxussteuer für Pkw abgeschafft)",
+  "https://www.taxheaven.gr/circulars/54552/e-2039-2026 (AADE Ε.2039/2026: Hybride ab 1.1.2027 einheitlich 50 %)",
+  "https://www.taxheaven.gr/law/5177/2025/arthro/55 (Kfz-Steuer Art. 55 Ν. 5177/2025, Tabelle III WLTP ab Erstzulassung 2021)",
+  "https://www.gocar.gr/news/feed/51760,Telh_Kykloforias_2026_Ola_osa_prepei_pin.html (Kfz-Steuer 2026 unverändert)",
+  "https://autogreeknews.gr/?p=450774 (Kfz-Steuer: ganzer CO₂-Wert × Satz der Stufe)",
+  "https://taxsummaries.pwc.com/Greece/Corporate/Other-taxes (MwSt 24 %)",
+  "https://en.mitos.gov.gr/index.php/ΔΔ:Registration_Licence_of_a_New_Car_or_Motorcycle_for_Private_Use_-_Initial_Granting (Zulassung und Kennzeichen 75 €)",
+  "https://www.fuel-prices.eu/Greece/02-11-2026/ (Kraftstoffpreise, EU Weekly Oil Bulletin 2.11.2026: 2,125 / 2,139 €/l)"
+ ],
+ "offen": "Bemessungsgrundlage als Bruttopreis ÷ 1,24 angenommen (ob der Endpreis die Zulassungssteuer enthält und ob MwSt auf sie fällt, nicht belegt). Mildhybride ohne Hybrid-Ermäßigung gerechnet (nicht geklärt, ob 48-V-Systeme als Hybrid gelten). Ab 1.1.2027 Plug-in nur noch 50 % Ermäßigung (Ν. 5313/2026) — einpflegen. Kfz-Steuer im Zulassungsjahr evtl. anteilig, nicht modelliert. Kennzeichengebühr 75 € nur eine Quelle. aade.gr-PDF Ε.2039/2026 nicht direkt gelesen.",
+ "richtwerte": "zul (GR nur Zulassungsbescheinigung und Kennzeichen), ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

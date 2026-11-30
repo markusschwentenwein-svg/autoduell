@@ -1,0 +1,176 @@
+{
+ "code": "NO",
+ "stand": "2026-11-09",
+ "laender": {
+  "n": "Norwegen",
+  "f": "🇳🇴",
+  "eu": false,
+  "waehr": "NOK",
+  "ust": 0.25,
+  "zul": 50,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.51,
+  "Diesel": 2.64,
+  "Elektro": 0.2
+ },
+ "ins_base": {
+  "hp": 400,
+  "fk": 0.9
+ },
+ "zentrum": "Oslo",
+ "maut": 0,
+ "kennzeichen": 50,
+ "landworte": [
+  "norwegen",
+  "norway",
+  "norge",
+  "noreg",
+  "norvège",
+  "norvege",
+  "norvegia",
+  "noorwegen",
+  "norwegia",
+  "norveška",
+  "norveska",
+  "норвешка",
+  "norvegji",
+  "oslo",
+  "bergen",
+  "trondheim"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1700,
+  "DE": 1600,
+  "CH": 1850,
+  "IT": 2100,
+  "NL": 1380,
+  "PL": 1600,
+  "RS": 2350,
+  "BA": 2450,
+  "ME": 2750,
+  "MK": 2750,
+  "XK": 2700,
+  "CZ": 1370,
+  "HU": 1950,
+  "SK": 1750,
+  "SI": 1950,
+  "HR": 2050,
+  "FR": 1800,
+  "BE": 1550,
+  "LU": 1650,
+  "ES": 3050,
+  "PT": 3650,
+  "SE": 530,
+  "DK": 600
+ },
+ "steuerfunktion": "taxNO",
+ "versicherer": [
+  {
+   "n": "Gjensidige",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.gjensidige.no",
+   "provision": false
+  },
+  {
+   "n": "If Skadeforsikring",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.if.no",
+   "provision": false
+  },
+  {
+   "n": "Tryg",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.tryg.no",
+   "provision": false
+  },
+  {
+   "n": "Fremtind",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.fremtind.no",
+   "provision": false
+  },
+  {
+   "n": "Frende",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.frende.no",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Einmalabgabe (engangsavgift) — Gewichtsanteil": {
+   "en": "One-off registration tax (engangsavgift) — weight component",
+   "fr": "Taxe unique (engangsavgift) — composante poids",
+   "it": "Tassa una tantum (engangsavgift) — componente peso",
+   "nl": "Eenmalige belasting (engangsavgift) — gewichtscomponent",
+   "pl": "Opłata jednorazowa (engangsavgift) — składnik wagowy",
+   "sr": "Jednokratna taksa (engangsavgift) — komponenta težine",
+   "mk": "Еднократна давачка (engangsavgift) — компонента тежина",
+   "sq": "Taksa e njëhershme (engangsavgift) — komponenti i peshës"
+  },
+  "Einmalabgabe (engangsavgift) — Gewichtszuschlag für Verbrenner": {
+   "en": "One-off registration tax (engangsavgift) — weight surcharge for combustion cars",
+   "fr": "Taxe unique (engangsavgift) — supplément poids pour moteurs thermiques",
+   "it": "Tassa una tantum (engangsavgift) — supplemento peso per motori termici",
+   "nl": "Eenmalige belasting (engangsavgift) — gewichtstoeslag voor verbrandingsmotoren",
+   "pl": "Opłata jednorazowa (engangsavgift) — dopłata wagowa dla aut spalinowych",
+   "sr": "Jednokratna taksa (engangsavgift) — dodatak na težinu za motore SUS",
+   "mk": "Еднократна давачка (engangsavgift) — додаток за тежина за возила со мотор СВ",
+   "sq": "Taksa e njëhershme (engangsavgift) — shtesë peshe për motorët me djegie"
+  },
+  "Einmalabgabe (engangsavgift) — CO₂-Anteil": {
+   "en": "One-off registration tax (engangsavgift) — CO₂ component",
+   "fr": "Taxe unique (engangsavgift) — composante CO₂",
+   "it": "Tassa una tantum (engangsavgift) — componente CO₂",
+   "nl": "Eenmalige belasting (engangsavgift) — CO₂-component",
+   "pl": "Opłata jednorazowa (engangsavgift) — składnik CO₂",
+   "sr": "Jednokratna taksa (engangsavgift) — komponenta CO₂",
+   "mk": "Еднократна давачка (engangsavgift) — компонента CO₂",
+   "sq": "Taksa e njëhershme (engangsavgift) — komponenti CO₂"
+  },
+  "Elektroauto — kein CO₂-Anteil und kein Gewichtszuschlag für Verbrenner": {
+   "en": "Electric car — no CO₂ component and no combustion weight surcharge",
+   "fr": "Voiture électrique — ni composante CO₂ ni supplément poids thermique",
+   "it": "Auto elettrica — nessuna componente CO₂ né supplemento peso termico",
+   "nl": "Elektrische auto — geen CO₂-component en geen gewichtstoeslag",
+   "pl": "Auto elektryczne — bez składnika CO₂ i bez dopłaty wagowej",
+   "sr": "Električni automobil — bez komponente CO₂ i bez dodatka na težinu",
+   "mk": "Електричен автомобил — без компонента CO₂ и без додаток за тежина",
+   "sq": "Veturë elektrike — pa komponent CO₂ dhe pa shtesë peshe"
+  },
+  "Verschrottungsabgabe (vrakpantavgift)": {
+   "en": "Scrapping fee (vrakpantavgift)",
+   "fr": "Taxe de mise à la casse (vrakpantavgift)",
+   "it": "Tassa di rottamazione (vrakpantavgift)",
+   "nl": "Sloopheffing (vrakpantavgift)",
+   "pl": "Opłata recyklingowa (vrakpantavgift)",
+   "sr": "Taksa za otpad vozila (vrakpantavgift)",
+   "mk": "Такса за отпад на возила (vrakpantavgift)",
+   "sq": "Tarifa e skrapimit (vrakpantavgift)"
+  },
+  "Verkehrsversicherungsabgabe (trafikkforsikringsavgift) pro Jahr": {
+   "en": "Road traffic insurance tax (trafikkforsikringsavgift) per year",
+   "fr": "Taxe sur l’assurance automobile (trafikkforsikringsavgift) par an",
+   "it": "Imposta sull’assicurazione RC auto (trafikkforsikringsavgift) all’anno",
+   "nl": "Verkeersverzekeringsbelasting (trafikkforsikringsavgift) per jaar",
+   "pl": "Podatek od ubezpieczenia OC (trafikkforsikringsavgift) rocznie",
+   "sr": "Porez na osiguranje od autoodgovornosti (trafikkforsikringsavgift) godišnje",
+   "mk": "Данок на осигурување од автоодговорност (trafikkforsikringsavgift) годишно",
+   "sq": "Taksa e sigurimit rrugor (trafikkforsikringsavgift) në vit"
+  }
+ },
+ "quellen": [
+  "https://www.skatteetaten.no/person/avgifter/bil/importere/engangsavgift/hva-er-engangsavgiften/ (Skatteetaten: Vektkomponente 12,71 kr/kg über 500 kg, Elbil nur Vektkomponente, NOx ab 1.1.2026 abgeschafft)",
+  "https://kalkuli.no/engangsavgift (Stand 11.8.2026: 12,71 kr/kg über 500 kg, 260 kr/kg über 1.200 kg nur Verbrenner, CO2 800/1.600/3.200/5.000 kr je g bis 100/150/225 g/darüber, Vrakpant 2.400 kr, Beispiele 1.500 kg/130 g = 221.110 kr, Elbil 1.900 kg = 20.194 kr)",
+  "https://www.smartepenger.no/bilokonomi/354-engangsavgifter-pa-bil (Avgiftene for 2026: gleiche Vekt- und CO2-Stufen, Beispiel 1.300 kg/130 g = 164.168 kr ohne Vrakpant)",
+  "https://www.naf.no/politikk-og-samfunn/privatokonomi/avgifter-og-kostnader-for-bil-2026 (NAF, Stand 2.10.2026: 260 kr/kg über 1.200 kg, Trafikkforsikringsavgift ab 1.3.2026 Elbil 9,16 kr/Tag, Benzin/Diesel mit Filter 6,52 kr/Tag, mva-Grenze Elbil 300.000 kr)",
+  "https://www.smartepenger.no/bilokonomi/3010-trafikkforsikringsavgift (Stand 19.1.2026: Trafikkforsikringsavgift 6,52 / 9,16 kr je Tag)",
+  "https://www.xn--konomihjelpen-9mb.com/bil-og-transport/elbilavgiftene-i-2026 (Stand 11.8.2026: Elbil 12,71 kr/kg, Vrakpant 2.400 kr, mva-Fritak bis 300.000 kr)",
+  "https://www.ayvens.com/nb-no/om-oss/blogg/leasing/nytt-bilaar-2026/ (Stand 16.2.2026: 260 kr/kg über 1.200 kg, mva-Grenze 300.000 kr)",
+  "https://travelinformation.eu/de/norwegen/kraftstoffpreise/ (Kraftstoff nach SSB: Super 95 2,51 €/l, Diesel 2,64 €/l; Stand unklar, Seite aktualisiert 22.9.2026)"
+ ],
+ "offen": "regjeringen.no (Avgiftssatser 2026) nicht abrufbar; CO2-Stufen, 260-kr-Zuschlag und Vrakpant nur aus übereinstimmenden Sekundärquellen, beide Rechenbeispiele von kalkuli.no exakt nachgerechnet. smartepenger nennt im Fließtext zusätzlich 270,35 kr/kg ab 1.500 kg (widerspricht der eigenen Tabelle, nicht übernommen). Plug-in- und Mildhybride wie Verbrenner gerechnet (260-kr-Zuschlag angenommen, gilt laut kalkuli für Fahrzeuge mit Verbrennungsmotor). Eigengewicht der Seite gleich egenvekt gesetzt (in Norwegen ggf. inkl. Fahrer). mva-Freigrenze Elbil (300.000 kr) nicht im Preis berücksichtigt. Nicht EU: Einfuhr-mva 25 % bei Überführung nicht modelliert. Kraftstoffpreise nur eine Quelle (kein Oil Bulletin für Norwegen).",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

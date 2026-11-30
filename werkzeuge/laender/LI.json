@@ -1,0 +1,122 @@
+{
+ "code": "LI",
+ "stand": "2026-11-17",
+ "laender": {
+  "n": "Liechtenstein",
+  "f": "🇱🇮",
+  "eu": false,
+  "waehr": "CHF",
+  "ust": 0.081,
+  "zul": 100,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.21,
+  "Diesel": 2.55,
+  "Elektro": 0.28
+ },
+ "ins_base": {
+  "hp": 330,
+  "fk": 1.1
+ },
+ "zentrum": "Vaduz",
+ "maut": 43,
+ "kennzeichen": 60,
+ "landworte": [
+  "liechtenstein",
+  "fürstentum liechtenstein",
+  "furstentum liechtenstein",
+  "vaduz",
+  "lihtenštajn",
+  "лихтенштајн",
+  "lihtenshtajn"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 640,
+  "DE": 230,
+  "CH": 110,
+  "IT": 230,
+  "NL": 880,
+  "PL": 1250,
+  "RS": 1150,
+  "BA": 1150,
+  "ME": 1400,
+  "MK": 1500,
+  "XK": 1450,
+  "CZ": 590,
+  "HU": 880,
+  "SK": 700,
+  "SI": 500,
+  "HR": 750,
+  "FR": 690,
+  "BE": 720,
+  "LU": 480,
+  "ES": 1700,
+  "PT": 2250,
+  "SE": 1850,
+  "DK": 1200,
+  "NO": 1800,
+  "FI": 2300,
+  "RO": 1700,
+  "BG": 1650,
+  "GR": 2250,
+  "CY": 3300,
+  "IE": 1550,
+  "GB": 1080,
+  "EE": 2200,
+  "LV": 1880,
+  "LT": 1680,
+  "MT": 1800,
+  "AL": 1600,
+  "MD": 2000,
+  "UA": 2150,
+  "IS": 3700
+ },
+ "steuerfunktion": "taxLI",
+ "uebersetzungen": {
+  "Elektro- oder Hybridfahrzeug — Motorfahrzeugsteuer entfällt": {
+   "en": "Electric or hybrid vehicle — no motor vehicle tax",
+   "fr": "Véhicule électrique ou hybride — pas de taxe sur les véhicules à moteur",
+   "it": "Veicolo elettrico o ibrido — nessuna imposta sui veicoli a motore",
+   "nl": "Elektrisch of hybride voertuig — geen motorrijtuigenbelasting",
+   "pl": "Pojazd elektryczny lub hybrydowy — bez podatku od pojazdów",
+   "sr": "Električno ili hibridno vozilo — bez poreza na motorna vozila",
+   "mk": "Електрично или хибридно возило — без данок на моторни возила",
+   "sq": "Automjet elektrik ose hibrid — pa taksë për automjetet motorike"
+  },
+  "Motorfahrzeugsteuer nach Gesamtgewicht pro Jahr": {
+   "en": "Motor vehicle tax by gross weight per year",
+   "fr": "Taxe sur les véhicules à moteur selon le poids total, par an",
+   "it": "Imposta sui veicoli a motore in base al peso complessivo, all’anno",
+   "nl": "Motorrijtuigenbelasting naar totaalgewicht per jaar",
+   "pl": "Podatek od pojazdów według masy całkowitej rocznie",
+   "sr": "Porez na motorna vozila prema ukupnoj masi godišnje",
+   "mk": "Данок на моторни возила според вкупна маса годишно",
+   "sq": "Taksa e automjeteve sipas peshës totale në vit"
+  },
+  "Keine Zulassungssteuer — Automobilsteuer im Preis enthalten": {
+   "en": "No registration tax — automobile tax included in the price",
+   "fr": "Pas de taxe d’immatriculation — impôt sur les automobiles inclus dans le prix",
+   "it": "Nessuna tassa di immatricolazione — imposta sugli autoveicoli inclusa nel prezzo",
+   "nl": "Geen registratiebelasting — autobelasting zit in de prijs",
+   "pl": "Brak podatku rejestracyjnego — podatek od samochodów wliczony w cenę",
+   "sr": "Nema poreza na registraciju — porez na automobile uračunat u cenu",
+   "mk": "Нема данок на регистрација — данокот на автомобили е вклучен во цената",
+   "sq": "Pa taksë regjistrimi — taksa e automobilave përfshihet në çmim"
+  }
+ },
+ "quellen": [
+  "https://www.gesetze.li/konso/pdf/1994078000?version=5 (Gesetz über die Motorfahrzeugsteuer, Fassung 01.10.2019: Art. 4 Bst. d Befreiung Elektro/Hybrid, Art. 12 Abs. 1 Tarif 114.10 / 29.65 / 34.25 Fr., Abs. 6 Aufrundung, Art. 7 Abs. 2 Rundung)",
+  "https://www.gesetze.li/konso/pdf/1994078000?version=4 (Fassung 01.01.2014, gleicher Tarif nach LGBl. 2013 Nr. 431)",
+  "https://www.landtag.li/printkleineanfrage/28047/?t=638691228058528730 (Regierung, 06.12.2024: Bemessung nach Gewicht, Elektro/Hybrid befreit, Revision sistiert)",
+  "https://www.bazg.admin.ch/de/automobilsteuer-inland-abgaben (Automobilsteuer 4 % des Fahrzeugwerts)",
+  "https://www.netzwoche.ch/news/2023-11-09/e-autos-sind-ab-2024-der-automobilsteuer-unterstellt (Automobilsteuer seit 1.1.2024 auch für Elektroautos)",
+  "https://www.estv.admin.ch/de/mwst-steuersaetze-schweiz (MWST-Normalsatz 8,1 % seit 1.1.2024)",
+  "https://trykintsugi.com/de/sales-tax-guides/europe/liechtenstein (Liechtenstein 8,1 %, gemeinsames MWST-Gebiet mit der Schweiz)",
+  "https://petromap.eu/country/li (Kraftstoff 14.11.2026: Benzin 2.081 Fr./L, Diesel 2.393 Fr./L, umgerechnet mit 0,94 CHF/EUR)",
+  "https://www.tcs.ch/de/camping-reisen/reiseinformationen/wissenswertes/fahrkosten-gebuehren/benzinpreise.php (Schweiz zum Vergleich, 11.11.2026: Bleifrei 95 1.94, Diesel 2.32 CHF)"
+ ],
+ "offen": "Art. 12 Abs. 1 als Pauschalsatz auf das ganze Gesamtgewicht gelesen (nicht gestaffelt) — beim Amt für Strassenverkehr bestätigen. Gesamtgewicht über Leergewicht + 450 kg angenähert. Neueste konsolidierte Fassung auf gesetze.li ist vom 01.10.2019; die Revision (Vernehmlassung 2023: Elektro/Hybrid nach Gewicht und Leistung, CO₂-Abgabe bei Erstzulassung) war Ende 2024 sistiert — neueren Stand nicht gefunden. Mildhybride wie Verbrenner gerechnet. Liechtensteinischer MWST-Satz nur über Sekundärquelle belegt. Automobilsteuer nicht gesondert ausgewiesen (wie bei CH im Bruttopreis). Kraftstoff nur eine Quelle (kein EU-Ölbulletin, Nicht-EU). Keine Versicherer eingetragen.",
+ "richtwerte": "zul, ins_base (wie CH), maut (Schweizer Vignette wie CH), kennzeichen, Elektro-Strompreis (wie CH) und Entfernungen sind Schätzwerte."
+}

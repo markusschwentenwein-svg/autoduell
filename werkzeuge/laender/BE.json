@@ -1,0 +1,134 @@
+{
+ "code": "BE",
+ "stand": "2026-11-05",
+ "laender": {
+  "n": "Belgien",
+  "f": "🇧🇪",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.21,
+  "zul": 60,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.0,
+  "Diesel": 2.42,
+  "Elektro": 0.32
+ },
+ "ins_base": {
+  "hp": 400,
+  "fk": 0.95
+ },
+ "zentrum": "Brüssel",
+ "maut": 5,
+ "kennzeichen": 60,
+ "landworte": [
+  "belgien",
+  "belgium",
+  "belgique",
+  "belgië",
+  "belgie",
+  "brüssel",
+  "bruxelles",
+  "brussel",
+  "brussels",
+  "belgio",
+  "belgia",
+  "flandern",
+  "vlaanderen"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1150,
+  "DE": 800,
+  "CH": 640,
+  "IT": 920,
+  "NL": 210,
+  "PL": 1240,
+  "RS": 1690,
+  "BA": 1700,
+  "ME": 1990,
+  "MK": 2080,
+  "XK": 2000,
+  "CZ": 880,
+  "HU": 1380,
+  "SK": 1200,
+  "SI": 1150,
+  "HR": 1280,
+  "FR": 310
+ },
+ "steuerfunktion": "taxBE",
+ "versicherer": [
+  {
+   "n": "AG Insurance",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.aginsurance.be",
+   "provision": false
+  },
+  {
+   "n": "Ethias",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.ethias.be",
+   "provision": false
+  },
+  {
+   "n": "AXA Belgium",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.axa.be",
+   "provision": false
+  },
+  {
+   "n": "KBC Verzekeringen",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.kbc.be",
+   "provision": false
+  },
+  {
+   "n": "Baloise",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.baloise.be",
+   "provision": false
+  },
+  {
+   "n": "Bobex.be",
+   "art": "Vergleichsportal",
+   "url": "https://www.bobex.be",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer (BIV) in Flandern": {
+   "en": "Registration tax (BIV) in Flanders",
+   "fr": "Taxe de mise en circulation (BIV) en Flandre",
+   "it": "Tassa di immatricolazione (BIV) nelle Fiandre",
+   "nl": "Belasting op de inverkeerstelling (BIV) in Vlaanderen",
+   "pl": "Podatek rejestracyjny (BIV) we Flandrii",
+   "sr": "Porez na registraciju (BIV) u Flandriji",
+   "mk": "Данок на регистрација (BIV) во Фландрија",
+   "sq": "Taksa e regjistrimit (BIV) në Flandër"
+  },
+  "Jährliche Verkehrssteuer in Flandern": {
+   "en": "Annual road tax in Flanders",
+   "fr": "Taxe de circulation annuelle en Flandre",
+   "it": "Tassa di circolazione annuale nelle Fiandre",
+   "nl": "Jaarlijkse verkeersbelasting in Vlaanderen",
+   "pl": "Roczny podatek drogowy we Flandrii",
+   "sr": "Godišnji porez na saobraćaj u Flandriji",
+   "mk": "Годишен патен данок во Фландрија",
+   "sq": "Taksa vjetore e qarkullimit në Flandër"
+  }
+ },
+ "quellen": [
+  "https://docs.vlaamsparlement.be/files/pfile?id=2248541 (Vlaams Parlement, schriftelijke vraag nr. 69 vom 6.11.2025: BIV-Formel ((CO2 × f × q)/246)^6 × 4500 + c) × LC, f = 1, q = 1,07 im Jahr 2021 + 0,035 jährlich, LC-Tabelle)",
+  "https://myautotaxes.com/en/registration-tax-flanders/ (Stand 25.9.2026: q = 1,245 für 2026, c Euro 6 Benzin 28,54 € / Diesel 628,89 €, BIV 58,16 € bis 14.539,31 €, Elektro ab 2026 pauschal 61,50 €, PHEV nach Kraftstoff)",
+  "https://myautotaxes.com/nl/verkeersbelasting-vlaanderen/ (Stand 25.9.2026: Grundbeträge je Steuer-PS, CO2-Korrektur (CO2 − 149) × 0,3 %, Euronorm-Korrektur, 10 % opdeciem, Minimum 60,94 €, Elektro 107,16 €)",
+  "https://www.coutvoiture.be/nl/guides/tmc-taxe-circulation-belgique-2026/ (Stand August 2026: q = 1,245, BIV-Minimum 58,16 €, Elektro BIV 61,50 € und JVB 107 €)",
+  "https://div-info.be/nl/belastingen-voertuig/vlaanderen/ (Elektro: forfaitaire BIV 61,50 € seit 1.1.2026)",
+  "https://www.voltaback.com/nl-be/blog/verkeersbelasting-biv-elektrische-wagen-2026/ (Stand 16.10.2026: Elektro-JVB Flandern 107,16 €, Elektro-BIV 61,50 € nicht indexiert)",
+  "https://www.accountable.eu/nl-be/help-center/welke-btw-tarieven-gelden-er-in-belgie/ (MwSt 21 %, auch neue Fahrzeuge)",
+  "https://stripe.com/nl-be/resources/more/belgium-vat-rate-explained (MwSt-Regelsatz 21 %)",
+  "https://openvan.camp/en/tools/fuel-prices/belgium (Kraftstoffpreise 26.10.2026: Benzin 2,00 €/l, Diesel 2,42 €/l — fuel-prices.eu nicht abrufbar)"
+ ],
+ "offen": "Region fest Flandern (Brüssel und Wallonie rechnen anders). Amtliche Seiten von vlaanderen.be waren nicht lesbar; amtlich belegt ist nur die BIV-Formel samt q-Regel (Vlaams Parlement), die indexierten Werte für 2026 stammen aus Sekundärquellen. Diesel-c: 628,89 € (myautotaxes) gegen 628,29 € (coutvoiture). Verkehrssteuer: Korrekturen additiv wie in den myautotaxes-Beispielen (coutvoiture rechnet multiplikativ, Unterschied wenige Euro). Steuer-PS über 4.150 cm³ angenommen (je 200 cm³ ein PS). Ab 2027 geplant: neue Verkehrssteuer nach Masse und CO2 sowie Wegenvignet — dann neu rechnen. Kraftstoffpreise nicht direkt aus dem Oil Bulletin gelesen.",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

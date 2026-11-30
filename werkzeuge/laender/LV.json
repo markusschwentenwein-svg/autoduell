@@ -1,0 +1,156 @@
+{
+ "code": "LV",
+ "stand": "2026-11-13",
+ "laender": {
+  "n": "Lettland",
+  "f": "🇱🇻",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.21,
+  "zul": 20,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.85,
+  "Diesel": 2.08,
+  "Elektro": 0.24
+ },
+ "ins_base": {
+  "hp": 230,
+  "fk": 0.85
+ },
+ "zentrum": "Riga",
+ "maut": 0,
+ "kennzeichen": 11,
+ "landworte": [
+  "lettland",
+  "latvia",
+  "latvija",
+  "lettonie",
+  "lettonia",
+  "letland",
+  "łotwa",
+  "lotwa",
+  "letonija",
+  "латвија",
+  "letonia",
+  "riga",
+  "rīga",
+  "ryga",
+  "daugavpils",
+  "jūrmala",
+  "jurmala"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1390,
+  "DE": 1240,
+  "CH": 1940,
+  "IT": 2190,
+  "NL": 1490,
+  "PL": 690,
+  "RS": 1940,
+  "BA": 2140,
+  "ME": 2390,
+  "MK": 2390,
+  "XK": 2290,
+  "BE": 1640,
+  "BG": 2490,
+  "CY": 3890,
+  "CZ": 1240,
+  "DK": 1140,
+  "ES": 3190,
+  "FI": 400,
+  "FR": 2040,
+  "GB": 2010,
+  "GR": 2890,
+  "HR": 1840,
+  "HU": 1340,
+  "IE": 2480,
+  "LU": 1740,
+  "NO": 1000,
+  "PT": 3790,
+  "RO": 2090,
+  "SE": 480,
+  "SI": 1740,
+  "SK": 1240,
+  "EE": 310
+ },
+ "steuerfunktion": "taxLV",
+ "versicherer": [
+  {
+   "n": "BTA",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.bta.lv",
+   "provision": false
+  },
+  {
+   "n": "Balta",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.balta.lv",
+   "provision": false
+  },
+  {
+   "n": "If Apdrošināšana",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.if.lv",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer — in Lettland abgeschafft": {
+   "en": "Registration tax — abolished in Latvia",
+   "fr": "Taxe d’immatriculation — supprimée en Lettonie",
+   "it": "Tassa di immatricolazione — abolita in Lettonia",
+   "nl": "Registratiebelasting — afgeschaft in Letland",
+   "pl": "Podatek rejestracyjny — zniesiony na Łotwie",
+   "sr": "Porez na registraciju — ukinut u Letoniji",
+   "mk": "Данок на регистрација — укинат во Латвија",
+   "sq": "Taksa e regjistrimit — e shfuqizuar në Letoni"
+  },
+  "Betriebssteuer (ekspluatācijas nodoklis) nach CO₂ pro Jahr": {
+   "en": "Vehicle operation tax (ekspluatācijas nodoklis) based on CO₂ per year",
+   "fr": "Taxe d’exploitation du véhicule (ekspluatācijas nodoklis) selon le CO₂ par an",
+   "it": "Tassa di esercizio del veicolo (ekspluatācijas nodoklis) in base alla CO₂ all’anno",
+   "nl": "Voertuiggebruiksbelasting (ekspluatācijas nodoklis) op basis van CO₂ per jaar",
+   "pl": "Podatek eksploatacyjny (ekspluatācijas nodoklis) według CO₂ rocznie",
+   "sr": "Porez na korišćenje vozila (ekspluatācijas nodoklis) prema CO₂ godišnje",
+   "mk": "Данок на користење возило (ekspluatācijas nodoklis) според CO₂ годишно",
+   "sq": "Taksa e përdorimit të automjetit (ekspluatācijas nodoklis) sipas CO₂ në vit"
+  },
+  "Betriebssteuer — Elektroauto befreit": {
+   "en": "Vehicle operation tax — electric cars exempt",
+   "fr": "Taxe d’exploitation du véhicule — voitures électriques exonérées",
+   "it": "Tassa di esercizio del veicolo — auto elettriche esenti",
+   "nl": "Voertuiggebruiksbelasting — elektrische auto’s vrijgesteld",
+   "pl": "Podatek eksploatacyjny — auta elektryczne zwolnione",
+   "sr": "Porez na korišćenje vozila — električni automobili oslobođeni",
+   "mk": "Данок на користење возило — електричните автомобили ослободени",
+   "sq": "Taksa e përdorimit të automjetit — veturat elektrike të përjashtuara"
+  },
+  "Zuschlag für großen Hubraum pro Jahr": {
+   "en": "Surcharge for large engine capacity per year",
+   "fr": "Supplément pour grosse cylindrée par an",
+   "it": "Supplemento per grande cilindrata all’anno",
+   "nl": "Toeslag voor grote cilinderinhoud per jaar",
+   "pl": "Dopłata za dużą pojemność silnika rocznie",
+   "sr": "Doplata za veliku zapreminu motora godišnje",
+   "mk": "Доплата за голема зафатнина на моторот годишно",
+   "sq": "Shtesë për kapacitet të madh motori në vit"
+  }
+ },
+ "quellen": [
+  "https://likumi.lv/ta/id/223536 (Transportlīdzekļa ekspluatācijas nodokļa … likums, Fassung 1.1.–31.12.2026, Art. 4 Abs. 3 und 7, Art. 6 Abs. 1 Nr. 15; amtlich)",
+  "https://www.vid.gov.lv/lv/print/pdf/node/475 (VID, Sätze ab 1.1.2025, inkl. 330 €; amtlich)",
+  "https://www.fm.gov.lv/en/tax-rates-0 (Finanzministerium, Sätze 2025 12…834 €, 330 €; amtlich)",
+  "https://csdd.lv/en/vehicle-operation-tax/tax-exemptions (CSDD, Elektroautos befreit; amtlich)",
+  "https://likumi.lv/ta/id/81065-par-vieglo-automobilu-un-motociklu-nodokli (Zulassungssteuer-Gesetz außer Kraft seit 1.1.2017; amtlich)",
+  "https://www.lsm.lv/raksts/zinas/ekonomika/atsakas-no-auto-un-motocikla-nodokla-cela-nodokli-aprekinas-pec-co2-daudzuma-izpludes-gazes.a211445/ (LSM 2016: Abschaffung der Zulassungssteuer)",
+  "https://likumi.lv/ta/id/124707 (Dabas resursu nodokļa likums Art. 26: 110 € Naturressourcensteuer, Befreiung Art. 7; amtlich)",
+  "https://likumi.lv/ta/id/253451 (PVN-Gesetz Art. 41: 21 %; amtlich) · https://www.vid.gov.lv/lv/print/pdf/node/453 (VID: 21 %; amtlich)",
+  "https://likumi.lv/ta/id/260542 (MK Nr. 1000, CSDD-Gebühren ab 19.2.2026: Erstzulassung 11,88 €, Bescheinigung 7,68 €, Kennzeichen 11,16 €; amtlich)",
+  "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en (EU Weekly Oil Bulletin 9.11.2026: 1,846 / 2,083 €/l) · https://www.fuel-prices.eu/Latvia/02-11-2026/"
+ ],
+ "offen": "Kein Rechenbeispiel aus einer Quelle; Tabelle aus Gesetz, VID und Finanzministerium übereinstimmend (englische CSDD/VID-Seiten zeigen noch die Sätze vor 2025). Naturressourcensteuer 110 € nicht eingerechnet (beim Händler-Neuwagen meist abgegolten). Anteilige Steuer im Zulassungsjahr (Monate) nicht modelliert. CSDD-Gebühren nur aus einer amtlichen Quelle; ob Nr. 17.2 (19,25 €) bei Neuwagen anfällt, offen.",
+ "richtwerte": "ins_base, maut, Elektro-Strompreis und Entfernungen (Riga) sind Schätzwerte; zul und kennzeichen nach MK Nr. 1000 gerundet."
+}

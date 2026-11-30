@@ -1,0 +1,141 @@
+{
+ "code": "BG",
+ "stand": "2026-11-10",
+ "laender": {
+  "n": "Bulgarien",
+  "f": "🇧🇬",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.2,
+  "zul": 50,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.61,
+  "Diesel": 1.89,
+  "Elektro": 0.13
+ },
+ "ins_base": {
+  "hp": 130,
+  "fk": 0.8
+ },
+ "zentrum": "Sofia",
+ "maut": 50,
+ "kennzeichen": 40,
+ "landworte": [
+  "bulgarien",
+  "bulgaria",
+  "bulgarie",
+  "bulgarije",
+  "bułgaria",
+  "bugarska",
+  "бугарија",
+  "bullgari",
+  "bullgaria",
+  "българия",
+  "sofia",
+  "sofija",
+  "софия",
+  "plovdiv",
+  "varna"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1000,
+  "DE": 1550,
+  "CH": 1700,
+  "IT": 1700,
+  "NL": 2150,
+  "PL": 1500,
+  "RS": 390,
+  "BA": 690,
+  "ME": 600,
+  "MK": 240,
+  "XK": 330,
+  "CZ": 1300,
+  "HU": 780,
+  "SK": 1100,
+  "SI": 920,
+  "HR": 780,
+  "FR": 2300,
+  "BE": 2150,
+  "LU": 2050,
+  "ES": 3000,
+  "PT": 3600,
+  "SE": 2750,
+  "DK": 2300,
+  "NO": 2950,
+  "FI": 2900,
+  "RO": 390
+ },
+ "steuerfunktion": "taxBG",
+ "versicherer": [
+  {
+   "n": "ДЗИ",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.dzi.bg",
+   "provision": false
+  },
+  {
+   "n": "Булстрад Виена Иншурънс Груп",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.bulstrad.bg",
+   "provision": false
+  },
+  {
+   "n": "Allianz България",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianz.bg",
+   "provision": false
+  },
+  {
+   "n": "Армеец",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.armeec.bg",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Erwerbsteuer — entfällt beim Neuwagen ohne Vorzulassung": {
+   "en": "Acquisition tax — not due on a new car not previously registered",
+   "fr": "Taxe d’acquisition — non due pour une voiture neuve jamais immatriculée",
+   "it": "Imposta di acquisto — non dovuta per un’auto nuova mai immatricolata",
+   "nl": "Aankoopbelasting — niet verschuldigd voor een nieuwe, nooit geregistreerde auto",
+   "pl": "Podatek od nabycia — nie dotyczy nowego, wcześniej niezarejestrowanego auta",
+   "sr": "Porez na sticanje — ne plaća se za novo, ranije neregistrovano vozilo",
+   "mk": "Данок при стекнување — не се плаќа за ново, претходно нерегистрирано возило",
+   "sq": "Taksa e blerjes — nuk paguhet për veturë të re të paregjistruar më parë"
+  },
+  "Kfz-Steuer (данък МПС) pro Jahr, Tarif Sofia": {
+   "en": "Vehicle tax (данък МПС) per year, Sofia rate",
+   "fr": "Taxe sur les véhicules (данък МПС) par an, tarif de Sofia",
+   "it": "Tassa automobilistica (данък МПС) all’anno, tariffa di Sofia",
+   "nl": "Motorrijtuigenbelasting (данък МПС) per jaar, tarief Sofia",
+   "pl": "Podatek od pojazdu (данък МПС) rocznie, stawka Sofii",
+   "sr": "Porez na vozilo (данък МПС) godišnje, tarifa Sofije",
+   "mk": "Данок на возило (данък МПС) годишно, тарифа на Софија",
+   "sq": "Taksa e automjetit (данък МПС) në vit, tarifa e Sofjes"
+  },
+  "Elektroauto — Kfz-Steuer entfällt": {
+   "en": "Electric car — no vehicle tax",
+   "fr": "Voiture électrique — pas de taxe sur les véhicules",
+   "it": "Auto elettrica — nessuna tassa automobilistica",
+   "nl": "Elektrische auto — geen motorrijtuigenbelasting",
+   "pl": "Auto elektryczne — bez podatku od pojazdu",
+   "sr": "Električni automobil — bez poreza na vozilo",
+   "mk": "Електричен автомобил — без данок на возило",
+   "sq": "Veturë elektrike — pa taksë automjeti"
+  }
+ },
+ "quellen": [
+  "https://presmetni.bg/danak-kola (Formel kW × Satz × Alters- × Umweltkoeffizient; Sofia 2026 0,17/0,28/0,62/0,73/0,94/1,24 €/kW nach Наредба СОС Art. 41; bis 5 Jahre 2,3; Euro 6 0,40; Elektro befreit, Hybride nicht)",
+  "https://www.innovires.com/blog/danak-mps-2026-formula-obshtinski-stavki.html (gleiche Sofia-Sätze, gesetzliche Spannen, Alterskoeffizienten 2,3/1,5/1,3/1,0/1,1, Euro 6 0,40, Elektro befreit Art. 58)",
+  "https://karai.bg/blog/danak-mps-kalkulator-bulgaria-2026 (Euro 6 0,40, Elektro befreit)",
+  "https://kik-info.com/stanovishta-na-nap/4e5c9acd379c136ed1fbf36fc419bb7e (NAP: keine Erwerbsteuer nach Art. 44 Abs. 4 ЗМДТ für nicht zugelassene Fahrzeuge)",
+  "https://kik-info.com/stanovishta-na-nap/5d20688c1b4842b57102d8da93715dc4 (NAP: dito, Kauf beim offiziellen Importeur)",
+  "https://taxsummaries.pwc.com/Bulgaria/Corporate/Other-taxes (MwSt 20 %, Stand 2.8.2026)",
+  "https://www.fuel-prices.eu/heatmap/ (Kraftstoffpreise, EU Weekly Oil Bulletin 2.11.2026: 1,605 / 1,893 €/l; gleich auf eurooilwatch.com/prices)"
+ ],
+ "offen": "Nur Sekundärquellen (lex.bg ЗМДТ und Наредба СОС nicht lesbar). Alterskoeffizient bis 5 Jahre: 2,3 (presmetni, innovires) gegen 2,8 (dimitpetood, alter Gesetzesstand) — 2,3 genommen. Hybride nach Systemleistung statt Verbrenner-kW (zu hoch). Erwerbsteuer-Befreiung nur aus Kurzfassungen der NAP-Stellungnahmen 2011/2012; EU-Import nicht geklärt. Euro-Einführung 1.1.2026 nur aus Sekundärquelle (innovires).",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

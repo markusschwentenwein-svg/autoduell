@@ -1,0 +1,11 @@
+# Netlify veröffentlicht ausschließlich den Ordner site/.
+# Alles andere im Repository (Projektregeln, Länderplan, Prüfskript)
+# bleibt privat und ist im Netz nicht abrufbar.
+
+[build]
+  publish   = "site"
+  functions = "netlify/functions"
+
+# Monatsbericht am 1. jedes Monats um 06:10 UTC
+[functions."monatsbericht"]
+  schedule = "10 6 1 * *"

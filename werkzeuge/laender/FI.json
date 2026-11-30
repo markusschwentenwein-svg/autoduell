@@ -1,0 +1,168 @@
+{
+ "code": "FI",
+ "stand": "2026-11-14",
+ "laender": {
+  "n": "Finnland",
+  "f": "🇫🇮",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.255,
+  "zul": 60,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.21,
+  "Diesel": 2.43,
+  "Elektro": 0.2
+ },
+ "ins_base": {
+  "hp": 300,
+  "fk": 0.85
+ },
+ "zentrum": "Helsinki",
+ "maut": 0,
+ "kennzeichen": 40,
+ "landworte": [
+  "finnland",
+  "finland",
+  "suomi",
+  "finlande",
+  "finlandia",
+  "finska",
+  "финска",
+  "finlanda",
+  "helsinki",
+  "helsingfors",
+  "tampere",
+  "turku"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1800,
+  "DE": 1650,
+  "CH": 2350,
+  "IT": 2600,
+  "NL": 1900,
+  "PL": 1100,
+  "RS": 2350,
+  "BA": 2550,
+  "ME": 2800,
+  "MK": 2800,
+  "XK": 2700,
+  "CZ": 1650,
+  "HU": 1750,
+  "SK": 1650,
+  "SI": 2150,
+  "HR": 2250,
+  "FR": 2450,
+  "BE": 2050,
+  "LU": 2150,
+  "ES": 3600,
+  "PT": 4200,
+  "SE": 470,
+  "DK": 1200,
+  "NO": 1000
+ },
+ "steuerfunktion": "taxFI",
+ "versicherer": [
+  {
+   "n": "If Vahinkovakuutus",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.if.fi",
+   "provision": false
+  },
+  {
+   "n": "LähiTapiola",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.lahitapiola.fi",
+   "provision": false
+  },
+  {
+   "n": "OP Vakuutus (Pohjola)",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.op.fi",
+   "provision": false
+  },
+  {
+   "n": "Fennia",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.fennia.fi",
+   "provision": false
+  },
+  {
+   "n": "Turva",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.turva.fi",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Autosteuer (autovero) bei der Erstzulassung": {
+   "en": "Car tax (autovero) at first registration",
+   "fr": "Taxe automobile (autovero) à la première immatriculation",
+   "it": "Tassa automobilistica (autovero) alla prima immatricolazione",
+   "nl": "Autobelasting (autovero) bij eerste registratie",
+   "pl": "Podatek samochodowy (autovero) przy pierwszej rejestracji",
+   "sr": "Porez na automobil (autovero) pri prvoj registraciji",
+   "mk": "Данок на автомобил (autovero) при прва регистрација",
+   "sq": "Taksa e automjetit (autovero) në regjistrimin e parë"
+  },
+  "Elektroauto — Autosteuer (autovero) entfällt": {
+   "en": "Electric car — no car tax (autovero)",
+   "fr": "Voiture électrique — pas de taxe automobile (autovero)",
+   "it": "Auto elettrica — nessuna tassa automobilistica (autovero)",
+   "nl": "Elektrische auto — geen autobelasting (autovero)",
+   "pl": "Auto elektryczne — bez podatku samochodowego (autovero)",
+   "sr": "Električni automobil — bez poreza na automobil (autovero)",
+   "mk": "Електричен автомобил — без данок на автомобил (autovero)",
+   "sq": "Veturë elektrike — pa taksë automjeti (autovero)"
+  },
+  "Grundsteuer (perusvero) pro Jahr": {
+   "en": "Basic vehicle tax (perusvero) per year",
+   "fr": "Taxe de base (perusvero) par an",
+   "it": "Tassa di base (perusvero) all’anno",
+   "nl": "Basisbelasting (perusvero) per jaar",
+   "pl": "Podatek podstawowy (perusvero) rocznie",
+   "sr": "Osnovni porez (perusvero) godišnje",
+   "mk": "Основен данок (perusvero) годишно",
+   "sq": "Taksa bazë (perusvero) në vit"
+  },
+  "Antriebskraftsteuer (käyttövoimavero) pro Jahr": {
+   "en": "Propulsion tax (käyttövoimavero) per year",
+   "fr": "Taxe sur la motorisation (käyttövoimavero) par an",
+   "it": "Tassa sull’alimentazione (käyttövoimavero) all’anno",
+   "nl": "Aandrijvingsbelasting (käyttövoimavero) per jaar",
+   "pl": "Podatek od napędu (käyttövoimavero) rocznie",
+   "sr": "Porez na pogon (käyttövoimavero) godišnje",
+   "mk": "Данок на погон (käyttövoimavero) годишно",
+   "sq": "Taksa e lëndës djegëse (käyttövoimavero) në vit"
+  },
+  "Antriebskraftsteuer (käyttövoimavero) — entfällt bei Benzin": {
+   "en": "Propulsion tax (käyttövoimavero) — not charged for petrol",
+   "fr": "Taxe sur la motorisation (käyttövoimavero) — non due pour l’essence",
+   "it": "Tassa sull’alimentazione (käyttövoimavero) — non dovuta per benzina",
+   "nl": "Aandrijvingsbelasting (käyttövoimavero) — niet voor benzine",
+   "pl": "Podatek od napędu (käyttövoimavero) — nie dotyczy benzyny",
+   "sr": "Porez na pogon (käyttövoimavero) — ne plaća se za benzin",
+   "mk": "Данок на погон (käyttövoimavero) — не се плаќа за бензин",
+   "sq": "Taksa e lëndës djegëse (käyttövoimavero) — nuk paguhet për benzinë"
+  }
+ },
+ "quellen": [
+  "https://vero.fi/globalassets/henkiloasiakkaat/autoverotus/verotaulukko-1a---laki-1172_2021-fi2.pdf (Verohallinto, Verotaulukko 1A, Laki 1172/2021: Autovero-% je g/km WLTP, 0 g 0 %, 128 g 11,1 %, ab 360 g 48,9 %)",
+  "https://vero.fi/henkiloasiakkaat/omaisuus/autovero/autoveron-maara/autoveroprosentit-ajoneuvoille/ (Verohallinto: Elektro/Wasserstoff 0 %, Verweis auf Tabelle 1A)",
+  "https://vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/90593/uuden-ajoneuvon-verotusarvo-autoverotuksessa/ (Verohallinto-Ohje: verotusarvo = (0,945 × Preis − 250) / (1 − Satz), Preis inkl. ALV ohne Autovero)",
+  "https://vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/autoverotus/yleisen-arvonlisaverokannan-muutoksen-vaikutus-uuden-ajoneuvon-autoveron-maaraan/ (Verohallinto: ALV 25,5 % seit 1.9.2024, ALV im Listenpreis enthalten)",
+  "https://trykintsugi.com/en-gb/sales-tax-guides/europe/finland (ALV 25,5 % im Jahr 2026)",
+  "https://www.veronmaksajat.fi/neuvot/henkiloverotus/asuminen-ja-auto/autoilun-verotus/ajoneuvovero-perusvero-ja-kayttovoimavero/ (Perusvero 2026 ab 106,21 €, WLTP 0–102 g; Elektro ca. 171 €; Käyttövoimavero ab 2026: Diesel 5,5 ct, Elektro 1,9 ct, PHEV Benzin 0,95 ct je 100 kg/Tag)",
+  "https://www.ayvens.com/fi-fi/tietoa-meista/uutiset-ja-artikkelit/uutiset/ajoneuvoverot-2026/ (Stand 25.6.2026: 106,21 € für WLTP 0–102 g, Käyttövoimavero Elektro 1,9 ct, PHEV 0,95/3,6 ct)",
+  "https://www.edilex.fi/he/20260173 (HE 173/2026, Nykytila: Elektro 171,18 €/Jahr, ab 400 g 654,44 €; Tabelle 1A bleibt unverändert, Änderungen erst ab 2027)",
+  "https://www.summarum.fi/verolaskuri/ajoneuvovero/ (Stand 11.12.2025: Mindeststeuer 106,21 €, Diesel 5,5 ct je 100 kg/Tag)",
+  "https://www.fuel-prices.eu/Finland/02-11-2026/ (EU Weekly Oil Bulletin 2.11.2026: Euro-Super 95 2,205 €/l, Diesel 2,433 €/l)",
+  "https://www.eduskunta.fi/pdf/HE+107/2024+vp?lang=fi (HE 107/2024 vp, Liite: Verotaulukko 1 A WLTP, 0 g 29,10 c/Tag = 106,21 €, … „400 tai enemmän“ 179,30 c = 654,44 €; gilt ab Steuertag 1.1.2026; Elektro +64,97 €)",
+  "https://www.eduskunta.fi/pdf/EV+144/2024 (EV 144/2024 vp: beschlossene Fassung, Tabelle 1 A zeilengleich mit HE 107/2024)",
+  "https://traficom.fi/en/transport/drivers-and-vehicles/vehicle-taxation/vehicle-tax-amount (Traficom: WLTP ab 1.1.2026 Verotaulukko 1 A (19.12.2024/814); Elektro ab 1.10.2021 171,18 €/Jahr = 0,469 €/Tag)"
+ ],
+ "offen": "Perusvero-Tabelle 1 A (814/2024) vollständig eingebaut (0–103 g 106,21 €, bis 654,44 € ab 400 g); Werte 104–399 g nur aus den beiden Parlamentsdokumenten HE 107/2024 und EV 144/2024 (gleiches Verfahren), jede Zeile besteht die Probe Cent/Tag × 3,65 abgeschnitten — Finlex-Konsolidierung von 1281/2003 nicht lesbar, Gegenprüfung empfohlen. Fließtexte nennen 0–102 g, Tabelle 0–103 g (gleicher Betrag). Plug-in nach gewichtetem WLTP-Wert (nicht wörtlich belegt). Autovero-Tabelle aus dem PDF-Textlayer übernommen (361 Werte, monoton steigend geprüft) — Stichproben gegen das PDF empfohlen. Rabattabzug 5,5 % + 250 € angewandt (entfällt bei Nettopreislisten); Lieferkosten über 600 € nicht berücksichtigt. Eingegebener Preis gilt als Preis ohne Autovero. Käyttövoimavero nach Gesamtmasse, genähert als Eigengewicht + 450 kg; Diesel 5,5 ct ohne ausdrückliche Jahresangabe. Ab 2028 Änderungen nach HE 173/2026 (nur NEDC-Tabelle 1 und Tabelle 2).",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

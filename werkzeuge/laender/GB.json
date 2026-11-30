@@ -1,0 +1,163 @@
+{
+ "code": "GB",
+ "stand": "2026-11-12",
+ "laender": {
+  "n": "Vereinigtes Königreich",
+  "f": "🇬🇧",
+  "eu": false,
+  "waehr": "GBP",
+  "ust": 0.2,
+  "zul": 65,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.62,
+  "Diesel": 1.7,
+  "Elektro": 0.3
+ },
+ "ins_base": {
+  "hp": 550,
+  "fk": 1.0
+ },
+ "zentrum": "London",
+ "maut": 0,
+ "kennzeichen": 30,
+ "landworte": [
+  "vereinigtes königreich",
+  "großbritannien",
+  "grossbritannien",
+  "england",
+  "schottland",
+  "wales",
+  "united kingdom",
+  "great britain",
+  "britain",
+  "royaume-uni",
+  "grande-bretagne",
+  "angleterre",
+  "regno unito",
+  "gran bretagna",
+  "inghilterra",
+  "verenigd koninkrijk",
+  "groot-brittannië",
+  "engeland",
+  "wielka brytania",
+  "anglia",
+  "ujedinjeno kraljevstvo",
+  "velika britanija",
+  "engleska",
+  "обединето кралство",
+  "велика британија",
+  "англија",
+  "mbretëria e bashkuar",
+  "britania e madhe",
+  "london",
+  "londres",
+  "londra",
+  "londen",
+  "londyn",
+  "лондон",
+  "manchester",
+  "birmingham",
+  "edinburgh",
+  "glasgow"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1520,
+  "DE": 1170,
+  "CH": 1010,
+  "IT": 1290,
+  "NL": 540,
+  "PL": 1610,
+  "RS": 2060,
+  "BA": 2070,
+  "ME": 2360,
+  "MK": 2450,
+  "XK": 2370,
+  "CZ": 1250,
+  "HU": 1750,
+  "SK": 1570,
+  "SI": 1520,
+  "HR": 1650,
+  "FR": 460,
+  "BE": 370,
+  "LU": 590,
+  "ES": 1950,
+  "PT": 2400,
+  "SE": 1970,
+  "DK": 1320,
+  "NO": 1920,
+  "FI": 2420,
+  "RO": 2620,
+  "BG": 2520,
+  "GR": 3170,
+  "CY": 4170,
+  "IE": 470
+ },
+ "steuerfunktion": "taxGB",
+ "versicherer": [
+  {
+   "n": "Aviva",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.aviva.co.uk",
+   "provision": false
+  },
+  {
+   "n": "Direct Line",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.directline.com",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Keine Zulassungssteuer im Vereinigten Königreich": {
+   "en": "No registration tax in the United Kingdom",
+   "fr": "Pas de taxe d’immatriculation au Royaume-Uni",
+   "it": "Nessuna tassa di immatricolazione nel Regno Unito",
+   "nl": "Geen registratiebelasting in het Verenigd Koninkrijk",
+   "pl": "Brak podatku rejestracyjnego w Wielkiej Brytanii",
+   "sr": "Nema poreza na registraciju u Ujedinjenom Kraljevstvu",
+   "mk": "Нема данок на регистрација во Обединетото Кралство",
+   "sq": "Nuk ka taksë regjistrimi në Mbretërinë e Bashkuar"
+  },
+  "Kfz-Steuer im ersten Jahr (VED, nach CO₂)": {
+   "en": "Vehicle tax in the first year (VED, CO₂-based)",
+   "fr": "Taxe sur les véhicules la première année (VED, selon le CO₂)",
+   "it": "Tassa automobilistica nel primo anno (VED, in base alla CO₂)",
+   "nl": "Motorrijtuigenbelasting in het eerste jaar (VED, op basis van CO₂)",
+   "pl": "Podatek od pojazdu w pierwszym roku (VED, według CO₂)",
+   "sr": "Porez na vozilo u prvoj godini (VED, prema CO₂)",
+   "mk": "Данок на возило во првата година (VED, според CO₂)",
+   "sq": "Taksa e automjetit në vitin e parë (VED, sipas CO₂)"
+  },
+  "Kfz-Steuer ab dem zweiten Jahr pro Jahr (Standardsatz)": {
+   "en": "Vehicle tax from the second year, per year (standard rate)",
+   "fr": "Taxe sur les véhicules à partir de la deuxième année, par an (taux standard)",
+   "it": "Tassa automobilistica dal secondo anno, all’anno (tariffa standard)",
+   "nl": "Motorrijtuigenbelasting vanaf het tweede jaar, per jaar (standaardtarief)",
+   "pl": "Podatek od pojazdu od drugiego roku, rocznie (stawka standardowa)",
+   "sr": "Porez na vozilo od druge godine, godišnje (standardna stopa)",
+   "mk": "Данок на возило од втората година, годишно (стандардна стапка)",
+   "sq": "Taksa e automjetit nga viti i dytë, në vit (tarifa standarde)"
+  },
+  "Zuschlag für teure Fahrzeuge, zweites bis sechstes Jahr, pro Jahr": {
+   "en": "Expensive car supplement, second to sixth year, per year",
+   "fr": "Supplément pour véhicules chers, de la deuxième à la sixième année, par an",
+   "it": "Supplemento per auto costose, dal secondo al sesto anno, all’anno",
+   "nl": "Toeslag voor dure auto’s, tweede tot zesde jaar, per jaar",
+   "pl": "Dopłata za drogie samochody, od drugiego do szóstego roku, rocznie",
+   "sr": "Doplata za skupa vozila, od druge do šeste godine, godišnje",
+   "mk": "Доплата за скапи возила, од втората до шестата година, годишно",
+   "sq": "Shtesë për automjete të shtrenjta, nga viti i dytë deri në të gjashtin, në vit"
+  }
+ },
+ "quellen": [
+  "https://www.ayvens.com/en-gb/support-and-insights/insights-hub/driving/vehicle-excise-duty-changes-2026 (VED ab 1.4.2026: Erstjahrestabelle, Standardsatz 200 £, Zuschlag 440 £ Jahr 2–6, Grenze 40.000 £ bzw. Elektro 50.000 £; Stand 16.9.2026)",
+  "https://www.caranalytics.co.uk/guides/uk-car-tax-2026/ (gleiche Tabelle mit Spalte Benzin/RDE2-Diesel/Alternativ und Diesel sonst; kein 10-£-Rabatt mehr für Hybride; gegen GOV.UK geprüft 19.10.2026)",
+  "https://blog.totalcarcheck.co.uk/2026/02/09/ved-increases-april-2026/ (Standardsatz 200 £, Zuschlag 440 £, Höchststufe 5.690 £; Stand 22.10.2026)",
+  "https://www.cinch.co.uk/news/car-tax-changes-explained (Standardsatz 200 £, Elektro-Grenze 50.000 £; 5.3.2026)"
+ ],
+ "offen": "gov.uk (Tabellen, MwSt 20 %, Zulassungsgebühr) heute nicht abrufbar — VED aus drei übereinstimmenden Sekundärquellen, MwSt 20 % in diesem Lauf nicht belegt. Diesel nach der RDE2-Spalte gerechnet (Euro 6d); ältere Euro-6-Diesel zahlen die höhere Spalte. Erstjahresbetrag als einmalig, Standardsatz ab Jahr 1 in „jährlich“ — Gesamtkosten damit um ein Jahr Standardsatz zu hoch. Zuschlag nur Jahr 2–6, Listenpreis = Bruttopreis × Kurs. Nicht EU: Einfuhr-MwSt und Zoll (Ursprungsregeln) bei Überführung nicht modelliert. Linksverkehr. Kraftstoffpreise nicht belegt (Oil Bulletin gilt nicht für das VK, Abruf gescheitert). Nordirland: VED gleich.",
+ "richtwerte": "zul (Erstzulassungsgebühr), ins_base, kennzeichen, Kraftstoff- und Strompreise sowie Entfernungen (über den Kanaltunnel) sind Schätzwerte."
+}

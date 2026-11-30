@@ -1,0 +1,121 @@
+{
+ "code": "CZ",
+ "stand": "2026-11-02",
+ "laender": {
+  "n": "Tschechien",
+  "f": "🇨🇿",
+  "eu": true,
+  "waehr": "CZK",
+  "ust": 0.21,
+  "zul": 60,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.8,
+  "Diesel": 1.95,
+  "Elektro": 0.26
+ },
+ "ins_base": {
+  "hp": 220,
+  "fk": 0.82
+ },
+ "zentrum": "Prag",
+ "maut": 13,
+ "kennzeichen": 80,
+ "landworte": [
+  "tschechien",
+  "czech",
+  "czechia",
+  "česko",
+  "cesko",
+  "prag",
+  "praha",
+  "tchéquie",
+  "rep. ceca"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 335,
+  "DE": 380,
+  "CH": 690,
+  "IT": 870,
+  "NL": 880,
+  "PL": 680,
+  "RS": 910,
+  "BA": 1100,
+  "ME": 1360,
+  "MK": 1340,
+  "XK": 1280
+ },
+ "steuerfunktion": "taxCZ",
+ "versicherer": [
+  {
+   "n": "Kooperativa",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.koop.cz",
+   "provision": false
+  },
+  {
+   "n": "Generali Česká pojišťovna",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.generaliceska.cz",
+   "provision": false
+  },
+  {
+   "n": "Allianz pojišťovna",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianz.cz",
+   "provision": false
+  },
+  {
+   "n": "ČSOB Pojišťovna",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.csobpoj.cz",
+   "provision": false
+  },
+  {
+   "n": "Srovnejto.cz",
+   "art": "Vergleichsportal",
+   "url": "https://www.srovnejto.cz",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer in Tschechien": {
+   "en": "Registration tax in Czechia",
+   "fr": "Taxe d’immatriculation en Tchéquie",
+   "it": "Tassa di immatricolazione in Cechia",
+   "nl": "Registratiebelasting in Tsjechië",
+   "pl": "Podatek rejestracyjny w Czechach",
+   "sr": "Porez na registraciju u Češkoj",
+   "mk": "Данок на регистрација во Чешка",
+   "sq": "Taksa e regjistrimit në Çeki"
+  },
+  "Ökogebühr — nur unter Euro 3": {
+   "en": "Ecological fee — only below Euro 3",
+   "fr": "Taxe écologique — uniquement sous Euro 3",
+   "it": "Tassa ecologica — solo sotto Euro 3",
+   "nl": "Milieuheffing — alleen onder Euro 3",
+   "pl": "Opłata ekologiczna — tylko poniżej Euro 3",
+   "sr": "Ekološka taksa — samo ispod Euro 3",
+   "mk": "Еколошка такса — само под Euro 3",
+   "sq": "Tarifa ekologjike — vetëm nën Euro 3"
+  },
+  "Straßensteuer — Pkw seit 2022 befreit": {
+   "en": "Road tax — passenger cars exempt since 2022",
+   "fr": "Taxe routière — voitures exonérées depuis 2022",
+   "it": "Tassa stradale — autovetture esenti dal 2022",
+   "nl": "Wegenbelasting — personenauto’s vrijgesteld sinds 2022",
+   "pl": "Podatek drogowy — samochody osobowe zwolnione od 2022",
+   "sr": "Putni porez — putnička vozila oslobođena od 2022",
+   "mk": "Патен данок — патничките возила ослободени од 2022",
+   "sq": "Taksa rrugore — veturat të përjashtuara që nga 2022"
+  }
+ },
+ "quellen": [
+  "https://www.pruvodcepodnikanim.cz/clanek/zmeny-v-silnicni-dani/ (Straßensteuer: M1 seit 1.1.2022 befreit)",
+  "https://autotrip.cz/ekologicka-dan-auta-tabulka/ (Ökogebühr 2026: 0 CZK ab Euro 3)",
+  "https://www.fuel-prices.eu/weekly/ (Kraftstoffpreise, EU Weekly Oil Bulletin 26.10.2026)"
+ ],
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

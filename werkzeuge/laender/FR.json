@@ -1,0 +1,161 @@
+{
+ "code": "FR",
+ "stand": "2026-11-04",
+ "laender": {
+  "n": "Frankreich",
+  "f": "🇫🇷",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.2,
+  "zul": 30,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 2.18,
+  "Diesel": 2.35,
+  "Elektro": 0.27
+ },
+ "ins_base": {
+  "hp": 380,
+  "fk": 1.0
+ },
+ "zentrum": "Paris",
+ "maut": 45,
+ "kennzeichen": 40,
+ "landworte": [
+  "frankreich",
+  "france",
+  "francia",
+  "paris",
+  "frankrijk",
+  "francja",
+  "francuska",
+  "francë"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1235,
+  "DE": 830,
+  "CH": 610,
+  "IT": 850,
+  "NL": 500,
+  "PL": 1590,
+  "RS": 1780,
+  "BA": 1780,
+  "ME": 2050,
+  "MK": 2200,
+  "XK": 2120,
+  "CZ": 1030,
+  "HU": 1490,
+  "SK": 1330,
+  "SI": 1240,
+  "HR": 1380
+ },
+ "steuerfunktion": "taxFR",
+ "versicherer": [
+  {
+   "n": "AXA",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.axa.fr",
+   "provision": false
+  },
+  {
+   "n": "MAIF",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.maif.fr",
+   "provision": false
+  },
+  {
+   "n": "MACIF",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.macif.fr",
+   "provision": false
+  },
+  {
+   "n": "Groupama",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.groupama.fr",
+   "provision": false
+  },
+  {
+   "n": "Allianz France",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianz.fr",
+   "provision": false
+  },
+  {
+   "n": "LeLynx.fr",
+   "art": "Vergleichsportal",
+   "url": "https://www.lelynx.fr",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Malus CO₂ (malus écologique)": {
+   "en": "CO₂ penalty (malus écologique)",
+   "fr": "Malus CO₂ (malus écologique)",
+   "it": "Malus CO₂ (malus écologique)",
+   "nl": "CO₂-malus (malus écologique)",
+   "pl": "Opłata CO₂ (malus écologique)",
+   "sr": "CO₂ malus (malus écologique)",
+   "mk": "CO₂ малус (malus écologique)",
+   "sq": "Malus CO₂ (malus écologique)"
+  },
+  "Malus au poids (Gewichtsmalus)": {
+   "en": "Weight penalty (malus au poids)",
+   "fr": "Malus au poids",
+   "it": "Malus sul peso (malus au poids)",
+   "nl": "Gewichtsmalus (malus au poids)",
+   "pl": "Opłata od masy (malus au poids)",
+   "sr": "Malus na težinu (malus au poids)",
+   "mk": "Малус за тежина (malus au poids)",
+   "sq": "Malus për peshën (malus au poids)"
+  },
+  "Zulassungsbescheinigung (carte grise), Île-de-France": {
+   "en": "Registration certificate (carte grise), Île-de-France",
+   "fr": "Certificat d’immatriculation (carte grise), Île-de-France",
+   "it": "Carta di circolazione (carte grise), Île-de-France",
+   "nl": "Kentekenbewijs (carte grise), Île-de-France",
+   "pl": "Dowód rejestracyjny (carte grise), Île-de-France",
+   "sr": "Saobraćajna dozvola (carte grise), Île-de-France",
+   "mk": "Сообраќајна дозвола (carte grise), Île-de-France",
+   "sq": "Leja e qarkullimit (carte grise), Île-de-France"
+  },
+  "Elektroauto — kein Malus, keine Regionalsteuer": {
+   "en": "Electric car — no penalty, no regional tax",
+   "fr": "Voiture électrique — ni malus, ni taxe régionale",
+   "it": "Auto elettrica — nessun malus, nessuna tassa regionale",
+   "nl": "Elektrische auto — geen malus, geen regionale belasting",
+   "pl": "Auto elektryczne — bez opłaty malus i podatku regionalnego",
+   "sr": "Električni automobil — bez malusa i regionalnog poreza",
+   "mk": "Електричен автомобил — без малус и регионален данок",
+   "sq": "Veturë elektrike — pa malus dhe pa taksë rajonale"
+  },
+  "Keine jährliche Kfz-Steuer für Privat-Pkw": {
+   "en": "No annual vehicle tax for private cars",
+   "fr": "Pas de taxe annuelle pour les voitures particulières",
+   "it": "Nessuna tassa annuale per le auto private",
+   "nl": "Geen jaarlijkse motorrijtuigenbelasting voor particuliere auto’s",
+   "pl": "Brak rocznego podatku od samochodów prywatnych",
+   "sr": "Nema godišnjeg poreza za privatna vozila",
+   "mk": "Нема годишен данок за приватни возила",
+   "sq": "Pa taksë vjetore për veturat private"
+  }
+ },
+ "quellen": [
+  "https://www.weblex.fr/chiffres-cles/malus-automobile-2026 (Malus CO2 2026 je g/km ab 108 g/km, Deckel 80.000 €; Gewichtsmalus ab 1.500 kg, 10–30 €/kg)",
+  "https://www.latribuneauto.com/reportages/reglementation/16290-malus-ecologique-2026-le-systeme-taxe-lautomobile-a-partir-de-108-g-de-co2 (Barème 2026 gilt seit 1.1.2026, gleiche Tabelle)",
+  "https://www.cartegriseminute.fr/malus-ecologique.php (gleiche Tabelle, Deckel ab 192 g/km; Elektro befreit; PHEV 200 kg, Hybride 100 kg Abschlag)",
+  "https://www.sudradio.fr/on-parle-auto/malus-ecologique-2026-bareme-calcul-exonerations (Gewichtsmalus stufenweise, Beispiel 1.750 kg = 2.750 €; PHEV-Abschlag max. 15 %; Gesamtdeckel 80.000 €)",
+  "https://guichetcartegrise.com/prix-carte-grise.html (Regionalsteuer je Steuer-PS 2026, Île-de-France 68,95 €; Elektro befreit; 11 € + 2,76 €)",
+  "https://www.francecartegrise.com/actualites-carte-grise/carte-grise-2026-tarifs-hausse-combien-payer/ (Zuschlag 14 € Île-de-France, 11 € und 2,76 €)",
+  "https://www.thetradehub.eu/fr/reglementation/france/legislation/cibs/cibs-art-a421-14 (CIBS A421-14: Typen ab 1.11.2019 nach L421-16)",
+  "https://goodassur.com/assurance-auto/carte-grise/puissance-fiscale (L421-16: kW-Formel für Typen ab 1.11.2019, Rundung)",
+  "https://www.cartegrise.com/carte-grise-p6/calcul-puissance-fiscale (gleiche Formel für neue Typen)",
+  "https://guichetcartegrise.com/blog/les-consequences-du-nouveau-calcul-de-la-puissance-fiscale (Formel PA = 1,80 × (PM/100)² + 3,87 × (PM/100) + 1,34 ab 1.3.2020, Rundung)",
+  "https://www.thetradehub.eu/en/reglementation/france/doctrine/bofip/bofip-boi-tva-liq-20 (TVA-Regelsatz 20 %)",
+  "https://www.fuel-prices.eu/weekly/ (Kraftstoffpreise, EU Weekly Oil Bulletin 26.10.2026: 2,181 / 2,352 €/l)"
+ ],
+ "offen": "Amtliche Seiten (service-public.fr, Légifrance) waren nicht lesbar — alle Zahlen aus mehreren übereinstimmenden Sekundärquellen. Steuer-PS nach der kW-Formel für Typen ab 1.11.2019 (CIBS L421-16; die CO2-Formel gilt nur für ältere Typen) — Wortlaut auf Légifrance nicht gelesen. Region fest Île-de-France. Plug-in-Abschlag beim Gewicht ohne Reichweitenprüfung, Mildhybride ohne Abschlag. Elektro: 11 € Verwaltungsgebühr laut einer Quelle entfallend. Familien- und Behinderten-Abschläge nicht modelliert. Ab 1.1.2027 neuer Barème (ab 103 g/km, Deckel 90.000 €).",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

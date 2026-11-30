@@ -1,0 +1,63 @@
+{
+ "code": "SK",
+ "stand": "2026-11-03",
+ "laender": {"n": "Slowakei", "f": "🇸🇰", "eu": true, "waehr": "EUR", "ust": 0.23, "zul": 70, "stufe": "voll"},
+ "energy": {"Benzin": 1.82, "Diesel": 1.97, "Elektro": 0.22},
+ "ins_base": {"hp": 210, "fk": 0.8},
+ "zentrum": "Bratislava",
+ "maut": 12,
+ "kennzeichen": 50,
+ "landworte": ["slowakei", "slovakia", "slovensko", "slovenská republika", "bratislava", "slovaquie", "slovacchia", "słowacja"],
+ "landsprache": "en",
+ "entfernung": {"AT": 80, "DE": 480, "CH": 800, "IT": 900, "NL": 1230, "PL": 650, "RS": 560, "BA": 750, "ME": 1000, "MK": 990, "XK": 920, "CZ": 330, "HU": 200},
+ "steuerfunktion": "taxSK",
+ "versicherer": [
+  {"n": "Allianz – Slovenská poisťovňa", "art": "Kfz-Versicherung", "url": "https://www.allianzsp.sk", "provision": false},
+  {"n": "Kooperativa", "art": "Kfz-Versicherung", "url": "https://www.koop.sk", "provision": false},
+  {"n": "Generali Poisťovňa", "art": "Kfz-Versicherung", "url": "https://www.generali.sk", "provision": false},
+  {"n": "Union poisťovňa", "art": "Kfz-Versicherung", "url": "https://www.union.sk", "provision": false}
+ ],
+ "uebersetzungen": {
+  "Registrierungsgebühr (registračný poplatok)": {
+   "en": "Registration fee (registračný poplatok)",
+   "fr": "Taxe d’immatriculation (registračný poplatok)",
+   "it": "Tassa di immatricolazione (registračný poplatok)",
+   "nl": "Registratiekosten (registračný poplatok)",
+   "pl": "Opłata rejestracyjna (registračný poplatok)",
+   "sr": "Taksa za registraciju (registračný poplatok)",
+   "mk": "Такса за регистрација (registračný poplatok)",
+   "sq": "Tarifa e regjistrimit (registračný poplatok)"
+  },
+  "Elektroauto — feste Registrierungsgebühr": {
+   "en": "Electric car — fixed registration fee",
+   "fr": "Voiture électrique — taxe d’immatriculation forfaitaire",
+   "it": "Auto elettrica — tassa di immatricolazione fissa",
+   "nl": "Elektrische auto — vaste registratiekosten",
+   "pl": "Auto elektryczne — stała opłata rejestracyjna",
+   "sr": "Električni automobil — fiksna taksa za registraciju",
+   "mk": "Електричен автомобил — фиксна такса за регистрација",
+   "sq": "Veturë elektrike — tarifë fikse regjistrimi"
+  },
+  "Kfz-Steuer — nur bei betrieblicher Nutzung": {
+   "en": "Vehicle tax — only for business use",
+   "fr": "Taxe sur les véhicules — uniquement pour usage professionnel",
+   "it": "Tassa automobilistica — solo per uso aziendale",
+   "nl": "Motorrijtuigenbelasting — alleen bij zakelijk gebruik",
+   "pl": "Podatek od pojazdu — tylko przy użytku firmowym",
+   "sr": "Porez na vozilo — samo za poslovnu upotrebu",
+   "mk": "Данок на возило — само за деловна употреба",
+   "sq": "Taksa e automjetit — vetëm për përdorim biznesi"
+  }
+ },
+ "quellen": [
+  "https://carselect.sk/registracna-dan (Registrierungsgebühr: kW-Stufen 33–1.000 €, ökologischer Koeffizient Euro 6d 0,40, PHEV 0,20, Elektro 33 €)",
+  "https://dovozyaut.sk/2026/10/29/poplatok-za-prihlasenie-auta-zo-zahranicia/ (gleiche Stufen, Obergrenze einschließlich, Kennzeichen 25 € je Stück)",
+  "https://www.autorro.sk/kalkulacka-reg-poplatok/ (gleiche Stufen und Koeffizienten, Regel seit 1.7.2023)",
+  "https://uctovnik24.com/sk/blog/dan-z-motorovych-vozidiel-2026/ (Kfz-Steuer nur bei unternehmerischer Nutzung)",
+  "https://rulecalc.com/sk/dan/dan-motorove-vozidla (Privatfahrzeuge nicht steuerpflichtig)",
+  "https://marosavat.com/manual-vat/slovakia (DPH-Regelsatz 23 %)",
+  "https://www.fuel-prices.eu/news/slovakia-fuel-prices-weekly-recap-2026-10-26/ (Kraftstoffpreise, EU Weekly Oil Bulletin 26.10.2026)"
+ ],
+ "offen": "Položka 65 amtlich belegt (slov-lex.sk, Fassung ab 1.11.2026, und Gesetz 109/2023; Stand 2026-11-28). Vollhybride ohne Stecker und Mildhybride mit Koeffizient 0,40 nach Wortlaut abgeleitet, keine ausdrückliche Aussage.",
+ "richtwerte": "zul, ins_base, maut, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

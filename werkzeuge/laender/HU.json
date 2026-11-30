@@ -1,0 +1,134 @@
+{
+ "code": "HU",
+ "stand": "2026-11-02",
+ "laender": {
+  "n": "Ungarn",
+  "f": "🇭🇺",
+  "eu": true,
+  "waehr": "HUF",
+  "ust": 0.27,
+  "zul": 90,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.75,
+  "Diesel": 1.93,
+  "Elektro": 0.15
+ },
+ "ins_base": {
+  "hp": 200,
+  "fk": 0.8
+ },
+ "zentrum": "Budapest",
+ "maut": 17,
+ "kennzeichen": 75,
+ "landworte": [
+  "ungarn",
+  "hungary",
+  "magyarország",
+  "magyarorszag",
+  "budapest",
+  "hongrie",
+  "ungheria",
+  "węgry"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 245,
+  "DE": 680,
+  "CH": 990,
+  "IT": 970,
+  "NL": 1390,
+  "PL": 830,
+  "RS": 380,
+  "BA": 600,
+  "ME": 830,
+  "MK": 810,
+  "XK": 750,
+  "CZ": 530
+ },
+ "steuerfunktion": "taxHU",
+ "versicherer": [
+  {
+   "n": "Allianz Hungária",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.allianz.hu",
+   "provision": false
+  },
+  {
+   "n": "Generali",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.generali.hu",
+   "provision": false
+  },
+  {
+   "n": "Groupama",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.groupama.hu",
+   "provision": false
+  },
+  {
+   "n": "UNION Biztosító",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.union.hu",
+   "provision": false
+  },
+  {
+   "n": "Netrisk.hu",
+   "art": "Vergleichsportal",
+   "url": "https://www.netrisk.hu",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Elektroauto — Registrierungssteuer, Erwerbsabgabe und Kfz-Steuer entfallen": {
+   "en": "Electric car — registration tax, acquisition duty and vehicle tax do not apply",
+   "fr": "Voiture électrique — ni taxe d’immatriculation, ni droit d’acquisition, ni taxe annuelle",
+   "it": "Auto elettrica — niente tassa di immatricolazione, imposta di acquisto e tassa annuale",
+   "nl": "Elektrische auto — geen registratiebelasting, overdrachtsbelasting of motorrijtuigenbelasting",
+   "pl": "Auto elektryczne — bez podatku rejestracyjnego, opłaty od nabycia i podatku od pojazdu",
+   "sr": "Električni automobil — bez poreza na registraciju, takse na sticanje i poreza na vozilo",
+   "mk": "Електричен автомобил — без данок на регистрација, такса за стекнување и данок на возило",
+   "sq": "Veturë elektrike — pa taksë regjistrimi, taksë blerjeje dhe taksë automjeti"
+  },
+  "Registrierungssteuer (regisztrációs adó)": {
+   "en": "Registration tax (regisztrációs adó)",
+   "fr": "Taxe d’immatriculation (regisztrációs adó)",
+   "it": "Tassa di immatricolazione (regisztrációs adó)",
+   "nl": "Registratiebelasting (regisztrációs adó)",
+   "pl": "Podatek rejestracyjny (regisztrációs adó)",
+   "sr": "Porez na registraciju (regisztrációs adó)",
+   "mk": "Данок на регистрација (regisztrációs adó)",
+   "sq": "Taksa e regjistrimit (regisztrációs adó)"
+  },
+  "Vermögenserwerbsabgabe bei der Zulassung": {
+   "en": "Acquisition duty at registration",
+   "fr": "Droit d’acquisition à l’immatriculation",
+   "it": "Imposta di acquisto all’immatricolazione",
+   "nl": "Overdrachtsbelasting bij registratie",
+   "pl": "Opłata od nabycia przy rejestracji",
+   "sr": "Taksa na sticanje pri registraciji",
+   "mk": "Такса за стекнување при регистрација",
+   "sq": "Taksa e blerjes në regjistrim"
+  },
+  "Kfz-Steuer (gépjárműadó) pro Jahr": {
+   "en": "Vehicle tax (gépjárműadó) per year",
+   "fr": "Taxe sur les véhicules (gépjárműadó) par an",
+   "it": "Tassa automobilistica (gépjárműadó) all’anno",
+   "nl": "Motorrijtuigenbelasting (gépjárműadó) per jaar",
+   "pl": "Podatek od pojazdu (gépjárműadó) rocznie",
+   "sr": "Porez na vozilo (gépjárműadó) godišnje",
+   "mk": "Данок на возило (gépjárműadó) годишно",
+   "sq": "Taksa e automjetit (gépjárműadó) në vit"
+  }
+ },
+ "quellen": [
+  "https://nav.gov.hu (Infoblatt 95, A belföldi gépjárművek adója 2026: 375 Ft/kW bis 3 Jahre)",
+  "https://regisztraciosado.hu/ (Registrierungssteuer 2026, Grundsumme 47.000 Ft, kW-Stufen)",
+  "https://regisztraciosado.hu/regisztracios-ado/ (Elektro 5E/5Z befreit seit 1.3.2025)",
+  "https://regisztraciosado.hu/atirasi-illetek/ (Vermögenserwerbsabgabe Ft/kW)",
+  "https://www.fuel-prices.eu/weekly/ (Kraftstoffpreise, EU Weekly Oil Bulletin 26.10.2026)"
+ ],
+ "offen": "Alle drei Abgaben 2026 durch die NAV-Valorisierungsseiten belegt (Stand 2026-11-28). Kfz-Steuer 375 Ft je kW nur aus NAV-Quellen. Ab 1.1.2027: Kfz-Steuer 380 Ft je kW, Registrierungssteuer-Grundbetrag 48.000 Ft, Erwerbsabgabe unverändert — zum Jahreswechsel einpflegen.",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

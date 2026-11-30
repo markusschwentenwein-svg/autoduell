@@ -1,0 +1,146 @@
+{
+ "code": "SE",
+ "stand": "2026-11-07",
+ "laender": {
+  "n": "Schweden",
+  "f": "🇸🇪",
+  "eu": true,
+  "waehr": "SEK",
+  "ust": 0.25,
+  "zul": 30,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.56,
+  "Diesel": 2.06,
+  "Elektro": 0.25
+ },
+ "ins_base": {
+  "hp": 350,
+  "fk": 0.9
+ },
+ "zentrum": "Stockholm",
+ "maut": 0,
+ "kennzeichen": 40,
+ "landworte": [
+  "schweden",
+  "sweden",
+  "sverige",
+  "suède",
+  "suede",
+  "svezia",
+  "zweden",
+  "szwecja",
+  "švedska",
+  "шведска",
+  "suedi",
+  "stockholm",
+  "göteborg",
+  "goteborg",
+  "malmö",
+  "malmo"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 1750,
+  "DE": 1650,
+  "CH": 1900,
+  "IT": 2150,
+  "NL": 1430,
+  "PL": 1650,
+  "RS": 2400,
+  "BA": 2500,
+  "ME": 2800,
+  "MK": 2800,
+  "XK": 2750,
+  "CZ": 1420,
+  "HU": 2000,
+  "SK": 1800,
+  "SI": 2000,
+  "HR": 2100,
+  "FR": 1850,
+  "BE": 1600,
+  "LU": 1700,
+  "ES": 3100,
+  "PT": 3700
+ },
+ "steuerfunktion": "taxSE",
+ "versicherer": [
+  {
+   "n": "Länsförsäkringar",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.lansforsakringar.se",
+   "provision": false
+  },
+  {
+   "n": "If Skadeförsäkring",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.if.se",
+   "provision": false
+  },
+  {
+   "n": "Folksam",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.folksam.se",
+   "provision": false
+  },
+  {
+   "n": "Trygg-Hansa",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.trygghansa.se",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Keine Zulassungssteuer in Schweden": {
+   "en": "No registration tax in Sweden",
+   "fr": "Pas de taxe d’immatriculation en Suède",
+   "it": "Nessuna tassa di immatricolazione in Svezia",
+   "nl": "Geen registratiebelasting in Zweden",
+   "pl": "Brak podatku rejestracyjnego w Szwecji",
+   "sr": "Nema poreza na registraciju u Švedskoj",
+   "mk": "Нема данок на регистрација во Шведска",
+   "sq": "Nuk ka taksë regjistrimi në Suedi"
+  },
+  "Fahrzeugsteuer (fordonsskatt) pro Jahr, nur Grundbetrag": {
+   "en": "Vehicle tax (fordonsskatt) per year, basic amount only",
+   "fr": "Taxe sur les véhicules (fordonsskatt) par an, montant de base uniquement",
+   "it": "Tassa automobilistica (fordonsskatt) all’anno, solo importo base",
+   "nl": "Motorrijtuigenbelasting (fordonsskatt) per jaar, alleen basisbedrag",
+   "pl": "Podatek od pojazdu (fordonsskatt) rocznie, tylko kwota podstawowa",
+   "sr": "Porez na vozilo (fordonsskatt) godišnje, samo osnovni iznos",
+   "mk": "Данок на возило (fordonsskatt) годишно, само основен износ",
+   "sq": "Taksa e automjetit (fordonsskatt) në vit, vetëm shuma bazë"
+  },
+  "Fahrzeugsteuer (fordonsskatt) mit Malus pro Jahr, erste drei Jahre": {
+   "en": "Vehicle tax (fordonsskatt) with malus per year, first three years",
+   "fr": "Taxe sur les véhicules (fordonsskatt) avec malus par an, trois premières années",
+   "it": "Tassa automobilistica (fordonsskatt) con malus all’anno, primi tre anni",
+   "nl": "Motorrijtuigenbelasting (fordonsskatt) met malus per jaar, eerste drie jaar",
+   "pl": "Podatek od pojazdu (fordonsskatt) z malusem rocznie, pierwsze trzy lata",
+   "sr": "Porez na vozilo (fordonsskatt) sa malusom godišnje, prve tri godine",
+   "mk": "Данок на возило (fordonsskatt) со малус годишно, први три години",
+   "sq": "Taksa e automjetit (fordonsskatt) me malus në vit, tre vitet e para"
+  },
+  "Fahrzeugsteuer ab dem vierten Jahr pro Jahr": {
+   "en": "Vehicle tax from the fourth year, per year",
+   "fr": "Taxe sur les véhicules à partir de la quatrième année, par an",
+   "it": "Tassa automobilistica dal quarto anno, all’anno",
+   "nl": "Motorrijtuigenbelasting vanaf het vierde jaar, per jaar",
+   "pl": "Podatek od pojazdu od czwartego roku, rocznie",
+   "sr": "Porez na vozilo od četvrte godine, godišnje",
+   "mk": "Данок на возило од четвртата година, годишно",
+   "sq": "Taksa e automjetit nga viti i katërt, në vit"
+  }
+ },
+ "quellen": [
+  "https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/_sfs-2006-227/ (Vägtrafikskattelag 2006:227 i.d.F. SFS 2025:1369, 2 kap. 7–10 §§: Grundbetrag 360 kr, 22 kr/g über 111 g, Malus 107/132 kr über 75/125 g, Diesel 13,52 × CO2 + 250 kr; 1 kap. 6 b § gewichteter CO2-Wert)",
+  "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/malus/ (Transportstyrelsen, Stand 25.2.2026: Malus 107/132 SEK, drei Jahre, Diesel-Zuschläge, Hybride nach Kraftstoff)",
+  "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/skatter-och-avgifter/malus/ (Transportstyrelsen, Stand 29.10.2026: gleiche Sätze)",
+  "https://minbilkoll.se/skatt/ (Sätze geprüft 26.8.2026: 360 kr, 22 kr über 111 g, Elektro nur Grundbetrag)",
+  "https://driva-eget.se/artiklar/vilken-momssats-galler-2026-25-12-eller-6-procent (Moms 25 % im Jahr 2026)",
+  "https://www.fuel-prices.eu/Sweden/ (EU Weekly Oil Bulletin 2.11.2026: Euro-Super 95 1,555 €/l, Diesel 2,061 €/l)"
+ ],
+ "offen": "Jährlicher Betrag mit Malus (erste drei Jahre) gerechnet, ab Jahr 4 nur als Hinweiszeile. Keine Rundungsregeln modelliert. Plug-in-Hybride: gewichteter WLTP-Wert laut 1 kap. 6 b § — die Seite kennt nur einen CO2-Wert. Elektro 360 kr nur aus Formel und Sekundärquelle (minbilkoll). Registrierungs-/Kennzeichengebühr (zul, kennzeichen) nicht belegt.",
+ "richtwerte": "zul, ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

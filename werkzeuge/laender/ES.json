@@ -1,0 +1,152 @@
+{
+ "code": "ES",
+ "stand": "2026-11-06",
+ "laender": {
+  "n": "Spanien",
+  "f": "🇪🇸",
+  "eu": true,
+  "waehr": "EUR",
+  "ust": 0.21,
+  "zul": 100,
+  "stufe": "voll"
+ },
+ "energy": {
+  "Benzin": 1.73,
+  "Diesel": 1.9,
+  "Elektro": 0.2
+ },
+ "ins_base": {
+  "hp": 330,
+  "fk": 0.9
+ },
+ "zentrum": "Madrid",
+ "maut": 10,
+ "kennzeichen": 50,
+ "landworte": [
+  "spanien",
+  "spain",
+  "españa",
+  "espana",
+  "madrid",
+  "espagne",
+  "spagna",
+  "hiszpania",
+  "španija",
+  "шпанија",
+  "spanja"
+ ],
+ "landsprache": "en",
+ "entfernung": {
+  "AT": 2420,
+  "DE": 2050,
+  "CH": 1600,
+  "IT": 1580,
+  "NL": 1770,
+  "PL": 3050,
+  "RS": 2780,
+  "BA": 2620,
+  "ME": 2850,
+  "MK": 3200,
+  "XK": 3080,
+  "CZ": 2330,
+  "HU": 2650,
+  "SK": 2470,
+  "SI": 2130,
+  "HR": 2270,
+  "FR": 1270,
+  "BE": 1580,
+  "LU": 1610
+ },
+ "steuerfunktion": "taxES",
+ "versicherer": [
+  {
+   "n": "MAPFRE",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.mapfre.es",
+   "provision": false
+  },
+  {
+   "n": "Mutua Madrileña",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.mutua.es",
+   "provision": false
+  },
+  {
+   "n": "Línea Directa",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.lineadirecta.com",
+   "provision": false
+  },
+  {
+   "n": "AXA España",
+   "art": "Kfz-Versicherung",
+   "url": "https://www.axa.es",
+   "provision": false
+  },
+  {
+   "n": "Rastreator",
+   "art": "Vergleichsportal",
+   "url": "https://www.rastreator.com",
+   "provision": false
+  }
+ ],
+ "uebersetzungen": {
+  "Zulassungssteuer (impuesto de matriculación)": {
+   "en": "Registration tax (impuesto de matriculación)",
+   "fr": "Taxe d’immatriculation (impuesto de matriculación)",
+   "it": "Tassa di immatricolazione (impuesto de matriculación)",
+   "nl": "Registratiebelasting (impuesto de matriculación)",
+   "pl": "Podatek rejestracyjny (impuesto de matriculación)",
+   "sr": "Porez na registraciju (impuesto de matriculación)",
+   "mk": "Данок на регистрација (impuesto de matriculación)",
+   "sq": "Taksa e regjistrimit (impuesto de matriculación)"
+  },
+  "Kfz-Steuer (IVTM), Tarif Madrid, pro Jahr": {
+   "en": "Vehicle tax (IVTM), Madrid rate, per year",
+   "fr": "Taxe sur les véhicules (IVTM), tarif de Madrid, par an",
+   "it": "Tassa automobilistica (IVTM), tariffa di Madrid, all’anno",
+   "nl": "Motorrijtuigenbelasting (IVTM), tarief Madrid, per jaar",
+   "pl": "Podatek od pojazdu (IVTM), stawka Madrytu, rocznie",
+   "sr": "Porez na vozilo (IVTM), tarifa Madrida, godišnje",
+   "mk": "Данок на возило (IVTM), тарифа на Мадрид, годишно",
+   "sq": "Taksa e automjetit (IVTM), tarifa e Madridit, në vit"
+  },
+  "Kfz-Steuer (IVTM), Madrid, ermäßigt für Etikett CERO, pro Jahr": {
+   "en": "Vehicle tax (IVTM), Madrid, reduced for CERO label, per year",
+   "fr": "Taxe sur les véhicules (IVTM), Madrid, réduite pour le label CERO, par an",
+   "it": "Tassa automobilistica (IVTM), Madrid, ridotta per etichetta CERO, all’anno",
+   "nl": "Motorrijtuigenbelasting (IVTM), Madrid, verlaagd voor label CERO, per jaar",
+   "pl": "Podatek od pojazdu (IVTM), Madryt, obniżony dla etykiety CERO, rocznie",
+   "sr": "Porez na vozilo (IVTM), Madrid, umanjen za oznaku CERO, godišnje",
+   "mk": "Данок на возило (IVTM), Мадрид, намален за ознака CERO, годишно",
+   "sq": "Taksa e automjetit (IVTM), Madrid, e ulur për etiketën CERO, në vit"
+  },
+  "Kfz-Steuer (IVTM), Madrid, ermäßigt für Etikett ECO (befristet), pro Jahr": {
+   "en": "Vehicle tax (IVTM), Madrid, reduced for ECO label (limited period), per year",
+   "fr": "Taxe sur les véhicules (IVTM), Madrid, réduite pour le label ECO (durée limitée), par an",
+   "it": "Tassa automobilistica (IVTM), Madrid, ridotta per etichetta ECO (a tempo), all’anno",
+   "nl": "Motorrijtuigenbelasting (IVTM), Madrid, verlaagd voor label ECO (tijdelijk), per jaar",
+   "pl": "Podatek od pojazdu (IVTM), Madryt, obniżony dla etykiety ECO (czasowo), rocznie",
+   "sr": "Porez na vozilo (IVTM), Madrid, umanjen za oznaku ECO (privremeno), godišnje",
+   "mk": "Данок на возило (IVTM), Мадрид, намален за ознака ECO (привремено), годишно",
+   "sq": "Taksa e automjetit (IVTM), Madrid, e ulur për etiketën ECO (e përkohshme), në vit"
+  }
+ },
+ "quellen": [
+  "https://sede.agenciatributaria.gob.es/Sede/vehiculos-embarcaciones/primera-matriculacion-medios-transporte/son-tipos-impuesto-aplicar-caso/tipos-impositivos.html (AEAT, Stand 3.3.2026: IEDMT Península 0 / 4,75 / 9,75 / 14,75 %, Sätze der Comunidades Autónomas; Madrid ohne eigenen Satz)",
+  "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/impuesto-matriculacion/modelo-576-impue_____eterminados-medios-transporte-autoliquidacion_/instrucciones.html (AEAT Modelo 576, Stand 4.11.2026: Stufengrenzen 120/160/200 g/km, Elektro Epígrafe 1, Bemessung = IVA-Bemessungsgrundlage)",
+  "https://www.race.es/impuesto-matriculacion-coche (RACE 13.1.2026: gleiche Sätze, Preis ohne IVA; DGT-Gebühr 99,77 €)",
+  "https://www.supercontable.com/informacion/IVA_Impuesto_valor_a%C3%B1adido/Art.78_Ley_37-1992-_Impuesto_sobre_el_Valor_A%C3%B1adido-_IVA.html (LIVA art. 78.Dos.4º: IEDMT nicht in der IVA-Bemessungsgrundlage)",
+  "https://www.supercontable.com/informacion/IAE/Articulo_95_Real_Decreto_Ley_2-2004-_de_5_de_.html (TRLRHL art. 95: IVTM nach Steuer-PS, Koeffizient bis 2, Ermäßigung bis 75 %)",
+  "https://guiafiscal.es/patrimonio/ivtm/madrid/ (IVTM Madrid 2026: 20 / 59 / 129 / 179 / 224 €)",
+  "https://impuestocirculacion.es/impuesto-de-circulacion-en-madrid-ivtm-2026/ (IVTM Madrid 2026: gleiche Beträge, 75 % für CERO und ECO)",
+  "https://transparencia.madrid.es/UnidadWeb/UGNormativas/Normativa/HUELLANORMATIVA/Fiscales/2026/IVTM/Ficheros/TextoInicialPropuestaNormativa20251016.pdf (Ordenanza IVTM 2026, Entwurf: CERO 75 % unbefristet, ECO 75 % sechs Jahre)",
+  "https://www.km77.com/revista/engendro-mecanico/metodo-calculo-potencia-fiscal-electricos/?amp=1 (Steuer-PS: Verbrenner 0,08 × (0,785·D²·R)^0,6 × N, Elektro Pe / 5,152)",
+  "https://noticias.coches.com/consejos/caballos-fiscales-potencia-fiscal/399121 (Steuer-PS, gleiche Formeln)",
+  "https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/IVA/IVA_reperc/Tipos_IVA_2026_26_02_2026.pdf (IVA 21 %)",
+  "https://sede.dgt.gob.es/es/vehiculos/matriculaciones-de-vehiculos/matriculacion-ordinaria/ (DGT Tasa 1.1 Zulassung 99,77 €)",
+  "https://www.fuel-prices.eu/Spain(ES)/ (EU Weekly Oil Bulletin 2.11.2026: Euro-Super 95 1,730 €/l, Diesel 1,898 €/l)"
+ ],
+ "offen": "IVTM-Tarif Madrid 2026 nur aus Sekundärquellen (amtlich zuletzt BOCM 2013 mit 22/66/143/179/224 €); Zylinderzahl für die Steuer-PS aus dem Hubraum geschätzt; Steuer-PS für Hybride nach Verbrennerformel angenommen, Elektro mit Nennleistung statt Dauerleistung; Gesetzestext auf boe.es nicht gelesen; höhere IEDMT-Sätze einzelner Comunidades (Katalonien, Valencia u. a., nur ab 200 g/km) nicht modelliert; Andalucía widersprüchlich.",
+ "richtwerte": "ins_base, maut, kennzeichen, Elektro-Strompreis und Entfernungen sind Schätzwerte."
+}

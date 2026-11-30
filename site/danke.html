@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Einwilligung + Google-Tag (lädt GTM-TCDHCB59 nur nach Marketing-Zustimmung) -->
+<script src="/einwilligung.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Vielen Dank für deine Bestellung — AUTODUELL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#EEF0F3;--ink:#10141A;--steel:#5A6472;--line:#D6DAE0;--accent:#FF4D00;--good:#0E8A4A;
+    --display:'Archivo',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;max-width:560px;width:100%;overflow:hidden}
+  .top{background:var(--ink);color:#fff;padding:26px 28px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:19px;letter-spacing:-.5px}
+  .logo .plate{background:#fff;color:var(--ink);border-radius:6px;padding:3px 9px}
+  .logo em{font-style:normal;color:#FF9A6B}
+  .body{padding:30px 28px 32px}
+  .check{width:52px;height:52px;border-radius:50%;background:#E4F5EC;color:var(--good);
+    display:flex;align-items:center;justify-content:center;font-size:27px;margin-bottom:16px}
+  h1{font-family:var(--display);font-weight:900;font-size:26px;letter-spacing:-.8px;line-height:1.15;margin-bottom:10px}
+  p{color:#2A3138;margin-bottom:14px}
+  .steps{list-style:none;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:20px 0;background:#FAFBFC}
+  .steps li{display:flex;gap:12px;padding:8px 0;font-size:14px;color:#2A3138}
+  .steps li+li{border-top:1px dotted var(--line)}
+  .steps .n{flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;
+    font:700 12px var(--body);display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .ref{font:500 12px var(--body);color:var(--steel);background:var(--bg);border-radius:8px;padding:10px 12px;
+    margin-bottom:20px;word-break:break-all}
+  .ref strong{color:var(--ink);display:block;margin-bottom:2px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;border-radius:10px;padding:13px 22px;font:700 14px var(--body)}
+  .btn.prim{background:var(--accent);color:#fff}
+  .btn.prim:hover{background:#E64500}
+  .btn.sec{border:1px solid var(--line);color:var(--ink)}
+  .btn.sec:hover{border-color:var(--ink)}
+  .socialdanke{display:flex;align-items:center;gap:10px;margin:0 0 18px;font:600 12.5px var(--body);color:var(--steel)}
+  .socialdanke a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;
+    border:1px solid var(--line);color:var(--steel);text-decoration:none;transition:all .18s ease}
+  .socialdanke a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#0E1116;--ink:#E9ECF1;--steel:#95A0AE;--line:#2A313B}
+    body{background:var(--bg)}
+    .card{background:#171B22}
+    .steps{background:#12161C}
+    .ref{background:#12161C}
+    p{color:#C7CED8}
+    .btn.sec{color:var(--ink)}
+  }
+  .foot{border-top:1px solid var(--line);padding:16px 28px 20px;font:500 12px var(--body);color:var(--steel)}
+  .foot a{color:var(--steel)}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <div class="logo"><span class="plate">AV·2026</span> AUTO<em>DUELL</em></div>
+    </div>
+    <div class="body">
+      <div class="check">✓</div>
+      <h1 id="h">Vielen Dank für deine Bestellung!</h1>
+      <p id="lead">Deine Zahlung wurde erfolgreich abgeschlossen. Die Rechnung erhältst du in den nächsten Minuten per E-Mail an die bei der Zahlung angegebene Adresse.</p>
+
+      <div class="ref" id="ref" style="display:none">
+        <strong id="refLbl">Deine Referenznummer</strong>
+        <span id="refNr"></span>
+      </div>
+
+      <ul class="steps">
+        <li><span class="n">1</span><span id="s1">Du erhältst eine Bestätigungsmail mit Rechnung und Zugangsdaten.</span></li>
+        <li><span class="n">2</span><span id="s2">Wir prüfen dein Inserat und schalten es innerhalb von 24 Stunden frei.</span></li>
+        <li><span class="n">3</span><span id="s3">Ab dem Business-Paket erhältst du zusätzlich die Direktnummer für den Telefon-Support.</span></li>
+      </ul>
+
+      <p style="font-size:13.5px;color:var(--steel)"><span id="qtext">Etwas unklar oder ein Fehler passiert? Schreib einfach an </span><a href="mailto:markus.schwentenwein@autoduell.com" style="color:var(--accent)">markus.schwentenwein@autoduell.com</a> — wir melden uns rasch zurück.</p>
+
+      <div class="socialdanke">
+        <a href="https://www.instagram.com/autoduell_com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="19" height="19"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></a>
+        <a href="https://www.tiktok.com/@autoduell.com" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" width="19" height="19"><path d="M13.2 2.6h2.6c.2 1.6 1.1 3 2.4 3.8.7.4 1.5.7 2.3.8v2.7c-1.8-.05-3.5-.65-4.9-1.7v6.4c0 3.3-2.7 6-6 6s-6-2.7-6-6 2.7-6 6-6c.3 0 .6 0 .9.07v2.8a3.2 3.2 0 1 0 2.3 3.1V2.6z" fill="currentColor"/></svg></a>
+        <span id="folgeText">Folge uns für Steuer-Duelle und Neuzugänge</span>
+      </div>
+      <div class="btns">
+        <a class="btn prim" id="b1" href="/">Zurück zur Startseite</a>
+        <a class="btn sec" id="b2" href="/#inserieren">Weiteres Fahrzeug eintragen</a>
+      </div>
+    </div>
+    <div class="foot">
+      OneStoreForYou e.U. · Inhaber Markus Schwentenwein · Mühlweg 12, 7222 Rohrbach bei Mattersburg ·
+      UID ATU82560667 · <a href="/#anmelden">Impressum &amp; AGB</a>
+    </div>
+  </div>
+
+<script>
+  /* Sprache: ?lang=en|fr|it — oder automatisch aus der Browsersprache */
+  const T = {
+    de:{h:'Vielen Dank für deine Bestellung!',
+        p:'Deine Zahlung wurde erfolgreich abgeschlossen. Die Rechnung erhältst du in den nächsten Minuten per E-Mail an die bei der Zahlung angegebene Adresse.',
+        r:'Deine Referenznummer',
+        s1:'Du erhältst eine Bestätigungsmail mit Rechnung und Zugangsdaten.',
+        s2:'Wir prüfen dein Inserat und schalten es innerhalb von 24 Stunden frei.',
+        s3:'Ab dem Business-Paket erhältst du zusätzlich die Direktnummer für den Telefon-Support.',
+        q:'Etwas unklar oder ein Fehler passiert? Schreib einfach an',
+        b1:'Zurück zur Startseite', b2:'Weiteres Fahrzeug eintragen', f:'Folge uns für Steuer-Duelle und Neuzugänge',
+        ti:'Vielen Dank für deine Bestellung — AUTODUELL'},
+    en:{h:'Thank you for your order!',
+        p:'Your payment was completed successfully. You will receive the invoice by email within the next few minutes, sent to the address you provided during payment.',
+        r:'Your reference number',
+        s1:'You will receive a confirmation email with the invoice and your access details.',
+        s2:'We review your listing and publish it within 24 hours.',
+        s3:'From the Business package onwards you also receive the direct number for phone support.',
+        q:'Anything unclear or something went wrong? Just write to',
+        b1:'Back to the homepage', b2:'Add another vehicle', f:'Follow us for tax duels and new listings',
+        ti:'Thank you for your order — AUTODUELL'},
+    fr:{h:'Merci pour votre commande !',
+        p:'Votre paiement a été effectué avec succès. Vous recevrez la facture par e-mail dans les prochaines minutes, à l’adresse indiquée lors du paiement.',
+        r:'Votre numéro de référence',
+        s1:'Vous recevrez un e-mail de confirmation avec la facture et vos accès.',
+        s2:'Nous vérifions votre annonce et la publions dans les 24 heures.',
+        s3:'À partir du forfait Business, vous recevez également le numéro direct de l’assistance téléphonique.',
+        q:'Une question ou un problème ? Écrivez simplement à',
+        b1:'Retour à l’accueil', b2:'Ajouter un autre véhicule', f:'Suivez-nous pour les duels fiscaux et les nouveautés',
+        ti:'Merci pour votre commande — AUTODUELL'},
+    it:{h:'Grazie per il tuo ordine!',
+        p:'Il pagamento è stato completato con successo. Riceverai la fattura per e-mail nei prossimi minuti, all’indirizzo indicato durante il pagamento.',
+        r:'Il tuo numero di riferimento',
+        s1:'Riceverai un’e-mail di conferma con la fattura e i dati di accesso.',
+        s2:'Verifichiamo il tuo annuncio e lo pubblichiamo entro 24 ore.',
+        s3:'Dal pacchetto Business in poi ricevi anche il numero diretto per l’assistenza telefonica.',
+        q:'Qualcosa non è chiaro o si è verificato un errore? Scrivi semplicemente a',
+        b1:'Torna alla pagina iniziale', b2:'Aggiungi un altro veicolo', f:'Seguici per i duelli fiscali e le novità',
+        ti:'Grazie per il tuo ordine — AUTODUELL'},
+  };
+  const q = new URLSearchParams(location.search);
+  const l = ['de','en','fr','it'].includes(q.get('lang')) ? q.get('lang')
+          : (['en','fr','it'].find(x => (navigator.language||'de').toLowerCase().startsWith(x)) || 'de');
+  const t = T[l];
+  document.documentElement.lang = l;
+  document.title = t.ti;
+  document.getElementById('h').textContent = t.h;
+  document.getElementById('lead').textContent = t.p;
+  document.getElementById('refLbl').textContent = t.r;
+  document.getElementById('s1').textContent = t.s1;
+  document.getElementById('s2').textContent = t.s2;
+  document.getElementById('s3').textContent = t.s3;
+  document.getElementById('qtext').textContent = t.q + ' ';
+  document.getElementById('b1').textContent = t.b1;
+  document.getElementById('b2').textContent = t.b2;
+  document.getElementById('folgeText').textContent = t.f;
+
+  // Stripe hängt die Session-ID an die Rückkehr-URL an — als Referenz für Rückfragen
+  const sid = q.get('session_id');
+  if(sid){
+    document.getElementById('refNr').textContent = sid;
+    document.getElementById('ref').style.display = 'block';
+  }
+  /* Gebuchtes Paket zurückgeben — damit wird das Inserats-Formular freigeschaltet */
+  const pk = q.get('paket');
+  document.getElementById('b2').href = pk
+    ? `/?freigeschaltet=1&paket=${encodeURIComponent(pk)}&lang=${l}#inserieren`
+    : '/#preise';
+</script>
+</body>
+</html>
