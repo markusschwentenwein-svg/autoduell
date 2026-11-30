@@ -53,8 +53,8 @@ exports.handler = async (event) => {
       cancel_url: `${origin}/?abbruch=1#preise`,
 
       // Österreichische Rechnungsanforderungen
-      // Stripe Tax ist im Konto noch nicht eingerichtet (Firmensitz + Registrierung AT fehlen).
-      // Danach wieder einschalten: automatic_tax: { enabled: true },
+      // Stripe Tax: Firmensitz und Registrierung AT seit 30.11.2026 aktiv
+      automatic_tax: { enabled: true },
       billing_address_collection: 'required',
       tax_id_collection: { enabled: true },     // UID-Eingabe für Firmenkunden
 
