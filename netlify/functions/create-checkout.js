@@ -68,6 +68,10 @@ exports.handler = async (event) => {
     };
   } catch (err) {
     console.error('Stripe-Fehler:', err.message);
-    return { statusCode: 500, body: JSON.stringify({ error: 'Zahlung konnte nicht gestartet werden' }) };
+    // Fehlerart und -code (ohne Schlüssel oder Kundendaten) für die Fehlersuche mitgeben
+    return { statusCode: 500, body: JSON.stringify({
+      error: 'Zahlung konnte nicht gestartet werden',
+      art: err.type || null, code: err.code || null,
+    }) };
   }
 };
