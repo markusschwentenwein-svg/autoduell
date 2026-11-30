@@ -94,6 +94,7 @@ exports.handler = async (event) => {
         const summe   = (betrag/100).toLocaleString('de-AT',{minimumFractionDigits:2}) + ' ' + (s.currency||'eur').toUpperCase();
         const link    = `${SITE}/?freigeschaltet=1&paket=${paket.id}#inserieren`;
         const abo     = s.mode === 'subscription';
+        const test    = s.payment_status === 'no_payment_required';   // 30 Tage gratis
 
         // SEPA-Lastschrift u. Ä.: Kauf abgeschlossen, Geld aber noch nicht da.
         // Freischaltung erst mit checkout.session.async_payment_succeeded.
@@ -115,9 +116,9 @@ exports.handler = async (event) => {
         }
 
         // Bestätigung an den Kunden
-        await sende(mail, 'Zahlung bestätigt — dein Paket ist freigeschaltet', rahmen(
+        await sende(mail, test ? 'Ihr Gratis-Testmonat bei Autoduell hat begonnen' : 'Zahlung bestätigt — dein Paket ist freigeschaltet', rahmen(
           'Vielen Dank für deine Buchung!',
-          `<p>${name ? 'Hallo ' + esc(name) + ',' : 'Hallo,'} deine Zahlung ist eingegangen.</p>
+          `<p>${name ? 'Hallo ' + esc(name) + ',' : 'Hallo,'} ${test ? 'Ihr Testmonat läuft ab sofort 30 Tage – bis dahin wird nichts abgebucht.' : 'deine Zahlung ist eingegangen.'}</p>
            <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:14px 0">
              <tr><td style="padding:6px 0;color:#5A6472;width:38%">Paket</td><td style="padding:6px 0;font-weight:600">${esc(paket.name)}</td></tr>
              <tr><td style="padding:6px 0;color:#5A6472">Betrag</td><td style="padding:6px 0;font-weight:600">${esc(summe)}${abo ? ' pro Monat' : ' einmalig'}</td></tr>
