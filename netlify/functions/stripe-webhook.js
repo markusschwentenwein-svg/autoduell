@@ -79,7 +79,9 @@ exports.handler = async (event) => {
   try {
     switch (ereignis.type) {
 
-      case 'checkout.session.completed': {
+      case 'checkout.session.completed':
+      case 'checkout.session.async_payment_succeeded':
+      case 'checkout.session.async_payment_failed': {
         const s = ereignis.data.object;
         const mail    = s.customer_details?.email || s.customer_email;
         const name    = s.customer_details?.name || '';
@@ -87,6 +89,25 @@ exports.handler = async (event) => {
         const paket   = NACH_LINK[s.payment_link] || (s.metadata?.paket ? { id:s.metadata.paket, name: NAMEN[s.metadata.paket] || s.metadata.paketname || 'Paket' } : { id:'', name:'Paket' });
         const summe   = (betrag/100).toLocaleString('de-AT',{minimumFractionDigits:2}) + ' ' + (s.currency||'eur').toUpperCase();
         const link    = `${SITE}/?freigeschaltet=1&paket=${paket.id}#inserieren`;
+        const abo     = s.mode === 'subscription';
+
+        // SEPA-Lastschrift u. Ä.: Kauf abgeschlossen, Geld aber noch nicht da.
+        // Freischaltung erst mit checkout.session.async_payment_succeeded.
+        if(ereignis.type === 'checkout.session.completed' && s.payment_status !== 'paid'){
+          await sende(TO, `Buchung, Zahlung ausstehend: ${paket.name} — ${summe}`, rahmen(
+            'Neue Buchung – Zahlung noch ausstehend',
+            `<p>Der Kunde hat eine verzögerte Zahlungsart gewählt (z. B. SEPA-Lastschrift).
+                Die Bestätigung an den Kunden geht automatisch raus, sobald Stripe den Zahlungseingang meldet.</p>
+             <p>Paket: <strong>${esc(paket.name)}</strong><br>Kunde: ${esc(name)} ${esc(mail||'')}<br>Session: ${esc(s.id)}</p>`));
+          break;
+        }
+        if(ereignis.type === 'checkout.session.async_payment_failed'){
+          await sende(TO, `Zahlung fehlgeschlagen: ${paket.name} — ${summe}`, rahmen(
+            'Zahlung fehlgeschlagen',
+            `<p>Die verzögerte Zahlung (z. B. SEPA-Lastschrift) ist fehlgeschlagen. Paket nicht freischalten.</p>
+             <p>Paket: <strong>${esc(paket.name)}</strong><br>Kunde: ${esc(name)} ${esc(mail||'')}<br>Session: ${esc(s.id)}</p>`));
+          break;
+        }
 
         // Bestätigung an den Kunden
         await sende(mail, 'Zahlung bestätigt — dein Paket ist freigeschaltet', rahmen(
@@ -94,16 +115,16 @@ exports.handler = async (event) => {
           `<p>${name ? 'Hallo ' + esc(name) + ',' : 'Hallo,'} deine Zahlung ist eingegangen.</p>
            <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:14px 0">
              <tr><td style="padding:6px 0;color:#5A6472;width:38%">Paket</td><td style="padding:6px 0;font-weight:600">${esc(paket.name)}</td></tr>
-             <tr><td style="padding:6px 0;color:#5A6472">Betrag</td><td style="padding:6px 0;font-weight:600">${esc(summe)} pro Monat</td></tr>
+             <tr><td style="padding:6px 0;color:#5A6472">Betrag</td><td style="padding:6px 0;font-weight:600">${esc(summe)}${abo ? ' pro Monat' : ' einmalig'}</td></tr>
              <tr><td style="padding:6px 0;color:#5A6472">Referenz</td><td style="padding:6px 0;font-weight:600">${esc(s.id)}</td></tr>
            </table>
            <p><strong>So geht es weiter:</strong> Über den Knopf unten öffnet sich das Inserats-Formular.
               Trage dein Fahrzeug ein — wir prüfen es und schalten es innerhalb von 24 Stunden frei.</p>
            <p style="margin:22px 0"><a href="${link}" style="background:#FF4D00;color:#fff;text-decoration:none;
               border-radius:10px;padding:14px 26px;font-weight:700;display:inline-block">Fahrzeug jetzt eintragen</a></p>
-           <p style="font-size:13px;color:#5A6472">Die Rechnung erhältst du separat von Stripe.
+           <p style="font-size:13px;color:#5A6472">Die Rechnung erhältst du separat von Stripe.${abo ? `
               Dein Abo läuft monatlich und ist jederzeit zum Monatsende kündbar —
-              formlos per Antwort auf diese E-Mail oder über das Kundenportal.</p>`
+              formlos per Antwort auf diese E-Mail oder über das Kundenportal.` : ''}</p>`
         ));
 
         // Meldung an den Betreiber
