@@ -45,6 +45,17 @@
     font:800 17px var(--display);letter-spacing:-.2px;color:#fff;background:var(--accent)}
   .anmeldung input[type=submit]:hover{filter:brightness(.93)}
   .hinweis{margin:12px 0 0;text-align:center;font-size:13px;color:var(--steel)}
+  .konditionen{background:var(--soft);border:1px solid var(--line);border-radius:12px;
+    padding:16px 18px;margin:0 0 22px;font-size:14.5px}
+  .konditionen strong{display:block;font:700 15px var(--display);margin-bottom:6px}
+  .konditionen ul{margin:0;padding-left:20px}
+  .konditionen li{margin:4px 0}
+  .schritte{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 8px}
+  .schritt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .schritt .nr{display:inline-block;background:var(--accent);color:#fff;border-radius:50%;
+    width:26px;height:26px;line-height:26px;text-align:center;font:800 14px var(--display);margin-bottom:8px}
+  .schritt strong{display:block;font:700 15px var(--display);margin-bottom:4px}
+  .schritt p{font-size:14px;color:var(--steel);margin:0}
   @media (max-width:560px){ .reihe{flex-direction:column;gap:0} .anmeldung{padding:22px 18px} }
 </style>
 </head>
@@ -70,6 +81,17 @@
       <li>Käufer sehen sofort NoVA, Kfz-Steuer und Importkosten im Vergleich</li>
       <li>Mehrsprachiges Portal – Ihre Fahrzeuge erreichen Käufer in ganz Europa</li>
     </ul>
+
+    <div class="konditionen">
+      <strong>Was nach dem Gratis-Monat gilt – offen und ohne Kleingedrucktes</strong>
+      <ul>
+        <li>Der Testmonat ist kostenlos und unverbindlich. Für die Anmeldung ist keine Kreditkarte nötig.</li>
+        <li>Danach wählen Sie ein Monatspaket nach Fahrzeugzahl: <strong>Start</strong> bis 10 Fahrzeuge 19,90 €, <strong>Business</strong> bis 30 Fahrzeuge 39,90 €, <strong>Pro</strong> unbegrenzt 79,90 € pro Monat.</li>
+        <li>Das sind Einführungspreise bis 31.12.2026, mit Preisgarantie über zwölf Monate ab Buchung.</li>
+        <li>Alle Pakete sind jederzeit zum Monatsende kündbar – ohne Mindestlaufzeit und ohne Begründung. Kündigung und Rechnungen laufen über Ihr Kundenportal.</li>
+        <li>Angegeben sind Bruttopreise inklusive 20 % österreichischer Umsatzsteuer. Unternehmen aus anderen EU-Ländern mit gültiger UID zahlen den Nettopreis (Reverse Charge).</li>
+      </ul>
+    </div>
 
     <div id="form-363575-wrapper">
       <form id="ktv2-form-363575" accept-charset="UTF-8" method="post" action="https://app.klicktipp.com/api/subscriber/signin.html">
@@ -111,7 +133,7 @@
         <div class="ktv2-form-dsgvocheckbox">
           <input type="checkbox" id="DSGVOCheckbox" name="fields[DSGVOCheckbox]" class="ktv2-dsgvo-checkbox" required />
           <label for="DSGVOCheckbox" class="einwilligung">
-            Ich möchte den Gratis-Testmonat nutzen und willige ein, dazu sowie zu Neuigkeiten und Angeboten von autoduell.com für Händler E-Mails zu erhalten. Die Einwilligung kann ich jederzeit über den Abmeldelink in jeder E-Mail widerrufen.
+            Ich möchte den Gratis-Testmonat nutzen und willige ein, dazu E-Mails von autoduell.com zu erhalten. Die Einwilligung kann ich jederzeit über den Abmeldelink in jeder E-Mail widerrufen.
             <small>Details in unserer <a href="/#datenschutz">Datenschutzerklärung</a>. Anmeldung und Versand laufen über unseren Dienstleister KlickTipp.</small>
           </label>
         </div>
@@ -119,10 +141,24 @@
         <div>
           <input type="submit" id="FormSubmit" name="FormSubmit" value="Jetzt 1 Monat gratis testen" />
         </div>
-        <p class="hinweis">Sie erhalten gleich eine E-Mail – bitte bestätigen Sie darin Ihre Anmeldung.</p>
+        <p class="hinweis">Unverbindlich und ohne Kreditkarte. Sie erhalten gleich eine E-Mail – bitte bestätigen Sie darin Ihre Anmeldung.</p>
       </form>
     </div>
   </section>
+
+  <h2>So einfach geht es</h2>
+  <div class="schritte">
+    <div class="schritt"><span class="nr">1</span><strong>Anmelden und bestätigen</strong><p>Formular ausfüllen und die Bestätigungs-E-Mail anklicken. Das dauert keine Minute.</p></div>
+    <div class="schritt"><span class="nr">2</span><strong>Fahrzeuge einstellen</strong><p>Sie tragen Ihre Fahrzeuge selbst ein und ändern sie jederzeit. Nach kurzer Prüfung erscheinen sie im Modell-Finder.</p></div>
+    <div class="schritt"><span class="nr">3</span><strong>Käufer rechnen mit Ihren Autos</strong><p>Ihre Fahrzeuge erscheinen mit NoVA, Kfz-Steuer, Import- und Leasingkosten im Vergleich – in neun Sprachen, für Käufer in ganz Europa.</p></div>
+  </div>
+
+  <h2>Häufige Fragen von Autohäusern</h2>
+  <details><summary>Was kostet der Testmonat?</summary><p>Nichts. Der erste Monat ist kostenlos und unverbindlich, und für die Anmeldung brauchen Sie keine Kreditkarte.</p></details>
+  <details><summary>Was gilt nach dem Gratis-Monat?</summary><p>Sie wählen ein Monatspaket nach Fahrzeugzahl: Start bis 10 Fahrzeuge 19,90 €, Business bis 30 Fahrzeuge 39,90 €, Pro unbegrenzt 79,90 € pro Monat. Das sind Einführungspreise bis 31.12.2026 mit Preisgarantie über zwölf Monate ab Buchung. Angegeben sind Bruttopreise inklusive 20 % österreichischer Umsatzsteuer; Unternehmen aus anderen EU-Ländern mit gültiger UID zahlen den Nettopreis.</p></details>
+  <details><summary>Wie kündige ich?</summary><p>Jederzeit zum Monatsende, ohne Mindestlaufzeit und ohne Begründung. Im Kundenportal kündigen Sie selbst, ändern die Zahlungsart und laden alle Rechnungen herunter.</p></details>
+  <details><summary>Wie kommen meine Fahrzeuge auf die Seite?</summary><p>Sie tragen Ihre Fahrzeuge selbst ein und können sie jederzeit ändern. Nach einer kurzen Prüfung – in der Regel innerhalb eines Werktags – erscheinen sie im Modell-Finder und können von Käufern mit Steuern, Import, Leasing und Versicherung durchgerechnet werden.</p></details>
+  <details><summary>Wo erscheinen meine Inserate?</summary><p>Autoduell rechnet Steuern und Kosten für Länder quer durch Europa und ist in neun Sprachen verfügbar. Ihre Fahrzeuge erreichen damit auch Käufer, die ein Auto aus einem anderen Land importieren möchten – inklusive NoVA- und Importkosten in der Rechnung.</p></details>
 </main>
 
 <footer class="fuss"><div class="innen">
