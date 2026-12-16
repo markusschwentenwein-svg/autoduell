@@ -118,7 +118,7 @@
           nettoBtn=document.getElementById('nova-netto'),
           brutto=true, letztesErgebnis='';
       var abzuege={'2025':94,'2026':91,'2027':88};
-      function euro(n){return n.toLocaleString('de-AT',{maximumFractionDigits:0})+' €';}
+      function euro(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €';}
       function zahl(el){var v=parseFloat(String(el.value).replace(',','.'));return isNaN(v)||v<0?0:v;}
       function rechnen(){
         var eingabe=zahl(preis), c=zahl(co2), abzug=abzuege[jahr.value]||91;
@@ -150,7 +150,7 @@
       }
       bruttoBtn.addEventListener('click',function(){umschalten(true);});
       nettoBtn.addEventListener('click',function(){umschalten(false);});
-      [preis,co2].forEach(function(el){el.addEventListener('input',rechnen);});
+      [preis,co2].forEach(function(el){el.addEventListener('input',rechnen);el.addEventListener('wheel',function(){el.blur();},{passive:true});});
       jahr.addEventListener('change',rechnen);
       document.getElementById('nova-kopieren').addEventListener('click',function(){
         var btn=this;
