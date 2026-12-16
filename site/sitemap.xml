@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://autoduell.com/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://autoduell.com/"/>
@@ -46,11 +46,6 @@
     <lastmod>2026-10-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://autoduell.com/danke.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.1</priority>
   </url>
   <url>
     <loc>https://autoduell.com/haendler</loc>
