@@ -61,6 +61,10 @@
     text-decoration:none;margin:22px 0 8px}
   .start-knopf:hover{filter:brightness(.93)}
   .start-hinweis{margin:0 0 26px;text-align:center;font-size:13px;color:var(--steel)}
+  .ablauf-video{margin:0 0 10px}
+  .ablauf-video h2{margin-top:0}
+  .ablauf-video video{display:block;width:100%;max-width:400px;aspect-ratio:9/16;
+    margin:0 auto;border-radius:var(--radius);background:#10141A}
   @media (max-width:560px){ .reihe{flex-direction:column;gap:0} .anmeldung{padding:22px 18px} }
 </style>
 </head>
@@ -82,6 +86,14 @@
 
   <a class="start-knopf" href="#gratis-testen">Jetzt 1 Monat gratis testen ↓</a>
   <p class="start-hinweis">Unverbindlich und ohne Kreditkarte.</p>
+
+  <section class="ablauf-video">
+    <h2>So funktioniert Autoduell – in 63 Sekunden</h2>
+    <video controls preload="metadata" poster="https://res.cloudinary.com/cmr2ltnd/image/upload/v1798019995/autoduell/ablauf-video-cover.jpg" playsinline>
+      <source src="https://res.cloudinary.com/cmr2ltnd/video/upload/v1798019992/autoduell/ablauf-video.mp4" type="video/mp4">
+      Ihr Browser kann dieses Video nicht abspielen.
+    </video>
+  </section>
 
   <section class="anmeldung" id="gratis-testen">
     <ul class="vorteile">
