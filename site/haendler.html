@@ -41,9 +41,9 @@
   .ktv2-form-dsgvocheckbox input{margin-top:5px;width:18px;height:18px;flex:0 0 18px;accent-color:var(--accent)}
   .einwilligung{font-size:14px;line-height:1.55}
   .einwilligung small{display:block;margin-top:6px;color:var(--steel);font-size:13px}
-  .anmeldung input[type=submit]{width:100%;padding:15px 18px;border:0;border-radius:10px;cursor:pointer;
+  .anmeldung input[type=submit],.anmeldung button[type=submit]{width:100%;padding:15px 18px;border:0;border-radius:10px;cursor:pointer;
     font:800 17px var(--display);letter-spacing:-.2px;color:#fff;background:var(--accent)}
-  .anmeldung input[type=submit]:hover{filter:brightness(.93)}
+  .anmeldung input[type=submit]:hover,.anmeldung button[type=submit]:hover{filter:brightness(.93)}
   .hinweis{margin:12px 0 0;text-align:center;font-size:13px;color:var(--steel)}
   .konditionen{background:var(--soft);border:1px solid var(--line);border-radius:12px;
     padding:16px 18px;margin:0 0 22px;font-size:14.5px}
@@ -132,33 +132,33 @@
 
         <div class="reihe">
           <div class="ktv2-form-element">
-            <label class="feld" for="FormField_FirstName">Vorname</label>
+            <label class="feld" for="FormField_FirstName">Vorname / First name</label>
             <input type="text" id="FormField_FirstName" name="fields[fieldFirstName]" value="" placeholder="Max" autocomplete="given-name" required />
           </div>
           <div class="ktv2-form-element">
-            <label class="feld" for="FormField_LastName">Nachname</label>
+            <label class="feld" for="FormField_LastName">Nachname / Last name</label>
             <input type="text" id="FormField_LastName" name="fields[fieldLastName]" value="" placeholder="Mustermann" autocomplete="family-name" required />
           </div>
         </div>
 
         <div class="ktv2-form-element">
-          <label class="feld" for="FormField_CompanyName">Autohaus / Firma</label>
+          <label class="feld" for="FormField_CompanyName">Autohaus / Firma · Dealership / Company</label>
           <input type="text" id="FormField_CompanyName" name="fields[fieldCompanyName]" value="" placeholder="Autohaus Muster GmbH" autocomplete="organization" required />
         </div>
 
         <div class="ktv2-form-element">
-          <label class="feld" for="FormField_EmailAddress">Geschäftliche E-Mail-Adresse</label>
+          <label class="feld" for="FormField_EmailAddress">Geschäftliche E-Mail-Adresse / Business email</label>
           <input type="email" id="FormField_EmailAddress" name="email" value="" placeholder="verkauf@autohaus-muster.at" autocomplete="email" required />
         </div>
 
         <div class="ktv2-form-element">
-          <label class="feld" for="FormField_Country">Land</label>
+          <label class="feld" for="FormField_Country">Land / Country</label>
           <select id="FormField_Country" name="fields[fieldCountry]" required>
-            <option value="" disabled selected>Bitte wählen</option>
-            <option value="Österreich">Österreich</option>
-            <option value="Deutschland">Deutschland</option>
-            <option value="Schweiz">Schweiz</option>
-            <option value="Anderes Land">Anderes Land</option>
+            <option value="" disabled selected>Bitte wählen / Please choose</option>
+            <option value="Österreich">Österreich / Austria</option>
+            <option value="Deutschland">Deutschland / Germany</option>
+            <option value="Schweiz">Schweiz / Switzerland</option>
+            <option value="Anderes Land">Anderes Land / Other country</option>
           </select>
         </div>
 
@@ -166,14 +166,15 @@
           <input type="checkbox" id="DSGVOCheckbox" name="fields[DSGVOCheckbox]" class="ktv2-dsgvo-checkbox" required />
           <label for="DSGVOCheckbox" class="einwilligung">
             Ich möchte den Gratis-Testmonat nutzen und willige ein, dazu E-Mails von autoduell.com zu erhalten. Die Einwilligung kann ich jederzeit über den Abmeldelink in jeder E-Mail widerrufen.
+            <span lang="en">I want to use the free trial month and agree to receive emails from autoduell.com about it. I can withdraw this consent at any time via the unsubscribe link in every email.</span>
             <small>Details in unserer <a href="/#datenschutz">Datenschutzerklärung</a>. Anmeldung und Versand laufen über unseren Dienstleister KlickTipp.</small>
           </label>
         </div>
 
         <div>
-          <input type="submit" id="FormSubmit" name="FormSubmit" value="Jetzt 1 Monat gratis testen" />
+          <button type="submit" id="FormSubmit" name="FormSubmit" value="Jetzt 1 Monat gratis testen">Jetzt 1 Monat gratis testen / Start free month</button>
         </div>
-        <p class="hinweis">Unverbindlich und ohne Kreditkarte. Sie erhalten gleich eine E-Mail – bitte bestätigen Sie darin Ihre Anmeldung.</p>
+        <p class="hinweis">Unverbindlich und ohne Kreditkarte. Sie erhalten gleich eine E-Mail – bitte bestätigen Sie darin Ihre Anmeldung. <span lang="en">No commitment, no credit card. You will receive an email right away – please confirm your signup there. We reply in English.</span></p>
       </form>
     </div>
   </section>
